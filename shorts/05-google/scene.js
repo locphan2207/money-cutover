@@ -28,35 +28,33 @@ const Z1=.158,K=[[0,540,GY,GY,1],[s(4)+.35,540,GY,GY,1],[W(5,.62),540,GY,1318,Z1
 const cam=t=>{let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1],q=io(P(t,a[0],b[0]-a[0]));return[lp(a[1],b[1],q),lp(a[2],b[2],q),lp(a[3],b[3],q),Math.exp(lp(Math.log(a[4]),Math.log(b[4]),q))]};
 const scis=op=>[-1,1].map(d=>`<g transform="rotate(${d*op})">${poly([[-9*d,0],[13*d,-20],[4*d,-190],[-7*d,-150]],C.wh)}${poly([[-6*d,-8],[10*d,-8],[-26*d,90],[-44*d,80]],C.gd,'s2')}<circle cx="${-46*d}" cy="118" r="38" fill="none" stroke="${C.gd}" stroke-width="20" filter="url(#s2)"/></g>`).join('')+`<circle r="9" fill="${C.pl}"/>`;
 const sign=()=>M('sign',()=>{S(3);return G(cr(-280,-76,560,152,C.tm,8)+T(0,42,116,'SEARCH',C.wh),540,350,1,-1.5)});
-const art=s(8)+.55; // the box leaves the phone and becomes a museum piece
 window.draw=t=>{t=Math.floor(t*15+.001)/15;const[cx,wy,sy,z]=cam(t);
  let b=sky();
  if(t>s(4)&&t<s(6)+.6){[[-1700,-900,1.3,0],[2300,-1700,1.5,1],[-1300,-2300,1,2]].forEach(([x,y,k,i])=>b+=G(cloud(i),x+(t-s(4))*70,y,k));b+=G(plane(),lp(-2300,2700,P(t,W(5,.45),s(6)+.3-W(5,.45))),GY-H*.5+Math.sin(t*4)*30,1.35,-2)}
  b+=room();
- const typed='new shoes'.slice(0,Math.floor(P(t,s(2)+.3,1.0)*9.99)),inPhone=t<art,settle=t>s(6)-.3;
- const away=1-io(P(t,art-.1,.45));
- b+=G(phone()+(settle?M('apps',()=>{let b='';for(let i=0;i<12;i++){S(700+i);b+=cr(-116+(i%4)*62,-86+Math.floor(i/4)*78,48,48,[C.tm,C.mt,C.wh,C.p2,C.gd][(i*2+Math.floor(i/4))%5],4,'s2')}return b}):''),PX,PY+(1-away)*300,away)+(inPhone?G(sbox(settle?'':typed),PX,BY,1+.05*Math.sin(P(t,s(6)+1.5,.5)*Math.PI)):'');
+ const typed='new shoes'.slice(0,Math.floor(P(t,s(2)+.3,1.0)*9.99)),again=t>s(8)+.2,settle=t>s(6)-.3&&!again;
+ b+=G(phone()+(settle?M('apps',()=>{let b='';for(let i=0;i<12;i++){S(700+i);b+=cr(-116+(i%4)*62,-86+Math.floor(i/4)*78,48,48,[C.tm,C.mt,C.wh,C.p2,C.gd][(i*2+Math.floor(i/4))%5],4,'s2')}return b}):''),PX,PY)+G(sbox(settle?'':typed),PX,BY,1+.05*Math.sin(P(t,s(6)+1.5,.5)*Math.PI));
  if(!settle)[C.tm,C.mt,C.p2].forEach((c,i)=>{const k=back(P(t,W(2,.42)+i*.13,.3));if(k>0)b+=G(ad(c,i),PX,PY-26+i*126,k)});
  // settings: the list opens, then folds away
  const ls=back(P(t,s(7)+.35,.35))*(1-P(t,W(7,.6),.3));
  if(ls>0)b+=G(M('list',()=>{S(90);let b=cr(-125,0,250,232,C.wh,4,'s2');['Google','Bing','DuckDuckGo'].forEach((l,i)=>{b+=T(-66,50+i*70,30,l,C.pl,'start')+`<circle cx="-94" cy="${40+i*70}" r="13" fill="${i?C.b2:C.tm}"/>`+(i?cr(-108,4+i*70,216,3,C.b2,1,''):`<path d="M-100 40l5 6l8 -12" stroke="${C.wh}" stroke-width="4" fill="none"/>`)});return b}),PX,BY+44,1,0,ls);
  // 100 coins, 36 fall into the Apple crate
- if(t<art-.1)b+=crateB();const c0=W(2,.62),gone=P(t,s(4)-.1,.3);
+ b+=crateB();const c0=W(2,.62),gone=P(t,s(4)-.1,.3);
  if(t>c0&&gone<1)for(let i=0;i<100;i++){const c=i%10,r=Math.floor(i/10),x=532+c*40,y=536+r*44,q=out(P(t,c0+(c+r)*.035,.45)),fall=i>=64?P(t,W(3,.25)+rnd(i)*.5,.45):0;if(q<=0)continue;if(fall>=1)continue;
    b+=G(coin(i),lp(lp(PX,x,q),AX+(rnd(i+9)-.5)*180,fall),lp(lp(PY,y,q),TOP+20,fall*fall),q*(1-gone))}
  const g=io(P(t,s(4)+.3,W(5,.62)-s(4)-.3)),fold=io(P(t,s(6)-.5,.5));
  if(t>s(4)+.3&&fold<1){const h=Math.max(1,(H-150)*g*(1-fold));b+=`<clipPath id="grow"><rect x="${AX-140}" y="${TOP-h}" width="280" height="${h+160}"/></clipPath><g clip-path="url(#grow)">${G(bills(),0,h<H-151?H-150-h:0)}</g>`}
- b+=(away>0?G(crate(),AX,GY,away,0).replace('translate('+AX.toFixed(1)+' '+GY.toFixed(1)+')','translate('+(AX-AX*away).toFixed(1)+' '+(GY-GY*away).toFixed(1)+')'):'')+ground();
+ b+=crate()+ground();
  const k36=back(P(t,W(3,.3),.3))*(1-P(t,s(4)-.1,.2)),k100=back(P(t,W(2,.72),.3))*(1-P(t,s(3)-.1,.2));
  if(k100>0)b+=tag('$100',712,1012,k100,250,92);
  if(k36>0)b+=tag('$36',566,1130,k36,156,78,C.wh,C.tm);
- // museum piece
- const m=io(P(t,art,.6));
- if(m>0&&t<s(10)+1.2){const x=lp(PX,540,m),y=lp(BY,770,m),k=lp(1,2.35,m),fr=back(P(t,s(9)+.15,.35)),pl=back(P(t,W(9,.42),.35));
-  if(fr>0)b+=G(M('frame',()=>{S(95);let b=cr(-385,-165,770,330,C.g2,8)+cr(-362,-142,724,284,C.gd,7,'')+cr(-328,-108,656,216,C.pl,6,'');[[-1,-1],[1,-1],[1,1],[-1,1]].forEach(([a,c])=>b+=blob(a*362,c*142,34,C.g2));return b}),540,770,fr);
-  b+=G(sbox(),x,y,k)+(pl>0?tag('$20 billion',540,985,pl,390,76,C.wh,C.tm):'');
-  for(let i=0;i<6;i++){const q=back(P(t,s(9)+.3+i*.07,.3));if(q>0)b+=G(person([C.tm,C.p2,C.mt,C.td,C.b2,C.p2][i],i%3,t>W(9,.42)),180+i*144,GY+lp(150,0,q)+(t>W(9,.42)?-Math.abs(Math.sin(t*8+i))*10:0),1.5)}
-  if(fr>0)b+=M('g2',()=>{S(2);return wide(GY,C.b3,3,2)+wide(1650,'#c24f72',26,1)})}
+ // the receipt: what you pay, and what Google pays. Then 36 coins go to Apple
+ const rc=back(P(t,s(8)+.25,.45)),r1=back(P(t,W(8,.55),.3)),r2=back(P(t,s(9)+.1,.3)),r3=back(P(t,W(9,.4),.35));
+ if(rc>0){b+=G(M('receipt',()=>{S(96);const p=[[-190,0],[190,0],[190,520]];for(let i=1;i<12;i++)p.push([190-i*380/12,i%2?496:520]);p.push([-190,520]);return poly(p,C.wh)+cr(-160,250,320,6,C.b2,2,'')}),712,508,1,1,Math.max(0,rc));
+  const row=(k,y,l,c,z)=>k>0?G(T(0,0,z,l,c),712,y,k,1):'';
+  b+=row(r1,582,'you pay',C.pl,52)+row(r1,710,'$0',C.pl,132)+row(r2,830,'Google pays Apple',C.pl,39)+row(r3,924,'$36',C.tm,100)+row(r3,974,'of every $100',C.pl,38);
+  for(let i=0;i<36;i++){const q=P(t,W(9,.45)+i*.035,.55);if(q>0&&q<1)b+=G(coin(i),lp(PX+60,AX+(rnd(i+9)-.5)*150,q),lp(PY+240,TOP+18,q)-Math.sin(q*Math.PI)*(20+rnd(i)*25),1)}
+  b+=crate()}
  const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(10)+.15,.8)),o=op*(1-cz);if(o<1)b+=G(facade(-1),-o*760,o*60,1,-o*14)+G(facade(1),o*760,o*60,1,o*14);
  const ct=P(t,s(1)+.1,e(1)-s(1)+.05);if(t<e(1)+.12&&ct>0){const y=lp(1330,470,ct);b+=`<path d="M540 ${y-150}V1262" stroke="${C.pl}" stroke-width="7"/>`+G(scis(9+13*Math.abs(Math.sin(t*13))),540,y,1.15)}
  b+=sign();

@@ -18,6 +18,7 @@ Read from search excerpts only.
 
 **Careful with:**
 - The 36% covers all Safari searches, not only iPhones. The small print says so.
+- "Google pays Apple to get it" is true for searches in Safari, where Google is the preset search box.
 - "Google is betting you won't" is our reading of why it pays. Google says people choose it because it is better.
 
 ## Post caption
