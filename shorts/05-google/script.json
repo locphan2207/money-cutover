@@ -7,7 +7,7 @@
   {"say": "Stacked in hundred dollar bills, it's about twice as high as planes fly.", "cap": "Stacked in $100 bills, it’s about twice as high as planes fly.", "gap": 0.7},
   {"say": "And for what? To be the search box that's already there.", "cap": "And for what? To be the search box that’s already there.", "gap": 0.4},
   {"say": "You can change it in settings. Google is betting you won't.", "cap": "You can change it in settings. Google is betting you won’t.", "gap": 0.6},
-  {"say": "So your search costs you nothing.", "cap": "So your search costs you nothing.", "gap": 0.35},
-  {"say": "But Google pays Apple to get it.", "cap": "But Google pays Apple to get it.", "gap": 1.1},
+  {"say": "There's a name for this: traffic acquisition cost.", "cap": "There’s a name for this: traffic acquisition cost.", "gap": 0.4},
+  {"say": "It's what Google pays to get you to its search box.", "cap": "It’s what Google pays to get you to its search box.", "gap": 1.1},
   {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]

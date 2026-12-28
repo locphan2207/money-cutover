@@ -16,8 +16,9 @@ function stack(x,n,t0,t){let b='';for(let i=0;i<Math.ceil(n);i++){const p=out(P(
 let STATIC;const stat=()=>{if(STATIC)return STATIC;S(1);let b=hill(620,C.b2,60,0)+hill(1130,C.b3,30,2);STATIC=b;return b};
 let ROOM;const room=()=>{if(ROOM)return ROOM;S(5);return ROOM=cr(62,404,956,850,C.pl,9)+cr(108,452,864,790,C.p2,8)+cr(150,496,780,700,C.mt,8)+cr(188,534,704,620,C.wh,7)+cr(300,566,480,220,C.pl,5,'s2')+cr(318,582,444,188,C.p2,4,'s2')+poly([[508,622],[508,730],[596,677]],C.gd,'s2')};
 let CNT;const counter=()=>{if(CNT)return CNT;S(9);let b=cr(56,CT+20,968,180,C.tm,8);for(let i=0;i<8;i++)b+=cr(88+i*114,CT+66,84,106,C.td,4,'s2');return CNT=b+cr(34,CT-4,1012,48,C.td,6)};
-function vendor(t){S(15);const w=t>s(5)&&t<e(5)+.4?Math.sin(t*10)*4:Math.sin(t*2)*1.5;return G(cr(-50,-128,100,140,C.pl,5)+blob(0,-168,42,'#c98d5e')+G(cr(-40,-34,80,42,C.tm,4,'s2'),0,-200,1,t>s(8)?-10:0)+`<circle cx="-14" cy="-168" r="5" fill="${C.pl}"/><circle cx="14" cy="-168" r="5" fill="${C.pl}"/><path d="M-14 -150q14 12 28 0" stroke="${C.pl}" stroke-width="5" fill="none" stroke-linecap="round"/>`,570,CT,1,w)}
+function vendor(t){S(15);const w=t>s(5)&&t<e(5)+.4?Math.sin(t*10)*4:Math.sin(t*2)*1.5;return G(cr(-50,-128,100,140,C.pl,5)+blob(0,-168,42,'#c98d5e')+G(cr(-40,-34,80,42,C.tm,4,'s2'),0,-200,1,t>FL?-10:0)+`<circle cx="-14" cy="-168" r="5" fill="${C.pl}"/><circle cx="14" cy="-168" r="5" fill="${C.pl}"/><path d="M-14 -150q14 12 28 0" stroke="${C.pl}" stroke-width="5" fill="none" stroke-linecap="round"/>`,570,CT,1,w)}
 const cam=t=>{const z=(a,b,k)=>io(P(t,a,.7))*(1-io(P(t,b,.7)))*k;return 1+z(s(5),s(7)+.0,.16)};
+const FL=lp(s(7),e(7),.72); // the sign flips
 window.draw=t=>{t=Math.floor(t*15+.001)/15;let b=room(),front='';
  // ticket
  const t0=s(2)+.75,d=back(P(t,t0,.4)),tear=io(P(t,s(3)+1.55,.45)),go=io(P(t,s(3)+2.35,.75)),dr=io(P(t,s(3)+3.4,1.25)),ty=lp(300,CT-168,d),sl=0;
@@ -29,10 +30,10 @@ window.draw=t=>{t=Math.floor(t*15+.001)/15;let b=room(),front='';
  const b0=s(2)+2.15,bd=back(P(t,b0,.4)),sc=P(t,s(4)+1.55,.3);
  if(bd>0)b+=G(bucket(sc>0?'$8':'$10'),712,lp(200,CT,bd),1,t>b0+.4&&t<b0+.7?Math.sin(t*30)*2:0);
  // coins + labels
- const c1=s(4)-.35;b+=stack(425,4.32,c1,t)+tag('$4.30',425,CT-4.32*34-46,back(P(t,c1+.5,.3)),128,44);
- const c2=s(5)+.25;b+=stack(862,8.04,c2,t)+tag('$8',862,CT-8.04*34-46,back(P(t,c2+.85,.3)),100,56);
+ const beat=a=>1+.35*Math.sin(P(t,a,.45)*Math.PI),c1=s(4)-.35;b+=stack(425,4.32,c1,t)+tag('$4.30',425,CT-4.32*34-46,back(P(t,c1+.5,.3))*beat(s(7)+.35),128,44);
+ const c2=s(5)+.25;b+=stack(862,8.04,c2,t)+tag('$8',862,CT-8.04*34-46,back(P(t,c2+.85,.3))*beat(FL-.45),100,56);
  // costs
- if(t>s(6)&&t<s(6)+4.2)['staff','rent','lights'].forEach((w,i)=>{const k=back(P(t,s(6)+1.0+i*.42,.28))*(1-P(t,s(6)+3.1,.25));b+=tag(w,[372,540,708][i],[690,655,690][i],k,156,48,C.tm,C.wh)});
+ if(t>s(6)&&t<s(7)+.2)['staff','rent','lights'].forEach((w,i)=>{const k=back(P(t,s(6)+1.0+i*.42,.28))*(1-P(t,s(7)-.15,.25));b+=tag(w,[372,540,708][i],[690,655,690][i],k,156,48,C.tm,C.wh)});
  b+=counter();
  // food scoop & trucks
  const g2=io(P(t,s(4)+1.65,.7)),d2=io(P(t,s(4)+2.5,1.2));
@@ -40,18 +41,18 @@ window.draw=t=>{t=Math.floor(t*15+.001)/15;let b=room(),front='';
  const tx1=lp(-560,60,out(P(t,s(3)+.7,.9)))-dr*1000,tx2=lp(-560,95,out(P(t,s(4)+.2,.9)))-d2*1000;let tr='';
  if(t>s(3)&&t<s(4)+.3)tr+=G(truck('FILM',t*(dr>0?2:1)),tx1,1370);if(t>s(4)+.1&&t<s(5)+2)tr+=G(truck('FOOD',t),tx2,1370);
  b+=tr+front;
- // facade opens at line 1, closes at line 9
- const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(9)+.15,.8)),o=op*(1-cz);
+ // facade opens at line 1, closes at line 8
+ const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(8)+.15,.8)),o=op*(1-cz);
  if(o<1){b+=G(facade(-1),-o*760,o*60,1,-o*14)+G(facade(1),o*760,o*60,1,o*14)}
  const ct=P(t,s(1)+.1,e(1)-s(1)+.05);
  if(t<e(1)+.12&&ct>0){const yy=lp(1330,470,ct);b+=`<path d="M540 ${yy-150}V1262" stroke="${C.wh}" stroke-width="7" stroke-dasharray="${ct<=0?18:0} 14"/>`+G(scissors(9+13*Math.abs(Math.sin(t*13))),540,yy,1.15)}
  // sign
- const f=P(t,s(8)+.55,.4),sy=Math.max(.04,Math.abs(Math.cos(f*Math.PI)));
+ const f=P(t,FL,.4),sy=Math.max(.04,Math.abs(Math.cos(f*Math.PI)));
  // popcorn burst
- const bt=s(8)+.95;if(t>bt)for(let i=0;i<44;i++){const q=t-bt-rnd(i+3)*.45;if(q<0)continue;const X=540+(rnd(i+50)-.5)*1150*q,Yy=390-(650+rnd(i+90)*520)*q+950*q*q;if(Yy<1990)b+=G(pop(26+rnd(i)*16,i),X,Yy,1,rnd(i)*360+q*200)}
+ const bt=FL+.4;if(t>bt)for(let i=0;i<44;i++){const q=t-bt-rnd(i+3)*.45;if(q<0)continue;const X=540+(rnd(i+50)-.5)*1150*q,Yy=390-(650+rnd(i+90)*520)*q+950*q*q;if(Yy<1990)b+=G(pop(26+rnd(i)*16,i),X,Yy,1,rnd(i)*360+q*200)}
  S(3);b+=G(cr(-320,-76,640,152,C.tm,8)+T(0,42,f<.5?122:112,f<.5?'MOVIES':'POPCORN',C.wh),540,350,1,-1.5,sy);
  // hook bucket
  const hb=P(t,s(1)-.1,.45);if(hb<1)b+=G(bucket('$10'),540,lp(1250,2500,hb*hb)-Math.sin(hb*Math.PI)*200,2.15*(1+.03*Math.sin(t*9)),Math.sin(t*7)*2.5);
  // end label
- b+=nameCard(t,s(9)+.95);
- const k=cam(t);return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(560 1080) scale(${k}) translate(-560 -1080)">${stat()}${b}</g><rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(3)&&t<s(9)?`<text x="540" y="1526" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${C.pl}">Cinemark, 2025. Film costs include advertising.</text><text x="540" y="1558" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${C.pl}">Snack cost is supplies only.</text>`:''}</svg>`};
+ b+=nameCard(t,s(8)+.95);
+ const k=cam(t);return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(560 1080) scale(${k}) translate(-560 -1080)">${stat()}${b}</g><rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(3)&&t<s(8)?`<text x="540" y="1526" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${C.pl}">Cinemark, 2025. Film costs include advertising.</text><text x="540" y="1558" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${C.pl}">Snack cost is supplies only.</text>`:''}</svg>`};

@@ -48,13 +48,13 @@ window.draw=t=>{t=Math.floor(t*15+.001)/15;const[cx,wy,sy,z]=cam(t);
  const k36=back(P(t,W(3,.3),.3))*(1-P(t,s(4)-.1,.2)),k100=back(P(t,W(2,.72),.3))*(1-P(t,s(3)-.1,.2));
  if(k100>0)b+=tag('$100',712,1012,k100,250,92);
  if(k36>0)b+=tag('$36',566,1130,k36,156,78,C.wh,C.tm);
- // the receipt: what you pay, and what Google pays. Then 36 coins go to Apple
- const rc=back(P(t,s(8)+.25,.45)),r1=back(P(t,W(8,.55),.3)),r2=back(P(t,s(9)+.1,.3)),r3=back(P(t,W(9,.4),.35));
- if(rc>0){b+=G(M('receipt',()=>{S(96);const p=[[-190,0],[190,0],[190,520]];for(let i=1;i<12;i++)p.push([190-i*380/12,i%2?496:520]);p.push([-190,520]);return poly(p,C.wh)+cr(-160,250,320,6,C.b2,2,'')}),712,508,1,1,Math.max(0,rc));
-  const row=(k,y,l,c,z)=>k>0?G(T(0,0,z,l,c),712,y,k,1):'';
-  b+=row(r1,582,'you pay',C.pl,52)+row(r1,710,'$0',C.pl,132)+row(r2,830,'Google pays Apple',C.pl,39)+row(r3,924,'$36',C.tm,100)+row(r3,974,'of every $100',C.pl,38);
-  for(let i=0;i<36;i++){const q=P(t,W(9,.45)+i*.035,.55);if(q>0&&q<1)b+=G(coin(i),lp(PX+60,AX+(rnd(i+9)-.5)*150,q),lp(PY+240,TOP+18,q)-Math.sin(q*Math.PI)*(20+rnd(i)*25),1)}
-  b+=crate()}
+ // the name for it: big while it is said, then it hangs on the wall. Coins go to Apple, people come out and hop into the search box
+ if(t>s(9)-.2){for(let i=0;i<36;i++){const q=P(t,s(9)+.35+i*.05,.55);if(q>0&&q<1)b+=G(coin(i),lp(PX+60,AX+(rnd(i+9)-.5)*150,q),lp(PY+200,TOP+18,q)-Math.sin(q*Math.PI)*(20+rnd(i)*25),1)}
+  b+=crate();
+  [C.tm,C.p2,C.mt,C.gd,C.p2,C.tm].forEach((c,i)=>{const a=s(9)+.55+i*.36,up=back(P(t,a,.2)),w=P(t,a+.15,.75),j=P(t,a+.9,.45);if(up<=0||j>=1)return;
+   const x=lp(lp(AX-165,PX+205,w),PX+20,j),y=lp(GY+4,BY+30,j)-Math.sin(j*Math.PI)*110-(j>0?0:Math.abs(Math.sin(w*Math.PI*4))*20);b+=G(person(c,i,j>0),x,y,up*lp(1,.3,j),j>0?-14*j:Math.sin(w*25)*5)})}
+ const mv=io(P(t,s(9)-.25,.5));
+ ['traffic','acquisition','cost'].forEach((w,i)=>{const k=back(P(t,W(8,[.5,.64,.86][i]),.28));if(k>0){const z=lp(1,.5,mv);b+=G(tag(w,0,0,1,[520,830,370][i],138,[C.pl,C.tm,C.pl][i],[C.gd,C.wh,C.gd][i]),lp(540,712,mv),lp(630,640,mv)+i*200*z,k*z)}});
  const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(10)+.15,.8)),o=op*(1-cz);if(o<1)b+=G(facade(-1),-o*760,o*60,1,-o*14)+G(facade(1),o*760,o*60,1,o*14);
  const ct=P(t,s(1)+.1,e(1)-s(1)+.05);if(t<e(1)+.12&&ct>0){const y=lp(1330,470,ct);b+=`<path d="M540 ${y-150}V1262" stroke="${C.pl}" stroke-width="7"/>`+G(scis(9+13*Math.abs(Math.sin(t*13))),540,y,1.15)}
  b+=sign();
@@ -64,5 +64,5 @@ window.draw=t=>{t=Math.floor(t*15+.001)/15;const[cx,wy,sy,z]=cam(t);
  // labels that keep their size while the camera is far away
  let u='';const far=1-P(t,s(6)-.6,.2),k20=back(P(t,W(4,.62),.35))*far,k13=back(P(t,W(5,.3),.3))*far,kp=back(P(t,W(5,.72),.3))*far;
  if(k20>0)u+=tag('$20 billion',300,250,k20,430,84,C.wh,C.tm);if(k13>0)u+=tag('13.6 miles',300,365,k13,330,62);if(kp>0)u+=tag('planes',890,765,kp,220,58,C.wh,C.pl);
- const fp=t<s(4)?['Ads from searches in Safari. The 36% share comes','from 2023 court testimony.']:t<s(6)+.1?['2022, from US court documents. Bill thickness: 0.0043 inches.','Planes: about 36,000 feet. Building not to scale.']:['A US judge banned exclusive deals, but not the payments.','Appeals were still pending in late 2026.'];
- return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(540 ${sy}) scale(${z}) translate(${-cx} ${-wy})">${b}</g>${u}<rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(2)&&t<s(8)-.1?(t>s(6)+.1?M('strip',()=>{S(800);return cr(150,1494,780,80,C.wh,4,'s2')}):'')+fp.map((l,i)=>`<text x="540" y="${1526+i*32}" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${t>s(6)+.1?C.pl:C.wh}">${l}</text>`).join(''):''}</svg>`};
+ const fp=t<s(4)?['Ads from searches in Safari. The 36% share comes','from 2023 court testimony.']:t<s(6)+.1?['2022, from US court documents. Bill thickness: 0.0043 inches.','Planes: about 36,000 feet. Building not to scale.']:t>s(8)-.05?['The term also covers payments to other companies.','']:['A US judge banned exclusive deals, but not the payments.','Appeals were still pending in late 2026.'];
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(540 ${sy}) scale(${z}) translate(${-cx} ${-wy})">${b}</g>${u}<rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(2)&&t<s(10)?(t>s(6)+.1&&t<s(8)-.05?M('strip',()=>{S(800);return cr(150,1494,780,80,C.wh,4,'s2')}):'')+fp.map((l,i)=>`<text x="540" y="${1526+i*32}" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${t>s(6)+.1&&t<s(8)-.05?C.pl:C.wh}">${l}</text>`).join(''):''}</svg>`};

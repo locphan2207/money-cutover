@@ -1,5 +1,7 @@
 # Style
 
+**What these videos are for:** the kind of thing people keep watching on YouTube at night. They explain something interesting that people don't know. Pick the surprising fact first. If there isn't one, don't make the video.
+
 ## The writing
 
 Shape of every short (9 or 10 lines, 30 to 36 seconds):
@@ -11,11 +13,13 @@ Shape of every short (9 or 10 lines, 30 to 36 seconds):
 | 3. Setup | The amount we follow | "Say you buy a $10 ticket, and $10 of snacks." |
 | 4 to 6. The cut | Where the money goes, then where it stays | "The other $8 stays here." |
 | 7. Fair play | What the number leaves out | "It still has to cover staff, rent and the lights." |
-| 8. The payoff | Say plainly what the viewer just learned | "So your search costs you nothing. But Google pays Apple to get it." |
+| 8. The surprise | The best fact, saved for last | "Same ten dollars. But the theater keeps almost twice as much from the snacks." |
 | 9. Close | Always the same words | "What should we cut open next?" |
 
 - Use short spoken sentences, one idea each. Dry and a little funny, never hype.
-- **The payoff is not a riddle.** The user called "Maybe it's the priciest rectangle on your phone" the stupidest line they had heard. Don't reach for "So maybe it's not X. Maybe it's Y." by habit. Read the line alone: if a friend would answer "what?", or it adds nothing new, write what you mean instead.
+- **The ending: the most surprising true thing, then stop.** No summary, no lesson, no advice, no riddle. The user turned down all of those, including "So maybe it's not X. Maybe it's Y." Read the last line alone: it should make someone think "huh, I didn't know that".
+- A money word is fine only when the story makes people curious what it's called, as with Google.
+- Put the fairness line before the ending, not after it.
 - Turn billions into $10 or $100. Say "about" when rounding.
 - Two or three numbers at most. A viewer remembers one.
 - `say` is for the voice: spell numbers out, and add a comma where it should breathe. `cap` is what appears on screen: use digits, `$` and curly apostrophes. The words must match.
