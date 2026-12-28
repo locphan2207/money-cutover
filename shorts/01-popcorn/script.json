@@ -1,11 +1,11 @@
 [
   {"say": "Why does movie popcorn cost so much?", "cap": "Why does movie popcorn cost so much?", "gap": 0.2},
   {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
-  {"say": "Say you buy a ten dollar ticket, and ten dollars of snacks.", "cap": "Say you buy a $10 ticket, and $10 of snacks.", "gap": 0.3},
-  {"say": "At Cinemark, more than half of your ticket leaves the building, to pay for the movie.", "cap": "At Cinemark, more than half of your ticket leaves the building, to pay for the movie.", "gap": 0.75},
-  {"say": "But the snacks? Only about two dollars goes on the food.", "cap": "But the snacks? Only about $2 goes on the food.", "gap": 0.7},
-  {"say": "The other eight stays here.", "cap": "The other $8 stays here.", "gap": 0.55},
-  {"say": "It still has to cover staff, rent and the lights.", "cap": "It still has to cover staff, rent and the lights.", "gap": 0.6},
-  {"say": "Same ten dollars. But the theater keeps almost twice as much from the snacks.", "cap": "Same ten dollars. But the theater keeps almost twice as much from the snacks.", "gap": 1.3},
+  {"say": "You pay ten dollars for a movie ticket.", "cap": "You pay $10 for a movie ticket.", "gap": 0.5},
+  {"say": "About six dollars of that goes to the movie studio.", "cap": "About $6 of that goes to the movie studio.", "gap": 1.0},
+  {"say": "The theater keeps four. And that has to cover staff, rent and the lights.", "cap": "The theater keeps $4. And that has to cover staff, rent and the lights.", "gap": 0.6},
+  {"say": "So it needs to make money another way. Snacks.", "cap": "So it needs to make money another way. Snacks.", "gap": 0.6},
+  {"say": "You pay ten dollars. The food costs about two. The theater keeps eight.", "cap": "You pay $10. The food costs about $2. The theater keeps $8.", "gap": 1.0},
+  {"say": "That's why popcorn costs so much. It helps keep the theater open.", "cap": "That’s why popcorn costs so much. It helps keep the theater open.", "gap": 1.3},
   {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]

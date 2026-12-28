@@ -24,7 +24,7 @@ const bills=()=>M('bills',()=>{let b='';for(let i=0;i<58;i++){S(500+i);const y=T
 const plane=()=>M('plane',()=>{S(80);let b=poly([[-520,-250],[-400,-250],[-270,-50],[-460,-40]],C.tm)+poly([[-500,-60],[380,-70],[500,-30],[540,20],[480,60],[-380,70],[-520,0]],C.wh)+poly([[-40,20],[110,20],[-130,250],[-220,250]],C.tm);for(let i=0;i<8;i++)b+=cr(-260+i*76,-36,36,40,C.pl,3,'');return b+cr(400,-36,64,40,C.pl,4,'')});
 const cloud=k=>M('cloud'+k,()=>{S(85+k);return blob(-220,30,150,C.wh,'')+blob(0,-40,220,C.wh)+blob(230,30,170,C.wh,'')});
 // camera: time, x, y in the world, y on screen, zoom
-const Z1=.158,K=[[0,540,GY,GY,1],[s(4)+.35,540,GY,GY,1],[W(5,.62),540,GY,1318,Z1],[s(6)-.55,540,GY,1318,Z1],[s(6)+.45,PX+20,BY,800,2.3],[s(8)-.1,PX+20,BY,800,2.3],[s(8)+.7,540,GY,GY,1],[99,540,GY,GY,1]];
+const Z1=.158,K=[[0,540,GY,GY,1],[s(2)+.1,540,GY,GY,1],[s(2)+.8,PX+20,BY,800,2.3],[s(3)-.35,PX+20,BY,800,2.3],[s(3)+.3,540,GY,GY,1],[s(4)+.35,540,GY,GY,1],[W(5,.62),540,GY,1318,Z1],[s(6)-.55,540,GY,1318,Z1],[s(6)+.45,540,GY,GY,1],[99,540,GY,GY,1]];
 const cam=t=>{let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1],q=io(P(t,a[0],b[0]-a[0]));return[lp(a[1],b[1],q),lp(a[2],b[2],q),lp(a[3],b[3],q),Math.exp(lp(Math.log(a[4]),Math.log(b[4]),q))]};
 const scis=op=>[-1,1].map(d=>`<g transform="rotate(${d*op})">${poly([[-9*d,0],[13*d,-20],[4*d,-190],[-7*d,-150]],C.wh)}${poly([[-6*d,-8],[10*d,-8],[-26*d,90],[-44*d,80]],C.gd,'s2')}<circle cx="${-46*d}" cy="118" r="38" fill="none" stroke="${C.gd}" stroke-width="20" filter="url(#s2)"/></g>`).join('')+`<circle r="9" fill="${C.pl}"/>`;
 const sign=()=>M('sign',()=>{S(3);return G(cr(-280,-76,560,152,C.tm,8)+T(0,42,116,'SEARCH',C.wh),540,350,1,-1.5)});
@@ -32,37 +32,33 @@ window.draw=t=>{t=Math.floor(t*15+.001)/15;const[cx,wy,sy,z]=cam(t);
  let b=sky();
  if(t>s(4)&&t<s(6)+.6){[[-1700,-900,1.3,0],[2300,-1700,1.5,1],[-1300,-2300,1,2]].forEach(([x,y,k,i])=>b+=G(cloud(i),x+(t-s(4))*70,y,k));b+=G(plane(),lp(-2300,2700,P(t,W(5,.45),s(6)+.3-W(5,.45))),GY-H*.5+Math.sin(t*4)*30,1.35,-2)}
  b+=room();
- const typed='new shoes'.slice(0,Math.floor(P(t,s(2)+.3,1.0)*9.99)),again=t>s(8)+.2,settle=t>s(6)-.3&&!again;
- b+=G(phone()+(settle?M('apps',()=>{let b='';for(let i=0;i<12;i++){S(700+i);b+=cr(-116+(i%4)*62,-86+Math.floor(i/4)*78,48,48,[C.tm,C.mt,C.wh,C.p2,C.gd][(i*2+Math.floor(i/4))%5],4,'s2')}return b}):''),PX,PY)+G(sbox(settle?'':typed),PX,BY,1+.05*Math.sin(P(t,s(6)+1.5,.5)*Math.PI));
- if(!settle)[C.tm,C.mt,C.p2].forEach((c,i)=>{const k=back(P(t,W(2,.42)+i*.13,.3));if(k>0)b+=G(ad(c,i),PX,PY-26+i*126,k)});
- // settings: the list opens, then folds away
- const ls=back(P(t,s(7)+.35,.35))*(1-P(t,W(7,.6),.3));
- if(ls>0)b+=G(M('list',()=>{S(90);let b=cr(-125,0,250,232,C.wh,4,'s2');['Google','Bing','DuckDuckGo'].forEach((l,i)=>{b+=T(-66,50+i*70,30,l,C.pl,'start')+`<circle cx="-94" cy="${40+i*70}" r="13" fill="${i?C.b2:C.tm}"/>`+(i?cr(-108,4+i*70,216,3,C.b2,1,''):`<path d="M-100 40l5 6l8 -12" stroke="${C.wh}" stroke-width="4" fill="none"/>`)});return b}),PX,BY+44,1,0,ls);
- // 100 coins, 36 fall into the Apple crate
- b+=crateB();const c0=W(2,.62),gone=P(t,s(4)-.1,.3);
- if(t>c0&&gone<1)for(let i=0;i<100;i++){const c=i%10,r=Math.floor(i/10),x=532+c*40,y=536+r*44,q=out(P(t,c0+(c+r)*.035,.45)),fall=i>=64?P(t,W(3,.25)+rnd(i)*.5,.45):0;if(q<=0)continue;if(fall>=1)continue;
-   b+=G(coin(i),lp(lp(PX,x,q),AX+(rnd(i+9)-.5)*180,fall),lp(lp(PY,y,q),TOP+20,fall*fall),q*(1-gone))}
+ const typed='new shoes'.slice(0,Math.floor(P(t,s(2)+.7,.9)*9.99)),gk=back(P(t,W(2,.78),.35));
+ b+=G(phone(),PX,PY)+(gk>0?G(T(0,0,62,'Google',C.wh),PX,BY-52,gk):'')+G(sbox(typed),PX,BY);
+ // plain results first, then the ads that make the money
+ for(let i=0;i<3;i++){const k=back(P(t,s(2)+1.55+i*.1,.3)),a=back(P(t,W(6,.6)+i*.13,.3));
+  if(k>0&&a<1)b+=G(M('res'+i,()=>{S(700+i);return cr(-122,-58,244,116,C.wh,4,'s2')+cr(-100,-34,150,14,C.p2,1,'')+cr(-100,-6,200,10,C.b2,1,'')+cr(-100,18,170,10,C.b2,1,'')}),PX,PY-26+i*126,k);
+  if(a>0)b+=G(ad([C.tm,C.mt,C.p2][i],i),PX,PY-26+i*126,a)}
+ b+=crateB();
+ for(let i=0;i<26;i++){const q=P(t,W(3,.3)+i*.05,.6);if(q>0&&q<1)b+=G(coin(i),lp(PX+60,AX+(rnd(i+9)-.5)*170,q),lp(PY-60,TOP+20,q)-Math.sin(q*Math.PI)*(170+rnd(i)*110),1.15)}
+ // 100 coins from the ads: 36 fall into the Apple crate, 64 stay
+ const c0=W(6,.72);
+ if(t>c0)for(let i=0;i<100;i++){const c=i%10,r=Math.floor(i/10),x=532+c*40,y=536+r*44,q=out(P(t,c0+(c+r)*.035,.45)),fall=i>=64?P(t,W(7,.3)+rnd(i)*.5,.45):0;if(q<=0||fall>=1)continue;
+   const hop=Math.sin(P(t,W(8,.5)+c*.06,.35)*Math.PI)*16;b+=G(coin(i),lp(lp(PX,x,q),AX+(rnd(i+9)-.5)*180,fall),lp(lp(PY,y,q),TOP+20,fall*fall)-hop,q)}
  const g=io(P(t,s(4)+.3,W(5,.62)-s(4)-.3)),fold=io(P(t,s(6)-.5,.5));
  if(t>s(4)+.3&&fold<1){const h=Math.max(1,(H-150)*g*(1-fold));b+=`<clipPath id="grow"><rect x="${AX-140}" y="${TOP-h}" width="280" height="${h+160}"/></clipPath><g clip-path="url(#grow)">${G(bills(),0,h<H-151?H-150-h:0)}</g>`}
  b+=crate()+ground();
- const k36=back(P(t,W(3,.3),.3))*(1-P(t,s(4)-.1,.2)),k100=back(P(t,W(2,.72),.3))*(1-P(t,s(3)-.1,.2));
+ const beat=a=>1+.25*Math.sin(P(t,a,.45)*Math.PI),k36=back(P(t,W(7,.42),.3)),k64=back(P(t,W(7,.76),.3)),k100=back(P(t,s(7)+.15,.3))*(1-P(t,W(7,.3),.2));
  if(k100>0)b+=tag('$100',712,1012,k100,250,92);
- if(k36>0)b+=tag('$36',566,1130,k36,156,78,C.wh,C.tm);
- // the name for it: big while it is said, then it hangs on the wall. Coins go to Apple, people come out and hop into the search box
- if(t>s(9)-.2){for(let i=0;i<36;i++){const q=P(t,s(9)+.35+i*.05,.55);if(q>0&&q<1)b+=G(coin(i),lp(PX+60,AX+(rnd(i+9)-.5)*150,q),lp(PY+200,TOP+18,q)-Math.sin(q*Math.PI)*(20+rnd(i)*25),1)}
-  b+=crate();
-  [C.tm,C.p2,C.mt,C.gd,C.p2,C.tm].forEach((c,i)=>{const a=s(9)+.55+i*.36,up=back(P(t,a,.2)),w=P(t,a+.15,.75),j=P(t,a+.9,.45);if(up<=0||j>=1)return;
-   const x=lp(lp(AX-165,PX+205,w),PX+20,j),y=lp(GY+4,BY+30,j)-Math.sin(j*Math.PI)*110-(j>0?0:Math.abs(Math.sin(w*Math.PI*4))*20);b+=G(person(c,i,j>0),x,y,up*lp(1,.3,j),j>0?-14*j:Math.sin(w*25)*5)})}
- const mv=io(P(t,s(9)-.25,.5));
- ['traffic','acquisition','cost'].forEach((w,i)=>{const k=back(P(t,W(8,[.5,.64,.86][i]),.28));if(k>0){const z=lp(1,.5,mv);b+=G(tag(w,0,0,1,[520,830,370][i],138,[C.pl,C.tm,C.pl][i],[C.gd,C.wh,C.gd][i]),lp(540,712,mv),lp(630,640,mv)+i*200*z,k*z)}});
- const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(10)+.15,.8)),o=op*(1-cz);if(o<1)b+=G(facade(-1),-o*760,o*60,1,-o*14)+G(facade(1),o*760,o*60,1,o*14);
+ if(k36>0)b+=tag('$36',566,1130,k36*beat(W(8,.2)),156,78,C.wh,C.tm);
+ if(k64>0)b+=tag('Google $64',728,896,k64*beat(W(8,.55)),380,66);
+ const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(9)+.15,.8)),o=op*(1-cz);if(o<1)b+=G(facade(-1),-o*760,o*60,1,-o*14)+G(facade(1),o*760,o*60,1,o*14);
  const ct=P(t,s(1)+.1,e(1)-s(1)+.05);if(t<e(1)+.12&&ct>0){const y=lp(1330,470,ct);b+=`<path d="M540 ${y-150}V1262" stroke="${C.pl}" stroke-width="7"/>`+G(scis(9+13*Math.abs(Math.sin(t*13))),540,y,1.15)}
  b+=sign();
  if(t>s(4)+.3&&fold<1&&g>.02){const h=(H-150)*g*(1-fold);b+=`<clipPath id="front"><rect x="${AX-140}" y="${TOP-h}" width="280" height="${Math.max(1,Math.min(h,h-(TOP-440)))}"/></clipPath>`+(h>TOP-440?`<g clip-path="url(#front)">${G(bills(),0,H-150-h)}</g>`:'')}
  const hb=P(t,s(1)-.1,.5);if(hb<1)b+=G(phone()+G(sbox('$?'),0,-60,1.02)+[C.tm,C.mt].map((c,i)=>G(ad(c,i),0,70+i*130,1)).join(''),540,lp(850,2500,hb*hb)-Math.sin(hb*Math.PI)*160,1.42*(1+.015*Math.sin(t*9)),Math.sin(t*7)*2-3);
- b+=nameCard(t,s(10)+.95);
+ b+=nameCard(t,s(9)+.95);
  // labels that keep their size while the camera is far away
  let u='';const far=1-P(t,s(6)-.6,.2),k20=back(P(t,W(4,.62),.35))*far,k13=back(P(t,W(5,.3),.3))*far,kp=back(P(t,W(5,.72),.3))*far;
  if(k20>0)u+=tag('$20 billion',300,250,k20,430,84,C.wh,C.tm);if(k13>0)u+=tag('13.6 miles',300,365,k13,330,62);if(kp>0)u+=tag('planes',890,765,kp,220,58,C.wh,C.pl);
- const fp=t<s(4)?['Ads from searches in Safari. The 36% share comes','from 2023 court testimony.']:t<s(6)+.1?['2022, from US court documents. Bill thickness: 0.0043 inches.','Planes: about 36,000 feet. Building not to scale.']:t>s(8)-.05?['The term also covers payments to other companies.','']:['A US judge banned exclusive deals, but not the payments.','Appeals were still pending in late 2026.'];
- return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(540 ${sy}) scale(${z}) translate(${-cx} ${-wy})">${b}</g>${u}<rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(2)&&t<s(10)?(t>s(6)+.1&&t<s(8)-.05?M('strip',()=>{S(800);return cr(150,1494,780,80,C.wh,4,'s2')}):'')+fp.map((l,i)=>`<text x="540" y="${1526+i*32}" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${t>s(6)+.1&&t<s(8)-.05?C.pl:C.wh}">${l}</text>`).join(''):''}</svg>`};
+ const fp=t<s(3)-.1?['Safari starts with Google. You can change it in settings.']:t<s(4)?['A US judge banned exclusive deals, but not the payments.','Appeals were still pending in late 2026.']:t<s(6)?['2022, from US court documents. Bill thickness: 0.0043 inches.','Planes: about 36,000 feet. Building not to scale.']:['Ads from searches in Safari. The 36% share comes from','2023 court testimony. Google has other costs too.'],near=t<s(3)-.1;
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(540 ${sy}) scale(${z}) translate(${-cx} ${-wy})">${b}</g>${u}<rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(2)+.5&&t<s(9)?(near?M('strip',()=>{S(800);return cr(150,1494,780,48,C.wh,4,'s2')}):'')+fp.map((l,i)=>`<text x="540" y="${1526+i*32}" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${near?C.pl:C.wh}">${l}</text>`).join(''):''}</svg>`};

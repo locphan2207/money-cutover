@@ -10,16 +10,15 @@ Shape of every short (9 or 10 lines, 30 to 36 seconds):
 |---|---|---|
 | 1. Hook | A question everyone has already wondered | "Why does movie popcorn cost so much?" |
 | 2. Signature | Always the same words | "Let's cut it open." |
-| 3. Setup | The amount we follow | "Say you buy a $10 ticket, and $10 of snacks." |
-| 4 to 6. The cut | Where the money goes, then where it stays | "The other $8 stays here." |
-| 7. Fair play | What the number leaves out | "It still has to cover staff, rent and the lights." |
-| 8. The surprise | The best fact, saved for last | "Same ten dollars. But the theater keeps almost twice as much from the snacks." |
+| 3 to 4. The problem | One simple situation, with small round numbers | "You pay $10 for a movie ticket. About $6 of that goes to the movie studio." |
+| 5 to 7. The reason | Each line follows from the one before | "So it needs to make money another way. Snacks." |
+| 8. The answer | Starts with "That's why" and answers the hook in plain words | "That's why popcorn costs so much. It helps keep the theater open." |
 | 9. Close | Always the same words | "What should we cut open next?" |
 
 - Use short spoken sentences, one idea each. Dry and a little funny, never hype.
-- **The ending: the most surprising true thing, then stop.** No summary, no lesson, no advice, no riddle. The user turned down all of those, including "So maybe it's not X. Maybe it's Y." Read the last line alone: it should make someone think "huh, I didn't know that".
-- A money word is fine only when the story makes people curious what it's called, as with Google.
-- Put the fairness line before the ending, not after it.
+- **One point per video, and say it out loud.** Before writing, finish this sentence: "[Hook question]? Because ___." Every line must help that answer. Cut the rest, even good facts. The user found earlier versions hard to understand because they gave numbers and left the viewer to work out the answer.
+- Read the script to the end as a stranger. Each line should lead to the next with "so", "but" or "because".
+- No riddles, advice, lessons or finance terms at the end. The user turned them all down.
 - Turn billions into $10 or $100. Say "about" when rounding.
 - Two or three numbers at most. A viewer remembers one.
 - `say` is for the voice: spell numbers out, and add a comma where it should breathe. `cap` is what appears on screen: use digits, `$` and curly apostrophes. The words must match.

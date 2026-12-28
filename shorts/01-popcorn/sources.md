@@ -7,9 +7,11 @@
 | Line in the filing | Amount | In the video |
 |---|---|---|
 | Admissions revenue | $1,544.7M | The $10 ticket |
-| Film rentals and advertising | $877.0M | 877.0 / 1,544.7 = 56.8%, so $5.70 leaves and $4.30 stays |
+| Film rentals and advertising | $877.0M | 877.0 / 1,544.7 = 56.8%, so about $6 goes to the studio and about $4 stays |
 | Concession revenue | $1,227.2M | The $10 of snacks |
 | Concession supplies | $240.5M | 240.5 / 1,227.2 = 19.6%, so about $2 on food and $8 stays |
+
+"It helps keep the theater open" is our explanation of why snacks cost so much. It fits these numbers, but it isn't a quote from Cinemark.
 
 ## Post caption
 
