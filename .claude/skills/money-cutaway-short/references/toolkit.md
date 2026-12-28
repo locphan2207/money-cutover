@@ -35,6 +35,8 @@
 | Money stored underground (`vault`) | `02-concert` |
 | Crowd, stage, stall, queue | `02-concert` |
 | 100 little shops changing color, `$100` as 100 coins, three piles compared | `03-mcdonalds` |
+| Object falling into a hole drawn to scale, weights landing on it, people lifting it out | `04-rivian` |
+| Car, showroom, confetti | `04-rivian` |
 
 `M(key,fn)` in `02-concert` draws a shape once and reuses it. Use it when there are many objects. The key must be different for each different shape: two shapes sharing a key once put a pink hill where a burger should be.
 
