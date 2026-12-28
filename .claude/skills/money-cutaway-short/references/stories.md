@@ -8,13 +8,13 @@ Numbers here came from search excerpts in December 2026. Look them up again befo
 |---|---|---|---|---|
 | 01 | Why does movie popcorn cost so much? | Cinemark keeps about $4.30 of a $10 ticket and $8 of $10 of snacks | Trucks drive off with half the ticket and one scoop of popcorn | Made. User still to check the numbers |
 | 02 | Who really makes money when you go to a concert? | Live Nation keeps about $3 of $100 from concerts, $37 from tickets | The tiny ticket booth has the deeper vault | Made. User still to check the numbers |
-| 03 | Does McDonald's sell burgers or rent? | $10.4B in rent, $9.7B in sales at restaurants it runs (2025) | Cut it open: the money is in the ground underneath | Next |
-| 04 | What were Blockbuster's late fees worth? | $796M in 2000, about 16 times the $50M Netflix reportedly asked for | 16 little Netflixes inside one late-return box | To do |
+| 03 | Does McDonald's sell burgers? Or rent? | Of every $100 that came in: $39 rent, $36 its own restaurants, $25 fees and other (2025) | Dig under the restaurant: rent is the deepest pile | Made. User still to check the numbers |
+| 04 | What were Blockbuster's late fees worth? | $796M in 2000, about 16 times the $50M Netflix reportedly asked for | 16 little Netflixes inside one late-return box | Next |
 | 05 | Is Delta an airline or a credit card? | $8.2B from American Express, $5.8B total operating profit | A plane held up by a giant credit card | To do |
 | 06 | How were more GameStop shares sold short than were available to trade? | About 123% | One coat lent, sold and lent again: 123 owed, 100 exist | To do |
 
 **Careful with**
-- McDonald's: rent is money coming in, and so are sales. Neither is profit. The $9.7B leaves out sales at franchised restaurants.
+- McDonald's: rent is money coming in, not profit. Not every franchise owner pays rent (some only pay fees), so say "many".
 - Blockbuster: its former CEO disputes that serious Netflix talks happened.
 - Delta: the $8.2B is money coming in, not profit. Never say the card earns more than the airline.
 - GameStop: a history lesson about how short selling works, never a trade idea.

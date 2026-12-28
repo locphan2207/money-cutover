@@ -1,0 +1,13 @@
+[
+  {"say": "Does McDonald's sell burgers? Or rent?", "cap": "Does McDonald’s sell burgers? Or rent?", "gap": 0.2},
+  {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"say": "Out of every hundred McDonald's, about ninety-five are run by someone else.", "cap": "Out of every 100 McDonald’s, about 95 are run by someone else.", "gap": 0.35},
+  {"say": "Those owners pay fees to use the name. And many of them pay McDonald's rent.", "cap": "Those owners pay fees to use the name. And many of them pay McDonald’s rent.", "gap": 0.45},
+  {"say": "So let's dig. Here's every hundred dollars that came in, in twenty twenty-five.", "cap": "So let’s dig. Here’s every $100 that came in, in 2025.", "gap": 0.4},
+  {"say": "About thirty-six came from the restaurants it runs itself.", "cap": "About $36 came from the restaurants it runs itself.", "gap": 0.45},
+  {"say": "But thirty-nine came from rent.", "cap": "But $39 came from rent.", "gap": 0.7},
+  {"say": "The rest was mostly fees. And this is money coming in, not profit.", "cap": "The rest was mostly fees. And this is money coming in, not profit.", "gap": 0.45},
+  {"say": "So maybe it's not just a burger company.", "cap": "So maybe it’s not just a burger company.", "gap": 0.2},
+  {"say": "Maybe it's a landlord, that smells like fries.", "cap": "Maybe it’s a landlord that smells like fries.", "gap": 1.0},
+  {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]

@@ -42,7 +42,7 @@ build/                       output, not committed
 
 ## Look for these on the contact sheet
 
-Each of these happened in the first two shorts:
+Each of these has happened before:
 
 - An object the same color as what is behind it (red scissors on red doors, a pale ticket on a white wall)
 - Labels overlapping each other or sitting under the caption
@@ -50,6 +50,7 @@ Each of these happened in the first two shorts:
 - Anything important below y=1600, where Reels and Shorts put their buttons
 - Light beams or crowds spilling outside the building
 - Leftover objects behind the closing card
+- Labels that get too small when the camera pulls back: aim for at least 26 pixels on screen
 - A big empty wall: fill it with something that belongs there, or make the objects larger
 
 ## When the user gives feedback

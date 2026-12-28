@@ -34,8 +34,9 @@
 | Camera moving between places (`K`, `cam`) | `02-concert` |
 | Money stored underground (`vault`) | `02-concert` |
 | Crowd, stage, stall, queue | `02-concert` |
+| 100 little shops changing color, `$100` as 100 coins, three piles compared | `03-mcdonalds` |
 
-`M(key,fn)` in `02-concert` draws a shape once and reuses it. Use it when there are many objects. The key must be different for each different shape.
+`M(key,fn)` in `02-concert` draws a shape once and reuses it. Use it when there are many objects. The key must be different for each different shape: two shapes sharing a key once put a pink hill where a burger should be.
 
 Anything sized by a number must be to scale: coin counts and pile heights are the data.
 
