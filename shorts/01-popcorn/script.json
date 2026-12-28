@@ -1,0 +1,12 @@
+[
+  {"say": "Why does movie popcorn cost so much?", "cap": "Why does movie popcorn cost so much?", "gap": 0.2},
+  {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"say": "Say you buy a ten dollar ticket, and ten dollars of snacks.", "cap": "Say you buy a $10 ticket, and $10 of snacks.", "gap": 0.3},
+  {"say": "At Cinemark, more than half of your ticket leaves the building, to pay for the movie.", "cap": "At Cinemark, more than half of your ticket leaves the building, to pay for the movie.", "gap": 0.75},
+  {"say": "But the snacks? Only about two dollars goes on the food.", "cap": "But the snacks? Only about $2 goes on the food.", "gap": 0.7},
+  {"say": "The other eight stays here.", "cap": "The other $8 stays here.", "gap": 0.55},
+  {"say": "It still has to cover staff, rent and the lights. But it's almost twice what the ticket left behind.", "cap": "It still has to cover staff, rent and the lights. But it’s almost twice what the ticket left behind.", "gap": 0.4},
+  {"say": "So maybe it's not a movie theater that sells popcorn.", "cap": "So maybe it’s not a movie theater that sells popcorn.", "gap": 0.2},
+  {"say": "Maybe it's a popcorn stand, that shows movies.", "cap": "Maybe it’s a popcorn stand that shows movies.", "gap": 0.9},
+  {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]

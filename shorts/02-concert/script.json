@@ -1,0 +1,11 @@
+[
+  {"say": "Who really makes money, when you go to a concert?", "cap": "Who really makes money when you go to a concert?", "gap": 0.2},
+  {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"say": "In twenty twenty-five, Live Nation's concerts brought in about twenty-one billion dollars.", "cap": "In 2025, Live Nation’s concerts brought in about $21 billion.", "gap": 0.35},
+  {"say": "But from every hundred dollars, it kept about three. Most of the rest paid for the show.", "cap": "But from every $100, it kept about $3. Most of the rest paid for the show.", "gap": 0.45},
+  {"say": "Now look at the little booth outside. That's Ticketmaster. Same company.", "cap": "Now look at the little booth outside. That’s Ticketmaster. Same company.", "gap": 0.45},
+  {"say": "From every hundred dollars there, it kept about thirty-seven.", "cap": "From every $100 there, it kept about $37.", "gap": 0.6},
+  {"say": "Now dig down. The booth is about one seventh the size. But it made more profit, than all those concerts.", "cap": "Now dig down. The booth is about one seventh the size. But it made more profit than all those concerts.", "gap": 0.6},
+  {"say": "The band fills the seats. The booth fills the vault.", "cap": "The band fills the seats. The booth fills the vault.", "gap": 0.8},
+  {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]
