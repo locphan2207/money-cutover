@@ -10,11 +10,13 @@ Numbers here came from search excerpts in December 2026. Look them up again befo
 | 02 | Who really makes money when you go to a concert? | Live Nation keeps about $3 of $100 from concerts, $37 from tickets | The tiny ticket booth has the deeper vault | Made. User still to check the numbers |
 | 03 | Does McDonald's sell burgers? Or rent? | Of every $100 that came in: $39 rent, $36 its own restaurants, $25 fees and other (2025) | Dig under the restaurant: rent is the deepest pile | Made. User still to check the numbers |
 | 04 | You buy a Rivian. Does Rivian make money? | Per vehicle in 2025: lost $10,000 making it, made $14,000 on software and services, lost $86,000 after all costs | The car drops into a hole drawn to scale, and investors lift it out | Made. User still to check the numbers |
-| 05 | What were Blockbuster's late fees worth? | $796M in 2000, about 16 times the $50M Netflix reportedly asked for | 16 little Netflixes inside one late-return box | Next |
-| 06 | Is Delta an airline or a credit card? | $8.2B from American Express, $5.8B total operating profit | A plane held up by a giant credit card | To do |
-| 07 | How were more GameStop shares sold short than were available to trade? | About 123% | One coat lent, sold and lent again: 123 owed, 100 exist | To do |
+| 05 | Why does Google pay Apple billions? | $36 of every $100 from Safari search ads, about $20B in 2022 | $20B in $100 bills, stacked twice as high as planes fly. Then the search box hangs in a gold frame | Made. User still to check the numbers |
+| 06 | What were Blockbuster's late fees worth? | $796M in 2000, about 16 times the $50M Netflix reportedly asked for | 16 little Netflixes inside one late-return box | Next |
+| 07 | Is Delta an airline or a credit card? | $8.2B from American Express, $5.8B total operating profit | A plane held up by a giant credit card | To do |
+| 08 | How were more GameStop shares sold short than were available to trade? | About 123% | One coat lent, sold and lent again: 123 owed, 100 exist | To do |
 
 **Careful with**
+- Google and Apple: the court case is still moving. Check the news on posting day.
 - Rivian: use the full year. The third quarter of 2026 was helped by a one-time tariff refund and regulatory credits. Per-vehicle numbers are our own division, so say so on screen. Never hint at where the stock goes.
 - McDonald's: rent is money coming in, not profit. Not every franchise owner pays rent (some only pay fees), so say "many".
 - Blockbuster: its former CEO disputes that serious Netflix talks happened.
@@ -42,6 +44,7 @@ A story passes if: most people know the thing, the number is surprising, it can 
 - Live Nation: https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm
 - McDonald's: https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm
 - Rivian: https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm
+- Google and Apple: https://www.cnbc.com/2023/11/14/google-pays-apple-36percent-of-safari-search-revenue-sundar-pichai.html
 - Blockbuster: https://www.sec.gov/Archives/edgar/data/0001085734/000093066102000951/d10k.txt
 - Netflix offer: https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html
 - Delta: https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm

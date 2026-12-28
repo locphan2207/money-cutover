@@ -1,0 +1,13 @@
+[
+  {"say": "Why does Google pay Apple billions of dollars?", "cap": "Why does Google pay Apple billions?", "gap": 0.2},
+  {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"say": "Say people search on their iPhones, and Google makes one hundred dollars from the ads.", "cap": "Say people search on their iPhones, and Google makes $100 from the ads.", "gap": 0.45},
+  {"say": "About thirty-six dollars goes to Apple.", "cap": "About $36 goes to Apple.", "gap": 0.8},
+  {"say": "In twenty twenty-two, that added up to about twenty billion dollars.", "cap": "In 2022, that added up to about $20 billion.", "gap": 0.3},
+  {"say": "Stacked in hundred dollar bills, it's about twice as high as planes fly.", "cap": "Stacked in $100 bills, it’s about twice as high as planes fly.", "gap": 0.7},
+  {"say": "And for what? To be the search box that's already there.", "cap": "And for what? To be the search box that’s already there.", "gap": 0.4},
+  {"say": "You can change it in settings. Google is betting you won't.", "cap": "You can change it in settings. Google is betting you won’t.", "gap": 0.6},
+  {"say": "So maybe it's not just a search box.", "cap": "So maybe it’s not just a search box.", "gap": 0.2},
+  {"say": "Maybe it's the priciest rectangle on your phone.", "cap": "Maybe it’s the priciest rectangle on your phone.", "gap": 1.0},
+  {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]
