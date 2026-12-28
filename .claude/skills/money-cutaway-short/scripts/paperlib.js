@@ -12,6 +12,12 @@ const G=(b,x=0,y=0,k=1,r=0,ky=k)=>k<=0?'':`<g transform="translate(${x.toFixed(1
 const hill=(y,c,a,k)=>{let p=[[-40,1980],[-40,y]];for(let x=0;x<=1140;x+=60)p.push([x,y+Math.sin(x/190+k)*a+jt(6)]);p.push([1140,1980]);return poly(p,c)};
 const pop=(r,i)=>{S(500+i);return blob(0,0,r,i%4?C.wh:'#ffe6a3')};
 const tag=(l,x,y,k,w,sz,c=C.pl,tc=C.gd)=>{S(l.length*7+3);return G(cr(-w/2,-sz*.72,w,sz*1.3,c,4,'s2')+T(0,sz*.36,sz,l,tc),x,y,k)};
+// The channel name. MONEY is cut in two, centred on 0,0, and the cut rises to the right.
+const wmMoney=(ink=C.wh)=>{const z=[[-740,37],[-390,22],[-140,-3],[160,-25],[460,-48],[740,-73]],d=u=>`M${u?'-740 -500H740':'-740 500H740'}L${z.slice().reverse().map(p=>p.join(' ')).join('L')}Z`,m=T(0,87,255,'MONEY',ink);
+ return [[1,26,-16],[0,-14,14]].map(([u,x,y])=>`<clipPath id="z${u}"><path d="${d(u)}"/></clipPath><g filter="url(#sh)"><g transform="translate(${x} ${y})"><g clip-path="url(#z${u})">${m}</g></g></g>`).join('')};
+const wmCut=()=>{S(21);return cr(-372,-98,744,192,C.tm,8)+T(0,50,150,'CUTAWAY',C.gd)};
+// The end card that lands on the closed building in every short. start = when it lands.
+const nameCard=(t,start,x=540,y=835)=>{const k=back(P(t,start,.4));if(k<=0)return'';S(33);return G(cr(-385,-225,770,450,C.wh,9)+G(wmMoney(C.pl),0,-82,.7)+G(wmCut(),0,112,.7,-3),x,y,k,-2)};
 const DEFS=`<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="3" dy="9" stdDeviation="6" flood-color="#2a0f3a" flood-opacity=".38"/></filter><filter id="s2" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="1" dy="4" stdDeviation="2" flood-color="#2a0f3a" flood-opacity=".4"/></filter><pattern id="grp" width="1080" height="1920" patternUnits="userSpaceOnUse"><image href="GRAIN" width="1080" height="1920" opacity=".2"/></pattern></defs>`;
 const mx=document.createElement('canvas').getContext('2d');
 function caption(t){let i=L.findIndex((l,j)=>t>=l.s-.07&&t<(L[j+1]?Math.min(L[j+1].s-.07,l.e+.5):l.e+1.3));if(i<0)return'';const l=L[i],ws=l.cap.split(' '),big=i==0,z=big?86:62;mx.font=`${z}px "Bagel Fat One"`;

@@ -40,7 +40,7 @@ Shape of every short (9 or 10 lines, 30 to 36 seconds):
 
 - The building with a tomato sign on top, and the hook object huge in front of it
 - Scissors cut upward during "Let's cut it open.", then the front swings open
-- The front closes at the end, and the white "Money Cutaway" card lands on it
+- The front closes at the end, and the name card lands on it (`nameCard`)
 - The voice (`af_heart`, speed 1.08) and the theme tune, both set in the scripts
 
 ## Layout (1080 x 1920)

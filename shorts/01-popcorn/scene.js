@@ -53,5 +53,5 @@ window.draw=t=>{t=Math.floor(t*15+.001)/15;let b=room(),front='';
  // hook bucket
  const hb=P(t,s(1)-.1,.45);if(hb<1)b+=G(bucket('$10'),540,lp(1250,2500,hb*hb)-Math.sin(hb*Math.PI)*200,2.15*(1+.03*Math.sin(t*9)),Math.sin(t*7)*2.5);
  // end label
- const en=back(P(t,s(9)+.95,.4));if(en>0){S(33);b+=G(cr(-330,-150,660,300,C.wh,8)+T(0,-22,118,'Money',C.pl)+T(0,96,118,'Cutaway',C.tm),540,850,en,-3)}
+ b+=nameCard(t,s(9)+.95);
  const k=cam(t);return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(560 1080) scale(${k}) translate(-560 -1080)">${stat()}${b}</g><rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(3)&&t<s(9)?`<text x="540" y="1526" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${C.pl}">Cinemark, 2025. Film costs include advertising.</text><text x="540" y="1558" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${C.pl}">Snack cost is supplies only.</text>`:''}</svg>`};

@@ -18,6 +18,8 @@
 - `G(shape,x,y,scale,rotate,scaleY)`: move, size and turn. Draw a shape around 0,0 and place it with `G`. Scale 0 hides it.
 - `rnd(i)`: a repeatable random number, for scattering.
 - `caption(t)`: the captions. Put it last, above everything. `DEFS` goes first inside the SVG.
+- `nameCard(t,start)`: the end card with the channel name. Use it in every short, landing about 0.95 s into the last line.
+- `wmMoney(ink)`, `wmCut()`: the two halves of the name, if you need it elsewhere.
 - Final paper grain: `<rect width="1080" height="1920" fill="url(#grp)"/>`, just before the caption.
 
 ## Worth copying
