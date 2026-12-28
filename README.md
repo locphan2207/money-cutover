@@ -14,6 +14,7 @@ Claude follows the skill in `.claude/skills/money-cutaway-short/`. It holds the 
 |---|---|
 | `shorts/` | One folder per video: script, drawing, sound and sources |
 | `.claude/skills/money-cutaway-short/` | How videos are made |
+| `brand/` | Profile picture, name and YouTube banner |
 | `archive/` | The first long-video test |
 
 Finished videos live in Google Drive, in `short_videos`, not here.

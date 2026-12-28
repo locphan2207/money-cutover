@@ -4,4 +4,3 @@ node_modules/
 __pycache__/
 *.mp4
 *.wav
-brand/profile-?.png

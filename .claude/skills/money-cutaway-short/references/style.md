@@ -57,3 +57,11 @@ Shape of every short (9 or 10 lines, 30 to 36 seconds):
 ## The post caption
 
 Two short lines with the surprise, then "What should we cut open next?", then the source, what the number leaves out, and "Educational only, not financial advice."
+
+## Brand files
+
+In `brand/`, drawn by `brand/logo.js`. The user chose these two from 13 options:
+
+- **Layers** (`profile.png`): the profile picture. Torn paper rings going down to a coin.
+- **Cut Wordmark** (`wordmark.png`, and `wordmark-dark.png` for light backgrounds): the name. Too small to read as a profile picture, so keep it for banners, covers and end cards.
+- `banner.png`: the YouTube banner, both together. Keep words inside the middle 1546 x 423, the part every device shows.
