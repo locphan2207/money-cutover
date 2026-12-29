@@ -18,7 +18,7 @@ Search until you can answer all of these. Write the answers in `sources.md`, wit
 
 Then:
 
-- Open the real document (annual report, results, ruling, study) for every number in the script. A search result is a hint, not a source. Try opening one early: cloud sessions often block these sites, and the user can allow them in the environment's network settings. If a page still won't open, find the same fact in a second independent place, and tell the user which facts you couldn't open.
+- Open the real document (annual report, results, ruling, study) for every number in the script. A search result is a hint, not a source. Try opening one early: cloud sessions often block these sites, and the user can allow them in the environment's network settings. In December 2026, Rivian's newsroom and PBS opened (Rivian's text is in the page's `__NEXT_DATA__`). The SEC wants a contact email from automated readers, so ask the user first and never send theirs without a yes. McDonald's refuses automated readers. If a page still won't open, find the same fact in a second independent place, and tell the user which facts you couldn't open.
 - Keep the terms straight: money coming in, money left after making the product, and money left after everything are three different things.
 - If two sources disagree, find out why before using either.
 

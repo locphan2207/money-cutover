@@ -51,7 +51,9 @@ Explains the cause (a factory needs to build enough cars) with one easy example,
 > It still loses money overall, because it also pays for stores, staff and designing new cars.
 > So Volkswagen pays to get software that works. And Rivian uses the money to try to get big enough to make a profit.
 
-Careful: "making more than they cost" is gross profit, $176M in the third quarter of 2026, with software included and help from one-time items. Cars alone were still slightly negative, and the overall loss was $913M. Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
+Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) for the third quarter of 2026: the R2 is its best seller, and gross profit was $176M. Not yet opened: the size of Volkswagen's deal and its earlier software trouble.
+
+Careful: the $176M is cars and software together. Software made $256M and cars alone still lost $80M, with help from a tariff refund and regulatory credits. The overall loss was $913M, down from $1,173M a year earlier. Part of Volkswagen's money is a loan ($1B in October 2026), so say "puts in", not "gives". Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
 
 ## Waiting for the user's yes
 
@@ -67,6 +69,8 @@ Careful: "making more than they cost" is gross profit, $176M in the third quarte
 > Live Nation says that's wrong, and it's asking the judge to throw it out.
 > If the judge says no, the company could be split in two. Then a hall could switch ticket companies without losing concerts.
 > But right now, the same company has the concerts and the tickets. That's why it's always Ticketmaster.
+
+Checked in the [AP report on PBS](https://www.pbs.org/newshour/politics/ticketmaster-and-live-nation-had-monopoly-over-big-concert-venues-jury-finds): the verdict, $1.72, 22 states, and a possible breakup. Not yet opened: the threats testimony, and what has happened since April 2026.
 
 Careful: Live Nation denies threatening halls. $1.72 is only for tickets at major concert venues. Check the news on posting day.
 
