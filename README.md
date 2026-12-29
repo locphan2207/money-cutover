@@ -2,33 +2,44 @@
 
 Short paper-cut videos that explain one surprising thing about money.
 
-Open this repo in Claude Code and ask for what you want:
+Open this repo in Claude Code and run the team:
 
-- "Make the next short"
+```
+/team-lead
+```
+
+With nothing after it, the team makes the next story in the queue. Or say what you want:
+
+- `/team-lead Blockbuster's late fees`
 - "Make the coins fall slower in the concert one"
 - "Give me five new story ideas"
 - "Review the Google one before I post it"
 
-Claude has two roles. One makes the videos (`money-cutaway-creator`: workflow, style rules, story queue and tools). The other reviews them before they are posted (`money-cutaway-reviewer`).
+**How a video gets made**
+
+1. `script-writer` finds the story, researches it and writes the script.
+2. `reviewer` audits the script. If it says FIX FIRST, the script goes back to the writer.
+3. Once it says READY, `video-maker` draws the video in the channel's design and stores it in Google Drive.
+
+`team-lead` runs these steps and tells you how it went.
 
 | Folder | What's in it |
 |---|---|
-| `shorts/` | One folder per video: script, drawing, sound and sources |
-| `.claude/skills/money-cutaway-creator/` | How videos are made |
-| `.claude/skills/money-cutaway-reviewer/` | How videos are checked |
+| `shorts/` | One folder per video: script, sources, review, drawing and sound |
+| `.claude/skills/` | The four roles: `team-lead`, `script-writer`, `reviewer`, `video-maker` |
 | `brand/` | Profile picture, name and YouTube banner |
 | `archive/` | The first long-video test |
 
-Finished videos live in Google Drive, in `short_videos`, not here.
+Finished videos live in Google Drive, in the `Money Cutover` folder, not here.
 
 **To build one yourself:** run `setup.sh` once, then `make.sh`. You need Python, Node with Playwright, and ffmpeg.
 
 ```bash
-bash .claude/skills/money-cutaway-creator/scripts/setup.sh
+bash .claude/skills/video-maker/scripts/setup.sh
 ```
 
 ```bash
-bash .claude/skills/money-cutaway-creator/scripts/make.sh shorts/01-popcorn final
+bash .claude/skills/video-maker/scripts/make.sh shorts/01-popcorn final
 ```
 
 The two fonts are under the SIL Open Font License, included next to them.

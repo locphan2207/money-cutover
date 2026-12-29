@@ -3,7 +3,7 @@
 //   wordmark.png  transparent name ("Cut Wordmark")
 //   wordmark-dark.png  the same, for light backgrounds
 //   banner.png    2560x1440   YouTube banner; words stay inside the 1546x423 middle that every device shows
-const {chromium}=require('playwright'),fs=require('fs'),K='.claude/skills/money-cutaway-creator/',b64=f=>fs.readFileSync(f).toString('base64');
+const {chromium}=require('playwright'),fs=require('fs'),K='.claude/skills/video-maker/',b64=f=>fs.readFileSync(f).toString('base64');
 const page=()=>{
  const wrap=(w,h,bg,b,grain=1)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" font-family="Bagel Fat One">${DEFS}${bg?`<rect width="${w}" height="${h}" fill="${bg}"/>`:''}${b}${grain?`<rect width="${w}" height="${h}" fill="url(#grp)"/>`:''}</svg>`;
  const disc=(cx,cy,r,c,n,w,f)=>{const p=[];for(let i=0;i<n;i++){const a=i/n*6.2832;p.push([cx+Math.cos(a)*(r+jt(w)),cy+Math.sin(a)*(r+jt(w))])}return poly(p,c,f)};

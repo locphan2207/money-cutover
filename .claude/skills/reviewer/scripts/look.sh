@@ -2,7 +2,7 @@
 # look.sh shorts/<name> [video.mp4]   Checks a finished video and makes sheets of frames: two for each line, read from the video itself.
 set -euo pipefail
 cd "$(dirname "$0")/../../../.."; EP=${1%/}; N=$(basename "$EP"); B=build/$N; V=${2:-$B/$N.mp4}; O=$B/review
-[ -f "$V" ] && [ -f "$B/timing.json" ] || { echo "No finished video for $N. Make it first: bash .claude/skills/money-cutaway-creator/scripts/make.sh $EP final"; exit 1; }
+[ -f "$V" ] && [ -f "$B/timing.json" ] || { echo "No finished video for $N. Make it first: bash .claude/skills/video-maker/scripts/make.sh $EP final"; exit 1; }
 [ "$V" -nt "$EP/script.json" ] && [ "$V" -nt "$EP/scene.js" ] || echo "WARNING: the script or drawing is newer than this video"
 mkdir -p "$O"; rm -f "$O"/f*.jpg "$O"/sheet*.jpg
 F=$(fc-match -f '%{file}' sans 2>/dev/null || true)

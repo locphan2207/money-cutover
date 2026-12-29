@@ -18,7 +18,7 @@ Search until you can answer all of these. Write the answers in `sources.md`, wit
 
 Then:
 
-- Open the real document (annual report, results, ruling, study) for every number in the script. A search result is a hint, not a source. Try opening one early: cloud sessions often block these sites, and the user can allow them in the environment's network settings. In December 2026, Rivian's newsroom and PBS opened (Rivian's text is in the page's `__NEXT_DATA__`). The SEC wants a contact email from automated readers, so ask the user first and never send theirs without a yes. McDonald's refuses automated readers. If a page still won't open, find the same fact in a second independent place, and tell the user which facts you couldn't open.
+- Open the real document (annual report, results, ruling, study) for every number in the script. A search result is a hint, not a source. Try opening one early: cloud sessions often block these sites, and the user can allow them in the environment's network settings. In December 2026, Rivian's newsroom and PBS opened (Rivian's text is in the page's `__NEXT_DATA__`). The SEC wants a contact email from automated readers, so never send the user's: report it as a page you couldn't open. McDonald's refuses automated readers. If a page still won't open, find the same fact in a second independent place, and list in your report which facts you couldn't open.
 - Keep the terms straight: money coming in, money left after making the product, and money left after everything are three different things.
 - Open up any total before using it. "Cars and software together made money" was true for Rivian, but its cars alone lost money, and more than half of its software sales came from Volkswagen. The parts were the real story.
 - Small print can't rescue a spoken line. If a viewer who only listens would believe something wrong, change the line.
@@ -62,7 +62,18 @@ If something really happened that proves the point, use it. A made-up example ex
 | "Maybe it's the priciest rectangle on your phone." | A riddle | A plain answer |
 | "You could be left with a fryer, and nowhere to put it." | A joke, not a reason | The true story of the couple in Florida |
 
-## Check it before the user sees it
+## Being fair with numbers
+
+- Write small print for every line with a number: company, year, and what is left out. It stays on screen while the line is spoken. Say when prices are made-up examples or our own math.
+- Call something profit only if it is. Money coming in is not profit. If a measure is adjusted, say so in the small print.
+- Company-wide averages are not one product: say "snacks", not "popcorn".
+- If a story is disputed, use "reportedly" or drop it.
+
+## The post caption
+
+Two short lines with the surprise, then "What should we cut open next?", then the source, what the number leaves out, and "Educational only, not financial advice."
+
+## Check it before the reviewer sees it
 
 The user got tired of finding the problems. That is your job. Read the script one line at a time as someone who has never heard of any of this, and write down the question each line leaves in your head. If the next line doesn't answer it, fix the script. Then check:
 
@@ -74,14 +85,14 @@ The user got tired of finding the problems. That is your job. Read the script on
 - [ ] Does the last line answer the first?
 - [ ] Is my most interesting fact in the script, not in my notes to the user?
 
-Fix everything you find, then use the `money-cutaway-reviewer` skill, which reads it with fresh eyes. Then show the user the full script, a short list of facts you couldn't confirm, and one question. **Get a yes before drawing.**
+Fix everything you find before you hand it over. The reviewer is there to catch what you can't see, not what you didn't check.
 
-## When the user points at a line
+## When someone points at a line
 
 - The line is a symptom. Find what is missing behind it, and fix the whole script around that. Swapping one line, or only the ending, never worked.
-- If the user says a fact is wrong or missing, look it up before answering. Say what is right and what isn't. Don't just agree, and don't defend.
+- If they say a fact is wrong or missing, look it up before answering. Say what is right and what isn't. Don't just agree, and don't defend.
 - Keep what already works. Being told off once is not a reason to throw away a good script.
-- Check the other scripts for the same problem.
+- Check the other scripts for the same problem, and say so in your report if one has it.
 
 ## Length
 

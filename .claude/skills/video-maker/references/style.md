@@ -1,20 +1,6 @@
 # Style
 
-How to draw it, and how to set the words on screen. How to write the script is in `writing.md`.
-
-## The words on screen
-
-- Every short opens with the question and "Let's cut it open.", and closes with "What should we cut open next?" Those two lines never change.
-- `say` is for the voice: spell numbers out, and add a comma where it should breathe. `cap` is what appears on screen: use digits, `$` and curly apostrophes. The words must match.
-- Long lines are fine in the script, but split them into several captions so the screen never fills up with text.
-- `gap` is the pause after a line, in seconds: 0.2 to 0.6 normally, about 1.0 after "Let's cut it open." while the building opens, and 0.8 or more before the close.
-
-## Being fair with numbers
-
-- Small print stays on screen while numbers are shown: company, year, and what is left out. Say when prices are made-up examples or our own math.
-- Call something profit only if it is. Money coming in is not profit. If a measure is adjusted, say so in the small print.
-- Company-wide averages are not one product: say "snacks", not "popcorn".
-- If a story is disputed, use "reportedly" or drop it.
+How it should look. The words, the small print and the post caption come from the script writer.
 
 ## Pictures that explain
 
@@ -42,6 +28,7 @@ The picture acts out the line while it is being said. With the sound off and the
 - Lettering is Bagel Fat One. Only the small print uses National Park.
 - 15 drawings a second on purpose: it should feel like stop-motion.
 - Things drop, tear, slide, fold and stack, as paper would. They don't fade or glow.
+- Captions show a few words at a time and split long lines by themselves. The screen should never fill up with text.
 - People are simple paper figures, never a real person. Company names can appear as plain lettering. Don't copy logos.
 
 ## Always the same
@@ -61,10 +48,6 @@ The picture acts out the line while it is being said. With the sound off and the
 | Captions | 1445 |
 | Small print | 1526 and 1558 |
 | Keep empty | below 1600 |
-
-## The post caption
-
-Two short lines with the surprise, then "What should we cut open next?", then the source, what the number leaves out, and "Educational only, not financial advice."
 
 ## Brand files
 

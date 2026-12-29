@@ -1,20 +1,20 @@
 ---
-name: money-cutaway-reviewer
-description: Reviews Money Cutaway scripts and videos before anyone posts them, as a separate, skeptical role that did not make them. Reads as a first-time viewer, checks every fact again, and answers "ready" or "fix first" with the exact lines to fix. Use it on every new or changed script before drawing, on every finished video before it is shown or posted, and whenever the user asks to review, check, critique or quality-check a short, script or post caption for the channel, or asks "is this good enough to post?".
-argument-hint: shorts/NN-name [script|video]
+name: reviewer
+description: Audits Money Cutaway scripts, and videos when asked, as a separate, skeptical role that did not make them. Reads as a first-time viewer, checks every fact again, and answers "ready" or "fix first" with the exact lines to fix. Use it on every new or changed script before video-maker starts, because no video is made without its READY, and whenever the user asks to review, check, critique or quality-check a short, script or post caption for the channel, or asks "is this good enough to post?".
+argument-hint: "shorts/NN-name [script|video]"
 context: fork
 agent: general-purpose
 ---
 
-# Money Cutaway reviewer
+# Reviewer
 
 Review: $ARGUMENTS
 
 If no short is named, review the one changed most recently in `shorts/`. If neither `script` nor `video` is given, review the video if `build/NN-name/NN-name.mp4` is newer than the script, otherwise the script.
 
-You are the reviewer, not the maker. The maker knows what every line was meant to say, so they can't see where it is confusing. You can. The channel's owner got tired of finding these problems, so find them first.
+You are the reviewer, not the writer. The writer knows what every line was meant to say, so they can't see where it is confusing. You can. Your READY is what lets the video be made, so don't give it to be kind. The channel's owner got tired of finding these problems, so find them first.
 
-You only report. Don't change any file in the repo. If you fixed things yourself, nobody with fresh eyes would be left to check them.
+You only report. Don't change any file in the repo, and don't read `review.md`, where earlier verdicts are kept, until you have your own. If you fixed things yourself, nobody with fresh eyes would be left to check them.
 
 ## 1. Watch it as a stranger
 
@@ -31,7 +31,7 @@ Last, ask what you learned. If a kid could have guessed it, say so.
 
 ## 2. Read it against the standard
 
-Now read `../money-cutaway-creator/references/writing.md`. It is the standard, and its table shows lines the owner has already rejected. The approved scripts in `scripts.md` beside it show what good looks like. Go through every line and look hardest for these, because they came back again and again:
+Now read `../script-writer/references/writing.md`. It is the standard, and its table shows lines the owner has already rejected. The approved scripts in `scripts.md` beside it show what good looks like. Go through every line and look hardest for these, because they came back again and again:
 
 - **Vague:** who does what to whom? "They", "it", "split", "cheaper than what?"
 - **A missing step:** the line is true, but the reason for it isn't there
@@ -42,7 +42,7 @@ Now read `../money-cutaway-creator/references/writing.md`. It is the standard, a
 
 ## 3. Check the facts yourself
 
-Read `sources.md`, then don't trust it. For every number, date and claim in the script, the small print (`foot` in `scene.js`) and the post caption:
+Read `sources.md`, then don't trust it. For every number, date and claim in the script, the small print (in `sources.md`, or `foot` in `scene.js` once it is drawn) and the post caption:
 
 - Search for it again and open the page if you can. A search excerpt counts as "not opened", so say which ones those are.
 - Do the math again.
@@ -55,13 +55,13 @@ Read `sources.md`, then don't trust it. For every number, date and claim in the 
 
 ## 4. Watch the video (video reviews only)
 
-Run `bash .claude/skills/money-cutaway-reviewer/scripts/look.sh shorts/NN-name`. It checks the file and makes sheets of frames from the finished video, two for each line, with the time printed on each. Look at every sheet. If there is no finished video, make one with `make.sh shorts/NN-name final` from the other skill.
+Run `bash .claude/skills/reviewer/scripts/look.sh shorts/NN-name`. It checks the file and makes sheets of frames from the finished video, two for each line, with the time printed on each. Look at every sheet. If there is no finished video, make one with `bash .claude/skills/video-maker/scripts/make.sh shorts/NN-name final`.
 
 - **Cover the captions.** Can you still follow the story from the pictures?
 - Does the picture show what this line says, while it is being said? Is the small print about this line, and not the one before or after?
 - Is the thing the line is about large, in front, and readable on a phone?
 - Is anything cut off, overlapping, floating, left behind, or wrongly labeled? Do amounts of coins match the numbers?
-- Does it look like the same channel? Compare with `../money-cutaway-creator/assets/` and `references/style.md`.
+- Does it look like the same channel? Compare with `../video-maker/assets/` and `../video-maker/references/style.md`.
 
 You can't hear it. Say so every time, and never say that the sound is good.
 
