@@ -4,17 +4,20 @@ The point comes first: see "Get the point right first" in `SKILL.md`. This file 
 
 ## The writing
 
-Shape of every short (7 to 12 lines, 20 to 50 seconds). Take the time the explanation needs: popcorn needs 21 seconds, McDonald's needs 48. Longer is for explaining, never for extra facts.
+Shape of every short (8 to 13 lines, up to about 60 seconds). Take the time the explanation needs. Longer is for explaining, never for extra facts.
 
 | Part | Job | Example |
 |---|---|---|
 | 1. Hook | A question everyone has already wondered | "Why does movie popcorn cost so much?" |
 | 2. Signature | Always the same words | "Let's cut it open." |
-| 3 to 5. The reason | Each line follows from the one before | "Theaters could just charge more for the ticket. But then fewer people would come." |
-| 6. The answer | Finishes the thought, and is the most interesting line | "Which means the person with the giant popcorn is helping pay for your seat." |
-| 7. Close | Always the same words | "What should we cut open next?" |
+| 3. How it works | Who pays whom, and for what | "When you search on Google, you see ads. Companies pay Google for those ads." |
+| 4. The deal | What each side wants and gets | "So Google pays Apple to choose Google." |
+| 5. Why it's worth it | The surprising part, with one easy number | "Because Google still keeps $64." |
+| 6. Who loses, and what's happening now | The other side | "A judge said Google broke the law, because its deals kept other search engines out." |
+| 7. The answer | Answers the hook and closes the story | "Because keeping $64 is better than losing the whole $100." |
+| 8. Close | Always the same words | "What should we cut open next?" |
 
-Best examples to copy: `shorts/05-google/script.json` and `shorts/01-popcorn/script.json`.
+The model to copy is the Google script in `scripts.md`.
 
 - Use short spoken sentences, one idea each. Dry and a little funny, never hype.
 - Don't skip steps. Read it as someone who knows nothing: is every thing you mention introduced before it matters?
@@ -26,7 +29,7 @@ Best examples to copy: `shorts/05-google/script.json` and `shorts/01-popcorn/scr
 - The last line before the close answers the opening question directly.
 - End on the answer and stop. No riddle, advice, lesson, summary or finance term: the user turned them all down.
 - Turn billions into $10 or $100. Say "about" when rounding.
-- One number is plenty, and none is fine. Say when prices are made-up examples.
+- Two or three easy numbers at most, and none is fine. Say when prices are made-up examples.
 - `say` is for the voice: spell numbers out, and add a comma where it should breathe. `cap` is what appears on screen: use digits, `$` and curly apostrophes. The words must match.
 - `gap` is the pause after a line, in seconds: 0.2 to 0.6 normally, about 1.0 after "Let's cut it open." while the building opens, and 0.8 or more before the close.
 

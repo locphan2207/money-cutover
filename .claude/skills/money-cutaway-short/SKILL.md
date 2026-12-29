@@ -31,37 +31,43 @@ build/                       output, not committed
 
 This is where the first videos went wrong. They looked good and had true numbers, but the user found them unclear, then boring. Popcorn and Google were each remade several times because the point was never settled. A script takes minutes to change and a video takes much longer, so settle this before drawing anything.
 
-Write the point as one sentence that answers the question:
+Many scripts were turned down for being unclear, too narrow, one-sided or open-ended. The cause was always the same: starting from research and squeezing facts into short, neat lines. Do it in this order instead.
 
-> **Google pays Apple billions because most people never change their phone's settings.**
-> **Popcorn is expensive so the ticket can be cheaper.**
+**1. Explain it to a friend, with no notes.** Write what you'd actually say. If you can't, you don't understand it yet.
 
-It is ready when all of these are true:
+**2. Tell the whole story, not one side of it.** Before writing lines, answer all of these:
+- Who pays whom, how much, and what for?
+- What does **each** side get out of it? Why does the one paying think it's worth it?
+- Who loses?
+- What is happening with it now?
 
-1. **One short sentence,** in words you'd use with a friend. If it needs explaining, it isn't ready.
-2. **Not guessable.** If a kid could answer the question before watching, find a better reason or drop the story.
-3. **It answers why,** not how much. A number is proof, not the point.
-4. **True,** with a source, including the "because".
+**3. Make every line say who does what, and why.** This is the most common failure:
 
-| The same question | Why it failed or worked |
+| Too vague | Clear |
 |---|---|
-| "Maybe it's the priciest rectangle on your phone." | A riddle. The viewer says "what?" |
-| "There's a name for this: traffic acquisition cost." | A vocabulary lesson |
-| "Google keeps $64 of every $100, more than it gives away." | True of any deal, so it isn't interesting |
-| "Popcorn helps pay for staff, rent and lights." | Clear, but a kid could guess it |
-| "You could be left with a fryer, and nowhere to put it." | A joke pretending to be an explanation. The user called it "way too bs" |
-| "That's a pretty good reason not to mess with the fries." | Filler. It says nothing |
-| "This really happened. A couple in Florida ran their McDonald's for more than 20 years." | Better: a true story proves the point |
-| "Most people never change the setting." | Worked: short, surprising, and about the viewer |
+| "So they split the money." | "So Google pays Apple to choose Google. It gives Apple part of its ad money." |
+| "Those searches are worth a fortune." | "When you search on Google, you see ads. Companies pay Google for those ads." |
+| "Deals like this." | "Its deals kept other search engines out." |
 
-To find a better reason, ask "why don't they just do the obvious thing instead?" Why not raise the ticket price? Why pay, if people would pick Google anyway?
+**4. End by closing the story.** The last line answers the opening question, using what the viewer just learned: "So Google keeps paying. Because keeping $64 is better than losing the whole $100." If the viewer would ask "so what happened?" or "but what do they get?", it isn't finished.
 
-**Show the user the point and the 4 or 5 middle lines, and get a yes before drawing.** If they already approved that point, go ahead and make it. Send one idea, not a menu, and keep the message short: long tables of options wore the user out.
+**5. Then check every fact.** If a line needs a long footnote to be fair, change the line.
+
+`references/scripts.md` has the Google script the user called "GOOD". Read it before writing: it is the model.
+
+It also has to be:
+- **Not guessable.** If a kid could answer the question before watching, find a better reason. Asking "why don't they just do the obvious thing instead?" often finds one.
+- **Easy to follow.** One or two company names. No list of people, places and dates to remember.
+- **About the interesting part.** If the most surprising fact is sitting in your notes to the user instead of the script, the script is about the wrong thing. This happened with the Ticketmaster monopoly verdict.
+
+Turned down before: riddles ("the priciest rectangle on your phone"), finance terms, clever jokes posing as explanations ("left with a fryer, and nowhere to put it" was "way too bs"), and filler ("a pretty good reason not to mess with the fries").
+
+**Show the user the full script and get a yes before drawing.** Keep the message short.
 
 ## Steps
 
 1. **Check the facts first.** Look up each claim again, even ones in `stories.md`, because years roll over and companies change. Prefer the company's annual report, court documents or the study itself. Search excerpts are not the document: if you could only read excerpts, say so in `sources.md` and to the user. Also check anything the script states as current, since news can break it.
-2. **Settle the point** (above), then **write `script.json`,** 20 to 50 seconds, following `style.md`.
+2. **Settle the point** (above), then **write `script.json`,** up to about 60 seconds, following `style.md`.
 3. **Find the picture for the reason.** Each line should be something happening, clear with the sound off: a spider moving into settings nobody opens, a crowd leaving when the ticket price goes up. Coins and piles with labels explain a number, not a reason.
 4. **Draw `scene.js`** and run `make.sh shorts/NN-name` for the voice and a contact sheet at `build/NN-name/stills.jpg`. Look at it, and fix what is wrong. Then shoot the moments where things move with `node .../render.js shorts/NN-name stills 12.3,12.6,12.9`: most mistakes hide there.
 5. **Write `sound.py`,** then run `make.sh shorts/NN-name final`. It takes one to two minutes. Two videos can export at the same time.

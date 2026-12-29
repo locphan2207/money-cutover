@@ -4,13 +4,15 @@ Numbers here came from search excerpts in December 2026. Look them up again befo
 
 ## Made
 
-| # | Question | The point | Status |
-|---|---|---|---|
-| 01 | Why does movie popcorn cost so much? | Popcorn is expensive so the ticket can be cheaper | Remade around its point. User still to check the sources |
-| 02 | Who really makes money when you go to a concert? | None agreed | Old style. Needs a point, then a remake |
-| 03 | Why does every McDonald's taste the same? | Because McDonald's can kick the owners out of the building | Remade around its point. User still to check the sources |
-| 04 | You buy a Rivian. Does Rivian make money? | None agreed | Old style and the weakest: "a car company loses money" surprises nobody |
-| 05 | Why does Google pay Apple billions? | Because most people never change their phone's settings | Remade, and the user said it's good. User still to check the sources |
+All five are being rewritten to match the approved Google script. The scripts are in `scripts.md`.
+
+| # | Question | Status |
+|---|---|---|
+| 01 | Why does movie popcorn cost so much? | Video approved. New script waiting for a yes |
+| 02 | Why is it always Ticketmaster? | Video is the old style. New script waiting for a yes |
+| 03 | Why does every McDonald's taste the same? | Video approved. New script waiting for a yes |
+| 04 | Why is Volkswagen paying Rivian billions? | Video is the old style. New script waiting for a yes |
+| 05 | Why does Google pay Apple billions? | New script approved. Video still uses the shorter one |
 
 ## Next
 
