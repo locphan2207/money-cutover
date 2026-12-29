@@ -30,7 +30,7 @@
 - `body(t)`: everything inside the room. The ground covers its feet.
 - `over(t)`: people and things in front of the shop
 - `ui(t)`: labels that ignore the camera
-- `cam`: `[[time,x,floor on screen,zoom],...]`, and `foot`: `[[time,line1,line2],...]` for the small print. `[time]` alone clears it.
+- `cam`: `[[time,x,floor on screen,zoom],...]`, and `foot`: `[[time,line1,line2],...]` for the small print. `[time]` alone clears it. Start with `[0]`, or the first one shows from the third line on.
 - `ink(t)`: small print color. Use white when the camera is zoomed out, because the ground is darker there.
 - Rarely needed: `sky`, `ground`, `lift`
 

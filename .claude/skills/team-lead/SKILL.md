@@ -24,20 +24,29 @@ script-writer  ->  reviewer  ->  video-maker  ->  Google Drive
 
 ## Before you start
 
-Look at `git status`, the folders in `shorts/`, and their `review.md`. If a video is half finished, carry on from where it stopped instead of starting again. If the user asks for something that is already made, say so and ask whether they want a new version.
+Pull the latest `main`, then read `../script-writer/references/stories.md`. A video in its "Made" table is finished, even if it has no `review.md`, unless it is marked "new version under way". Any other folder in `shorts/` was cut off. Carry on from where it stopped:
+
+| What you find | Do next |
+|---|---|
+| No READY, or the words changed since | Review |
+| READY, but no finished video in `build/` | `video-maker` |
+| A finished video in `build/` | Search Drive. If it isn't there, ask `video-maker` to check and store it |
+| The video is in Drive | Finish: commit and report |
+
+If the user asks for something that is already made, say so and ask whether they want a new version.
 
 ## Steps
 
-1. **Script.** Start `script-writer` with the user's request in their own words. If they gave no topic, let the writer pick from the queue.
+1. **Script.** Start `script-writer` with the user's request in their own words. If they gave no topic, let the writer pick from the queue. If it dropped a story, write down why under "Dropped" in `stories.md`, so nobody researches it again. For a new version of a finished video, mark it "new version under way" in the "Made" table until it is done.
 2. **Review.** Start `reviewer` with `shorts/NN-name script`, and nothing else. Hints about what the writer meant would spoil its fresh eyes.
-3. **Save the verdict** in `shorts/NN-name/review.md`: the round, the date, READY or FIX FIRST, and the findings in short.
-4. **If it says FIX FIRST,** send the whole report to the writer who wrote it, then review again from the top with a new reviewer. The writer can disagree, but only with a source. After three rounds without a READY, stop and show the user the disagreement in plain words, with your recommendation.
-5. **If it says READY,** show the user the full script in chat in one short message, and go straight on. They can stop you, but don't wait. If they asked to approve scripts first, wait for the yes.
-6. **Video.** Start `video-maker` with `shorts/NN-name`. It needs a READY for exactly these words. If it finds that a line can't work, send that back to the writer and review again. Nobody changes words after a READY without a new review.
-7. **Finish.** Look at the video's check sheet yourself, and confirm the file is in Drive. Update `stories.md` and `scripts.md` in `../script-writer/references/`, then commit and push the short's folder, with the attribution your session asks for. Videos never go into the repo.
+3. **Save the verdict** in `shorts/NN-name/review.md`, newest round on top: the round, the date, READY or FIX FIRST, the code from `python3 .claude/skills/reviewer/scripts/words.py shorts/NN-name`, and the findings in short. The code ties the verdict to exactly those words.
+4. **If it says FIX FIRST,** start `script-writer` with `shorts/NN-name` and the whole report, then review again from the top. The writer can disagree, but only with a source, saved in `sources.md`. After three rounds without a READY, stop and show the user the disagreement in plain words, with your recommendation.
+5. **If it says READY,** commit and push the folder and `stories.md` right away, so nothing is lost if the session ends. Show the user the full script in one short message, with any "should fix" notes that are left, and go straight on. They can stop you, but don't wait. If they asked to approve scripts first, wait for the yes.
+6. **Video.** Start `video-maker` with `shorts/NN-name`. For a new version, add which line ids changed. If it reports that a line can't work, send that to the writer and review again. Nobody changes words after a READY without a new review.
+7. **Finish.** Open the frame sheets in `build/NN-name/review/` yourself, and confirm the file is in Drive. Move the story to "Made" in `stories.md`, and add the script to `scripts.md` as "not yet approved". Change that to "approved" when the user says they like it. Commit the short's folder and both of those files, and push to `main`, with the attribution your session asks for. Videos never go into the repo.
 8. **Report** to the user.
 
-Start a role with the Skill tool. If that isn't possible, give a fresh agent the path to the role's `SKILL.md` and the same input, and nothing else. Wait for its report before the next step, and never guess what it will say. One video at a time, unless the user asks for more: then different videos can be at different steps, with at most two exporting at once.
+Start a role with the Skill tool. If that isn't possible, give a fresh agent the path to the role's `SKILL.md` and the same input, and nothing else. Wait for its report before the next step, and never guess what it will say. One video at a time, unless the user asks for more: then give each writer its own topic and folder number, so two don't pick the same, and let at most two export at once.
 
 ## Sending work to the right role
 
@@ -45,11 +54,11 @@ Start a role with the Skill tool. If that isn't possible, give a fresh agent the
 |---|---|
 | "Make the next one", "do Delta" | The whole flow, from step 1 |
 | "Give me story ideas" | `script-writer`, ideas only. Show them and stop |
-| "This line is confusing", "you missed something" | `script-writer` with their exact words, then review, then video |
-| "The coins are too slow", "I can't read the label" | `video-maker` with their exact words. No new review, because the words didn't change |
-| "Is this one good enough to post?" | `reviewer` with `shorts/NN-name video` |
+| "This line is confusing", "you missed something" | `script-writer`, then review, then `video-maker` |
+| "The coins are too slow", "I can't read the label" | `video-maker`. No new review, because the words didn't change |
+| "Is this one good enough to post?" | `reviewer` with `shorts/NN-name video`. Then picture problems go to `video-maker`, and word problems to `script-writer` |
 
-Pass on the user's words exactly. A summary loses the part that mattered.
+For feedback, find what it points at first, because the other roles can't ask the user. Send the folder, the line id or the time, and the user's exact words. A summary loses the part that mattered. If it could be two places, or you can't find it in that video, ask the user one short question.
 
 ## Talking to the user
 

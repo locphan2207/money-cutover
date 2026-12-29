@@ -16,6 +16,17 @@
 - The 57% includes a little advertising, not only what the studio gets.
 - The study used one cinema chain in Spain. Don't call it proof for every theater.
 
+## Small print
+
+Each one shows from the line named until the next one starts. A slash is a new line.
+
+| From line | Words |
+|---|---|
+| `ten` | The $10 is an example. The split is what Cinemark paid out / of its ticket sales in 2025, for movies and advertising. |
+| `raise` | These prices are examples. |
+| `two` | The $10 is an example. Based on Cinemark in 2025: supplies / for all its snacks, before staff and rent. |
+| `same` | Prices are examples. The idea is from a study of one cinema / chain in Spain: pricier snacks help keep tickets cheaper. |
+
 ## Post caption
 
 That $10 popcorn next to you? It's why the ticket isn't $15.

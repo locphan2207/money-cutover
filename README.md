@@ -11,7 +11,7 @@ Open this repo in Claude Code and run the team:
 With nothing after it, the team makes the next story in the queue. Or say what you want:
 
 - `/team-lead Blockbuster's late fees`
-- "Make the coins fall slower in the concert one"
+- "Make the coins fall slower in the Google one"
 - "Give me five new story ideas"
 - "Review the Google one before I post it"
 

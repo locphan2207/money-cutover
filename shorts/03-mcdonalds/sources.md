@@ -19,6 +19,21 @@
 - The cheap fries are a made-up example. No owner in the sources did that.
 - That this is *why* it tastes the same is our explanation. Training and shared suppliers matter too.
 
+## Small print
+
+Each one shows from the line named until the next one starts. A slash is a new line.
+
+| From line | Words |
+|---|---|
+| `most` | McDonald’s, end of 2025, worldwide. / About 95% are run by other owners. |
+| `you` | This is McDonald’s standard deal. / Some owners have a different one. |
+| `n13` | 2025, worldwide average, our math: rent and royalties / divided by sales at restaurants other owners run. |
+| `cheap` | A made-up example. |
+| `rules` | none |
+| `end` | Ending a deal like this is rare. |
+| `couple` | Court case: McDonald’s v. Robertson, 1998. This is rare. / The owners said the inspections were an excuse. |
+| `same` | none |
+
 ## Post caption
 
 McDonald's doesn't run most McDonald's. So why do the fries always taste the same?

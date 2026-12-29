@@ -25,6 +25,28 @@
 - Never say Rivian is profitable, and never hint at where the stock goes.
 - Check the newest results and the news about the partnership on posting day. In December 2026, reports said Volkswagen will also use technology it developed with Xpeng, a Chinese carmaker, in Europe, and keep Rivian for its next big electric platform ([CarNewsChina](https://carnewschina.com/2026/12/17/vw-board-approves-adapting-xpeng-co-developed-electronics-architecture-for-europe-report-says/)). No line depends on it.
 
+## Small print
+
+Each one shows from the line named until the next one starts. A slash is a new line.
+
+| From line | Words |
+|---|---|
+| `soft` | none |
+| `own` | Volkswagen’s software company, Cariad. |
+| `small` | none |
+| `day` | A made-up example. |
+| `each` | Rivian, 2024, on average for each vehicle it delivered. |
+| `deal` | none |
+| `swap` | Paid in steps as Rivian meets goals. Part of it is a loan. |
+| `r2` | The starting price is lower than Rivian’s R1 models. |
+| `best` | Third quarter of 2026. |
+| `gap` | Third quarter of 2026, cars alone. The quarter before, it was $36 million. / A tariff refund and selling clean-air credits helped. |
+| `soft2` | Third quarter of 2026: software and services, / including repairs, before costs like stores, staff and design. |
+| `half` | Third quarter of 2026: 59% of software and services sales / came from Rivian’s joint venture with Volkswagen. |
+| `still` | Third quarter of 2026: a loss of $913 million overall. |
+| `so` | The first Volkswagen with it is due in 2027. |
+| `big` | none |
+
 ## Post caption
 
 Volkswagen builds millions of cars. So why does it need much smaller Rivian?

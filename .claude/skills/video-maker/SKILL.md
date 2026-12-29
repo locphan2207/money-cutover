@@ -10,11 +10,11 @@ agent: general-purpose
 
 Request: $ARGUMENTS
 
-You turn a script that is ready into a video where the pictures explain the story. You don't change the words. If a line can't be drawn or doesn't sound right, stop and report it, because a new line needs a new review.
+You turn a script that is ready into a video where the pictures explain the story. You don't change the words. If a line can't be drawn, stop and report it, because a new line needs a new review.
 
 ## Before you start
 
-- **Check the pass.** `shorts/NN-name/review.md` must say READY for the words now in `script.json`. If not, stop and say so. Changing only the look or sound of a video that already exists doesn't need a new pass.
+- **Check the pass.** The newest round in `shorts/NN-name/review.md` must say READY, with the same code that `python3 .claude/skills/reviewer/scripts/words.py shorts/NN-name` prints now. If not, stop and say so. Changing only the look or sound of a video that already exists doesn't need a new pass.
 - Run `bash .claude/skills/video-maker/scripts/setup.sh` once per machine. It downloads the voice model (about 350 MB) into `.cache/`.
 - Read `references/style.md` for the design, and `references/toolkit.md` before writing `scene.js`.
 - Look at `assets/look.jpg`, and at `assets/example-popcorn.jpg`, `example-google.jpg` and `example-concert.jpg` for how a whole story is told in pictures. New videos must look like the same channel.
@@ -32,9 +32,9 @@ build/NN-name/               output, not committed
 ## Steps
 
 1. **Plan the pictures** with "Pictures that explain" in `style.md`: one short line for what happens on screen during each line of the script. It should be clear with the sound off. Coins and piles with labels explain a number, not a reason.
-2. **Draw `scene.js`** with `film({...})` and the ready-made props. Start from the closest existing short, not from a blank page. Copy the small print from `sources.md` into `foot`, word for word.
-3. **Look at it.** `make.sh shorts/NN-name` makes the voice and a contact sheet at `build/NN-name/stills.jpg`. Fix what is wrong. Then shoot 25 to 40 moments where things move, with `node .claude/skills/video-maker/scripts/render.js shorts/NN-name stills 12.3,12.6,12.9`. Most mistakes hide there.
-4. **Write `sound.py`,** then run `make.sh shorts/NN-name final`. It takes about 3 to 5 minutes, and two videos can export at the same time. The export makes a copy under 7.5 MB by itself, and keeps the sharper one as `NN-name-full.mp4`.
+2. **Draw `scene.js`** with `film({...})` and the ready-made props. Start from the closest existing short, not from a blank page. For a new version, edit only the scenes, small print and sounds for the lines that changed, and keep the rest. Copy the small print from `sources.md` into `foot`, word for word, and run `words.py` again: it lists anything that doesn't match.
+3. **Look at it.** `bash .claude/skills/video-maker/scripts/make.sh shorts/NN-name` makes the voice and a contact sheet at `build/NN-name/stills.jpg`. Fix what is wrong. Then shoot 25 to 40 moments where things move, with `node .claude/skills/video-maker/scripts/render.js shorts/NN-name stills 12.3,12.6,12.9`. Most mistakes hide there.
+4. **Write `sound.py`,** then run the same command with `final` at the end. It takes about 3 to 5 minutes, and two videos can export at the same time. The export makes a copy under 7.5 MB by itself, and keeps the sharper one as `NN-name-full.mp4`.
 5. **Check the finished video.** Run `bash .claude/skills/reviewer/scripts/look.sh shorts/NN-name`, open every sheet it makes, and go through the list below again. It also checks the size, the length and the sound level. Fix and export again until it is right.
 6. **Store it in Drive,** as described below.
 

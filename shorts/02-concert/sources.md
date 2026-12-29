@@ -18,6 +18,22 @@
 - $1.72 is only for tickets at major concert venues.
 - "Split in two" is one possible outcome.
 
+## Small print
+
+Each one shows from the line named until the next one starts. A slash is a new line.
+
+| From line | Words |
+|---|---|
+| `own` | none |
+| `tm` | Live Nation and Ticketmaster are the same company since 2010. |
+| `take` | Halls and states said this in court. / Live Nation denies threatening anyone. |
+| `same` | Many big US concert halls have a deal with only Ticketmaster. |
+| `jury` | April 2026, US federal court in New York. |
+| `over` | April 2026. For tickets at major concert halls. |
+| `wrong` | As of December 2026, the judge had not decided. |
+| `split` | One possible outcome. The judge had not decided / as of December 2026. |
+| `now` | As of December 2026. |
+
 ## Post caption
 
 Why don't concert halls just switch from Ticketmaster? Because the same company also has the concerts.

@@ -16,7 +16,7 @@ All five were remade in December 2026 with new scripts and the shared paper prop
 
 ## Next
 
-These have a number but **no research yet**. Do that first with `writing.md`, and drop the story if the reason isn't interesting.
+These have a number but **no research yet**. Do that first with `writing.md`, and drop the story if the reason isn't interesting. The numbers are the order, not the folder number.
 
 | # | Question | Number | Picture idea |
 |---|---|---|---|
@@ -32,6 +32,10 @@ These have a number but **no research yet**. Do that first with `writing.md`, an
 - Blockbuster: its former CEO disputes that serious Netflix talks happened.
 - Delta: the $8.2B is money coming in, not profit. Never say the card earns more than the airline.
 - GameStop: a history lesson about how short selling works, never a trade idea.
+
+## Dropped
+
+None yet. The team lead writes the question and the reason here.
 
 ## Need work first
 

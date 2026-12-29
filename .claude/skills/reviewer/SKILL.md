@@ -31,7 +31,7 @@ Last, ask what you learned. If a kid could have guessed it, say so.
 
 ## 2. Read it against the standard
 
-Now read `../script-writer/references/writing.md`. It is the standard, and its table shows lines the owner has already rejected. The approved scripts in `scripts.md` beside it show what good looks like. Go through every line and look hardest for these, because they came back again and again:
+Now read `../script-writer/references/writing.md`. It is the standard, and its table shows lines the owner has already rejected. The scripts marked approved in `scripts.md` beside it show what good looks like. Go through every line and look hardest for these, because they came back again and again:
 
 - **Vague:** who does what to whom? "They", "it", "split", "cheaper than what?"
 - **A missing step:** the line is true, but the reason for it isn't there
@@ -42,7 +42,7 @@ Now read `../script-writer/references/writing.md`. It is the standard, and its t
 
 ## 3. Check the facts yourself
 
-Read `sources.md`, then don't trust it. For every number, date and claim in the script, the small print (in `sources.md`, or `foot` in `scene.js` once it is drawn) and the post caption:
+Read `sources.md`, then don't trust it. For every number, date and claim in the script, the small print and the post caption (both in `sources.md`):
 
 - Search for it again and open the page if you can. A search excerpt counts as "not opened", so say which ones those are.
 - Do the math again.
@@ -55,7 +55,7 @@ Read `sources.md`, then don't trust it. For every number, date and claim in the 
 
 ## 4. Watch the video (video reviews only)
 
-Run `bash .claude/skills/reviewer/scripts/look.sh shorts/NN-name`. It checks the file and makes sheets of frames from the finished video, two for each line, with the time printed on each. Look at every sheet. If there is no finished video, make one with `bash .claude/skills/video-maker/scripts/make.sh shorts/NN-name final`.
+Run `bash .claude/skills/reviewer/scripts/look.sh shorts/NN-name`. It checks the file and makes sheets of frames from the finished video, two for each line, with the time printed on each. Look at every sheet. If there is no finished video in `build/`, look for `NN-name.mp4` in the Money Cutover folder in Google Drive, because that is the one that will be posted. If you can't download it, run `setup.sh` and then `make.sh shorts/NN-name final` in `.claude/skills/video-maker/scripts/`, and say in your report that you checked a new export. Then run `python3 .claude/skills/reviewer/scripts/words.py shorts/NN-name`, which checks that the small print on screen is the small print in `sources.md`.
 
 - **Cover the captions.** Can you still follow the story from the pictures?
 - Does the picture show what this line says, while it is being said? Is the small print about this line, and not the one before or after?

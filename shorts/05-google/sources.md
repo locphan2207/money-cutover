@@ -23,6 +23,21 @@
 - "Most people never change it" is what we take from Google's estimate, not a direct count of people.
 - Google and Apple both say Google was picked because it is the best.
 
+## Small print
+
+Each one shows from the line named until the next one starts. A slash is a new line.
+
+| From line | Words |
+|---|---|
+| `ads` | none |
+| `cut36` | For searches in Safari, the iPhone’s browser. This is ad money, / before Google’s own costs. |
+| `twenty` | 2022, from US court documents. Stack of $100 bills, to scale / with how high planes fly. Building not to scale. |
+| `whymuch` | Ad money from Safari searches, before Google’s own costs. |
+| `lose` | Google’s own 2020 estimate: without this spot, it would lose / 60 to 80% of its searches on Apple devices. |
+| `judge` | US v. Google, August 2024. Google has appealed. |
+| `still` | September 2025 court order. Both sides have appealed. |
+| `better` | Ad money from Safari searches, before Google’s own costs. |
+
 ## Post caption
 
 For every $100 Google makes from iPhone searches, it hands Apple $36. Here's why that's a good deal for Google.
