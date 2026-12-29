@@ -35,7 +35,7 @@ One easy example ($10 ticket, $10 popcorn) runs through every line, and each lin
 
 Careful: the prices are examples, and the small print says so. The $2 is Cinemark's average for all snacks, supplies only. "Pricier snacks keep tickets cheaper" comes from a study of one cinema chain in Spain.
 
-## Rivian: approved, "good"
+## Rivian: approved, then corrected after the first review
 
 Explains the cause (a factory needs to build enough cars) with one easy example, and says what has improved since.
 
@@ -44,16 +44,18 @@ Explains the cause (a factory needs to build enough cars) with one easy example,
 > Volkswagen tried to make its own. It lost billions of dollars on it, and some of its new cars came out late.
 > Rivian is a much smaller car company, but its software already worked. What it needed was money, to build a lot more cars.
 > Here's why. Say a car factory costs $100 a day to run. If it builds 1 car, that car has to cover the whole $100. If it builds 10 cars, each one only has to cover $10.
-> Rivian wasn't building enough cars yet, so it lost money on each one.
+> Rivian wasn't building enough cars yet. That's a big reason it lost money on each one.
 > So in 2024, they made a deal. Volkswagen puts in up to $5.8 billion, and Rivian shares its software.
-> That money helps Rivian build the R2, a cheaper car that more people can buy.
-> By late 2026, the R2 was already its best seller. And Rivian was making more from its cars and software than they cost to make.
-> It still loses money overall, because it also pays for stores, staff and designing new cars.
+> That money helps Rivian build the R2, a car that costs less than its other ones, so more people can buy it.
+> By late 2026, the R2 was already its best seller.
+> Rivian's cars still cost more to make than they bring in, but that gap is getting smaller.
+> Its software already makes money. And more than half of its software sales come from Volkswagen.
+> But Rivian still loses money overall, because it also pays for stores, staff and designing new cars.
 > So Volkswagen pays to get software that works. And Rivian uses the money to try to get big enough to make a profit.
 
-Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) for the third quarter of 2026: the R2 is its best seller, and gross profit was $176M. The size of the deal and the software trouble come from search excerpts, listed in `shorts/04-rivian/sources.md`.
+Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) for the third quarter of 2026: the R2 is its best seller, cars alone were $80M short, and software and services made $256M, with 59% of those sales from Volkswagen. The size of the deal and the software trouble come from search excerpts, listed in `shorts/04-rivian/sources.md`.
 
-Careful: the $176M is cars and software together. Software made $256M and cars alone still lost $80M, with help from a tariff refund and regulatory credits. The overall loss was $913M, down from $1,173M a year earlier. Part of Volkswagen's money is a loan ($1B in October 2026), so say "puts in", not "gives". Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
+Careful: cars and software together made $176M. An earlier version said only that, and viewers would have thought the cars made money. A tariff refund and regulatory credits helped. The overall loss was $913M, down from $1,173M a year earlier. Part of Volkswagen's money is a loan ($1B in October 2026), so say "puts in", not "gives". Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
 
 ## Concert: approved, "so good now"
 

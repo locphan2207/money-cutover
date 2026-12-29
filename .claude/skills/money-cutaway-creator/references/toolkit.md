@@ -57,7 +57,7 @@ All stand on 0,0. Place them with `G`.
 | A ticket tearing into shares, a price going up while people leave, bills getting paid | `01-popcorn` |
 | One company holding two things on ropes, a band carried to another place, a sign cut in two | `02-concert` |
 | 100 little shops changing color, a hand lifting the building away, a couple and a calendar | `03-mcdonalds` |
-| Two companies trading, a factory sharing a cost between cars, a podium, scales tipping | `04-rivian` |
+| Two companies trading, a factory sharing a cost between cars, a podium, scales tipping, 100 coins splitting 59 and 41 | `04-rivian` |
 | Search results turning into ads, 100 coins splitting 64 and 36, a stack rising past planes, boarded-up doors | `05-google` |
 | The older videos (vault of coins, hole drawn to scale, cinema seats from behind) | `git show bff482c:shorts/NN-name/scene.js` |
 

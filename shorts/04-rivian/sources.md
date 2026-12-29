@@ -6,24 +6,27 @@
 
 | In the video | Source |
 |---|---|
-| The R2 was already its best seller. It made more from its cars and software than they cost to make. It still loses money overall | [Rivian, third quarter of 2026](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results). Opened and read: gross profit $176M, net loss $913M |
+| The R2 was already its best seller. It still loses money overall ($913M) | [Rivian, third quarter of 2026](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results). Opened and read |
+| Cars still cost more to make than they bring in, but the gap is smaller: $80M short, from $130M a year earlier | Same page, "automotive gross profit". It names more cars delivered, regulatory credits and a tariff refund as the reasons, partly offset by the cost of starting up R2 production |
+| Its software makes money (+$256M), and more than half of its software sales come from Volkswagen ($59 of every $100) | Same page, "software and services". $354M of $605M came from its joint venture with Volkswagen, 59%. That part also includes repairs |
+| The R2 costs less than its other ones | Rivian's price pages: [R2](https://rivian.com/r2) from $57,990 and [R1S](https://rivian.com/r1s) from $83,990, read December 2026 |
+| The first Volkswagen with it is due in 2027 | [Volkswagen](https://www.volkswagen-group.com/en/press-releases/one-year-after-its-founding-joint-venture-between-volkswagen-group-and-rivian-shows-strong-progress-19980). Excerpt only |
 | Volkswagen lost billions on its own software | [Fortune, December 2024](https://fortune.com/europe/2024/12/16/volkswagen-bets-on-rivian-save-ev-software-strategy/) and [The Stack](https://www.thestack.technology/vw-burns-eu2-billion-as-software-losses-mount-group-profits-plunge/). Excerpts only |
 | Some of its new cars came out late | [InsideEVs](https://insideevs.com/news/616412/porsche-confirms-macan-ev-delay-2024-over-slow-software-development/): Porsche, part of Volkswagen, confirmed the electric Macan was late because of the software. Excerpt only |
 | Up to $5.8 billion, 2024 | [InsideEVs](https://insideevs.com/news/724619/rivian-volkswagen-explained-cm/) for the first $5 billion plan, and [Der Standard](https://www.derstandard.at/story/3000000226007/vw-inv-auto-software-mit-us-hersteller-rivian-umsetzen) among others for $5.8 billion. Excerpts only |
 | It lost money on each car | [Rivian, full year 2024](https://www.businesswire.com/news/home/20250220451890/en). On average, before the deal paid off. Excerpt only |
 
-**Review, December 2026: FIX FIRST.** The line "making more from its cars and software than they cost to make" is true only for the two added together. Third quarter of 2026: cars alone lost $80M (a year earlier, $130M), software and services made $256M, and Volkswagen's joint venture was $354M of the $605M in software and services sales, 59%. Read on Rivian's results page. Don't post this version until the line is fixed.
-
 **Careful with:**
 - The $100 factory is a made-up example. The small print says so.
-- The $176M is cars and software together. Software made $256M and cars alone still lost $80M, with help from a tariff refund and regulatory credits. The small print says so.
+- Cars and software added together made $176M, which hides that cars alone lost money. An earlier version said only the total, and was misleading.
+- Too few cars is a big reason for the losses, not the only one. Parts and materials cost a lot too.
 - Part of Volkswagen's money is a loan, and it comes in steps. Say "puts in", not "gives".
 - Never say Rivian is profitable, and never hint at where the stock goes.
-- Check the newest results and the news about the partnership on posting day.
+- Check the newest results and the news about the partnership on posting day. In December 2026, reports said Volkswagen will also use technology it developed with Xpeng, a Chinese carmaker, in Europe, and keep Rivian for its next big electric platform ([CarNewsChina](https://carnewschina.com/2026/12/17/vw-board-approves-adapting-xpeng-co-developed-electronics-architecture-for-europe-report-says/)). No line depends on it.
 
 ## Post caption
 
-Volkswagen builds millions of cars. So why does it need tiny Rivian?
+Volkswagen builds millions of cars. So why does it need much smaller Rivian?
 
 What should we cut open next?
 
