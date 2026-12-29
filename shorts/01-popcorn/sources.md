@@ -1,22 +1,25 @@
 # 01 Popcorn
 
-**Checked by the user against the filing: not yet**
+**The point:** Popcorn is expensive so the ticket can be cheaper.
 
-[Cinemark 2025 annual report](https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/cnk-20251231.htm). Read from search excerpts only.
+**Checked by the user against the sources: not yet**
 
-| Line in the filing | Amount | In the video |
-|---|---|---|
-| Admissions revenue | $1,544.7M | The $10 ticket |
-| Film rentals and advertising | $877.0M | 877.0 / 1,544.7 = 56.8%, so about $6 goes to the studio and about $4 stays |
-| Concession revenue | $1,227.2M | The $10 of snacks |
-| Concession supplies | $240.5M | 240.5 / 1,227.2 = 19.6%, so about $2 on food and $8 stays |
+Read from search excerpts only.
 
-"It helps keep the theater open" is our explanation of why snacks cost so much. It fits these numbers, but it isn't a quote from Cinemark.
+| In the video | Source |
+|---|---|
+| Pricier snacks let theaters keep tickets cheaper, which brings in more people | [Stanford, December 2009](https://www.gsb.stanford.edu/insights/why-does-movie-popcorn-cost-so-much), on a study by Ricard Gil and Wesley Hartmann in [Marketing Science](https://econpapers.repec.org/RePEc:inm:ormksc:v:28:y:2009:i:6:p:1046-1062) |
+| Background, not in the video: a theater keeps more of each snack dollar than each ticket dollar | [Cinemark 2025 annual report](https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/cnk-20251231.htm): snack supplies cost $240.5M of $1,227.2M in sales, and film rentals and advertising took $877.0M of $1,544.7M in ticket sales |
+
+**Careful with:**
+- The study used one cinema chain in Spain. The small print says so. Don't call it proof for every theater.
+- The prices ($10 to $16 for a ticket, $4 to $10 for popcorn) are made up to show the idea. The small print says so.
+- "Helping pay for your seat" is our plain wording of the study's idea.
 
 ## Post caption
 
-More than half of your movie ticket leaves the building. Most of your popcorn money doesn't.
+That giant popcorn next to you? It's helping keep your ticket cheap.
 
 What should we cut open next?
 
-Based on Cinemark's 2025 annual report. Film costs include advertising, and snack cost is supplies only. Educational only, not financial advice.
+Based on a 2009 study of one cinema chain in Spain. Prices in the video are examples. Educational only, not financial advice.

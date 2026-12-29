@@ -27,9 +27,9 @@
 | Need | Where |
 |---|---|
 | Building that is cut open and closes (`facade`, `scissors`) | both |
-| Something tearing in two | `01-popcorn`, the ticket |
-| Trucks taking money away, coin stacks growing | `01-popcorn` |
-| Sign that flips to a new word | `01-popcorn` |
+| Price tags that click up and down (`step`), a crowd that leaves and comes back | `01-popcorn` |
+| Cinema seats from behind, heads that turn around, popcorn burst | `01-popcorn` |
+| Ticket tearing in two, trucks, coin stacks, a sign that flips | An older popcorn: `git show c176404:shorts/01-popcorn/scene.js` |
 | 100 coins, most of them falling (`card`) | `02-concert` |
 | Camera moving between places (`K`, `cam`) | `02-concert` |
 | Money stored underground (`vault`) | `02-concert` |
@@ -39,6 +39,7 @@
 | Car, showroom, confetti | `04-rivian` |
 | Something enormous rising past clouds and planes, camera pulling far back or zooming in | `05-google` |
 | Phone settings list, spider web, a crowd running between doors | `05-google` |
+| 100 coins split two ways, search results that turn into ads | An older Google: `git show c176404:shorts/05-google/scene.js` |
 
 `M(key,fn)` in `02-concert` draws a shape once and reuses it. Use it when there are many objects. The key must be different for each different shape: two shapes sharing a key once put a pink hill where a burger should be.
 

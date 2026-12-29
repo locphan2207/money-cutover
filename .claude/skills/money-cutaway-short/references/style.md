@@ -1,6 +1,6 @@
 # Style
 
-**What these videos are for:** the kind of thing people keep watching on YouTube at night. They explain something interesting that people don't know. Pick the surprising fact first. If there isn't one, don't make the video.
+The point comes first: see "Get the point right first" in `SKILL.md`. This file is about how to write and draw it.
 
 ## The writing
 
@@ -10,19 +10,19 @@ Shape of every short (7 to 9 lines, 20 to 30 seconds):
 |---|---|---|
 | 1. Hook | A question everyone has already wondered | "Why does movie popcorn cost so much?" |
 | 2. Signature | Always the same words | "Let's cut it open." |
-| 3 to 5. The reason | Each line follows from the one before | "You can change it. But most people never do." |
-| 6. The answer | Answers the hook in plain words | "In 2022, Google paid about $20 billion to be the one." |
+| 3 to 5. The reason | Each line follows from the one before | "Theaters could just charge more for the ticket. But then fewer people would come." |
+| 6. The answer | Finishes the thought, and is the most interesting line | "Which means the person with the giant popcorn is helping pay for your seat." |
 | 7. Close | Always the same words | "What should we cut open next?" |
 
+Best examples to copy: `shorts/05-google/script.json` and `shorts/01-popcorn/script.json`.
+
 - Use short spoken sentences, one idea each. Dry and a little funny, never hype.
-- **One point per video, in one short sentence, agreed before writing.** Example: "Google pays Apple billions because most people never change their phone's settings." If it needs a second sentence, it isn't ready.
-- **It must not be guessable.** If a kid could answer the question before watching, find a better reason or drop the video. "They charge more to pay the bills" failed this test.
-- Every line must help the point. Cut the rest, even good facts. Four or five lines in the middle is enough, and one or two numbers. Shorter than 30 seconds is good.
-- Each line leads to the next with "so", "but" or "because".
-- Draw the reason, not the numbers: a spider on the settings, a crowd running to Apple's pick.
-- No riddles, advice, lessons or finance terms at the end. The user turned them all down.
+- Every line must help the point. Cut the rest, even good facts.
+- Link the lines with "so", "but", "because" or "which means". If two lines could swap places, the story isn't connected yet.
+- Talk about the viewer when it's true: "your iPhone", "your seat".
+- End on the answer and stop. No riddle, advice, lesson, summary or finance term: the user turned them all down.
 - Turn billions into $10 or $100. Say "about" when rounding.
-- Two or three numbers at most. A viewer remembers one.
+- One number is plenty, and none is fine. Say when prices are made-up examples.
 - `say` is for the voice: spell numbers out, and add a comma where it should breathe. `cap` is what appears on screen: use digits, `$` and curly apostrophes. The words must match.
 - `gap` is the pause after a line, in seconds: 0.2 to 0.6 normally, about 1.0 after "Let's cut it open." while the building opens, and 0.8 or more before the close.
 

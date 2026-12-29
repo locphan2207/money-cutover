@@ -1,6 +1,6 @@
 # Money Cutaway
 
-Short paper-cut videos that show where the money really goes.
+Short paper-cut videos that explain one surprising thing about money.
 
 Open this repo in Claude Code and ask for what you want:
 

@@ -1,19 +1,21 @@
 # Timed to the script: s(i) and e(i) are the start and end of line i.
 W=lambda i,f:s(i)+(e(i)-s(i))*f
-FL=W(7,.86)
 def stops():  # where the music drops out
-    return [(e(1)-.1,s(2)-.1),(s(3)+.25,s(3)+.8),(FL-.35,FL+.4)]
+    return [(e(1)-.1,s(2)-.1),(s(3)-.1,s(3)+.5),(e(5)-.3,e(5)+.15)]
 
 def sfx():
-    for t in(s(2)+.7,W(5,.8)+.25): add(x,t,thud,.75);add(x,t,pap(),.4)
-    add(x,s(3)-.45,eng(.9),.16);add(x,s(3)+.35,rip(.5),.24);add(x,s(3)+1.1,wh(.8),.35);add(x,s(3)+1.8,thud,.5);add(x,s(3)+2.0,eng(1.4),.28)
-    for f in(.62,.76,.9): add(x,W(4,f)+.05,pap(),.5)
-    q=W(6,.42);add(x,s(6)-.25,eng(.9),.16);add(x,q+.1,wh(.7),.3);add(x,q+.75,thud,.4);add(x,q+.95,eng(1.2),.24)
-    for t0,n in((s(4)-.1,5),(W(6,.7),9)):
-        for i in range(n): add(x,t0+.2+i*.09,pap(),.35);add(x,t0+.2+i*.09,pop(330+i*55),.3)
-    for i in range(3):
-        for n in range(4): add(x,s(7)+.9+i*.45+n*.07,pop(480+i*120+n*40),.3)
-        add(x,s(7)+1.05+i*.45,pap(),.5)
-    add(x,FL-.05,wh(.5),.45);add(x,FL+.35,thud,.6)
-    for i in range(42): add(x,FL+.4+rg.random()**1.6*1.2,pop(400+rg.random()*700),.28)
-    add(x,s(8)+.1,wh(.9),.35);add(x,s(8)+.9,thud,.6);add(x,s(8)+1.0,pap(),.6)
+    for t in(s(2)-.05,s(2)+.1): add(x,t,thud,.6);add(x,t,pap(),.4)
+    for i in range(10): add(x,s(2)-.1+i*.04,pop(400+i*40),.14)
+    for i,f in enumerate((.5,.68,.86)): add(x,W(2,f)+.1,pap(),.5);add(x,W(2,f)+.1,pop(420+i*140),.35)
+    add(x,s(3)+.25,wh(1.1),.35)
+    for i in range(18): add(x,s(3)+.3+i*.065,pop(240+rg.random()*140),.13)
+    add(x,W(4,.3)+.1,thud,.6);add(x,W(4,.3)+.1,pap(),.5)
+    for i in range(14): add(x,W(4,.3)+.2+i*.05,pop(260+rg.random()*160),.13)
+    for i,f in enumerate((.7,.82,.94)): add(x,W(4,f)+.1,pap(),.5);add(x,W(4,f)+.1,pop(420+i*140),.35)
+    add(x,s(5)-.6,wh(.6),.45);add(x,s(5)-.05,thud,.6);add(x,s(5)+.3,pap(),.4)
+    for j in range(3):
+        a=W(5,.5)+j*.42
+        for i in range(5): add(x,a+.45+i*.05,pop(460+j*120+i*40),.26)
+        add(x,a+.6,pap(),.45)
+    for i in range(42): add(x,e(5)+.15+rg.random()**1.6*1.2,pop(400+rg.random()*700),.28)
+    add(x,s(6)+.1,wh(.9),.35);add(x,s(6)+.9,thud,.6);add(x,s(6)+1.0,pap(),.6)
