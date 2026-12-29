@@ -1,0 +1,20 @@
+[
+  {"id": "hook", "say": "How can a gym cost only fifteen dollars a month?", "cap": "How can a gym cost only $15 a month?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "own", "say": "Say you own a Planet Fitness. Rent, staff, and other bills cost about one hundred thousand dollars a month, however many people come.", "cap": "Say you own a Planet Fitness. Rent, staff and other bills cost about $100,000 a month, however many people come.", "gap": 0.45},
+  {"id": "few", "say": "With one thousand members, each would have to pay one hundred dollars.", "cap": "With 1,000 members, each would have to pay $100.", "gap": 0.45},
+  {"id": "many", "say": "But an average Planet Fitness has about seven thousand members.", "cap": "But an average Planet Fitness has about 7,000 members.", "gap": 0.3},
+  {"id": "bills", "say": "At fifteen dollars each, that's one hundred five thousand dollars. Enough for the bills.", "cap": "At $15 each, that’s $105,000. Enough for the bills.", "gap": 0.5},
+  {"id": "fit", "say": "Seven thousand people would never fit at once. But on an average day, about six hundred come.", "cap": "7,000 people would never fit at once. But on an average day, about 600 come.", "gap": 0.35},
+  {"id": "month", "say": "In a whole month, about six out of ten don't come even once.", "cap": "In a whole month, about 6 out of 10 don’t come even once.", "gap": 0.5},
+  {"id": "why", "say": "Why do they keep paying? Many people think they'll go more than they do. And fifteen dollars can feel too small to bother quitting.", "cap": "Why do they keep paying? Many people think they’ll go more than they do. And $15 can feel too small to bother quitting.", "gap": 0.45},
+  {"id": "share", "say": "So people who stay home help pay for people who work out.", "cap": "So people who stay home help pay for people who work out.", "gap": 0.5},
+  {"id": "left", "say": "But one hundred five thousand dollars leaves almost nothing for you, or new machines.", "cap": "But $105,000 leaves almost nothing for you, or new machines.", "gap": 0.4},
+  {"id": "card", "say": "So you also sell a twenty-five dollar membership. Members can use any Planet Fitness, and bring a friend.", "cap": "So you also sell a $25 membership. Members can use any Planet Fitness, and bring a friend.", "gap": 0.35},
+  {"id": "two", "say": "About two out of three members choose it.", "cap": "About 2 out of 3 members choose it.", "gap": 0.35},
+  {"id": "fee", "say": "And once a year, members pay a fee, usually forty-nine dollars.", "cap": "And once a year, members pay a fee, usually $49.", "gap": 0.4},
+  {"id": "total", "say": "Altogether, your gym brings in about one hundred sixty-five thousand dollars a month.", "cap": "Altogether, your gym brings in about $165,000 a month.", "gap": 0.55},
+  {"id": "test", "say": "The fifteen dollar membership was ten dollars until twenty twenty-four. In twenty twenty-six, Planet Fitness tried ten dollars again. More people joined, but overall, not enough to make up for the lower price.", "cap": "The $15 membership was $10 until 2024. In 2026, Planet Fitness tried $10 again. More people joined, but overall, not enough to make up for the lower price.", "gap": 0.8},
+  {"id": "end", "say": "So a gym can cost fifteen dollars because thousands of people share the bill, most of them aren't there, and most of them pay more than fifteen dollars.", "cap": "So a gym can cost $15 because thousands of people share the bill, most of them aren’t there, and most of them pay more than $15.", "gap": 1.2},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]
