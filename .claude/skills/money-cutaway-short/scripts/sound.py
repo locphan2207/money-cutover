@@ -23,6 +23,12 @@ eng=lambda d:bp(np.sign(np.sin(2*np.pi*(48*tt(d)+6*tt(d)**2))),60,420)*np.sin(np
 land=lambda t,v=.5:(add(x,t,thud,v),add(x,t,pap(),v*.8))
 def coins(t,n=6,gap=.1,v=.25):
     for i in range(n): add(x,t+i*gap,pop(480+(i%7)*45),v)
+def scenes(*ts):  # one paper scene folds away and the next unfolds
+    for t in ts: add(x,t-.25,wh(.5),.32);land(t+.25,.4)
+cheer=lambda d:bp(rg.normal(size=int(d*sr)),500,2600)*(np.sin(np.pi*tt(d)/d)**.7)*(1+.3*np.sin(2*np.pi*5*tt(d)))
+steps=lambda t,d=1,v=.12:[add(x,t+i*.07,pop(230+rg.random()*140),v) for i in range(int(d/.07))]
+def tear(t): add(x,t,rip(.55),.55);add(x,t+.2,wh(.5),.35)
+def gavel(t,v=.95): add(x,t,thud,v);add(x,t,pop(170),v*.7);add(x,t,pap(),.6);add(x,t+.24,thud,v*.4)
 exec(open(EP+'/sound.py').read(),globals())  # defines stops() and sfx()
 # the theme tune: the same in every short
 m=np.zeros(N);bt=60/112;ch=[(41,[60,65,69,72]),(43,[62,67,71,74]),(45,[60,64,69,72]),(48,[60,64,67,72])];pat=[0,None,2,3,None,1,2,None]

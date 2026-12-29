@@ -20,7 +20,7 @@ Educational only. Never pick stocks, suggest buying or selling, or predict a pri
 ## Files
 
 ```
-shorts/NN-name/script.json   the words: what is said, what is shown, the pause after
+shorts/NN-name/script.json   the words: a short id for each line, what is said, what is shown, the pause after
 shorts/NN-name/scene.js      the drawing: defines window.draw(t)
 shorts/NN-name/sound.py      effects timed to the words
 shorts/NN-name/sources.md    every number, its source, and whether the user has checked it
@@ -40,9 +40,9 @@ Good drawings never saved a weak script, and a script takes minutes to change wh
 1. **Research, write and check the script** with `references/writing.md`. Research again even for stories in `stories.md`, because years roll over and companies change.
 2. **Show the user the script.** After a yes, write `script.json` and save the approved words in `references/scripts.md`.
 3. **Find the picture for the reason.** Each line should be something happening, clear with the sound off: a spider moving into settings nobody opens, a crowd leaving when the ticket price goes up. Coins and piles with labels explain a number, not a reason.
-4. **Draw `scene.js`** and run `make.sh shorts/NN-name` for the voice and a contact sheet at `build/NN-name/stills.jpg`. Look at it, and fix what is wrong. Then shoot the moments where things move with `node .../render.js shorts/NN-name stills 12.3,12.6,12.9`: most mistakes hide there.
+4. **Draw `scene.js`** with `film({...})` and the ready-made props in `references/toolkit.md`, and run `make.sh shorts/NN-name` for the voice and a contact sheet at `build/NN-name/stills.jpg`. Look at it, and fix what is wrong. Then shoot the moments where things move with `node .../render.js shorts/NN-name stills 12.3,12.6,12.9`: most mistakes hide there.
 5. **Write `sound.py`,** then run `make.sh shorts/NN-name final`. It takes one to two minutes. Two videos can export at the same time.
-6. **Check the result:** open `build/NN-name/video-check.jpg`, and confirm the length, 1080x1920, sound present, and file size under 7.5 MB.
+6. **Check the result:** open `build/NN-name/video-check.jpg`, and confirm the length, 1080x1920, sound present, and file size under 7.5 MB (the export makes a smaller copy by itself, and keeps the sharper one as `NN-name-full.mp4`).
 7. **Write `sources.md`** with the post caption, and update the status in `references/stories.md`.
 8. **Deliver:** show the video in chat, then upload it to the user's Google Drive folder `short_videos` as `NN-name.mp4`. Find the folder by name and don't make a second one. The Drive connector carries about 7.5 MB at most. It can't replace a file's contents, so for a new version, rename the old one `NN-name-OLD-do-not-post.mp4` (OLD2, OLD3 if that exists) and upload the new one. If something interrupts an upload, search the folder before trying again, so there are no duplicates. Don't delete files from Drive unless asked.
 9. **Tell the user** in a short, plain message: the link, the script, what to check before posting (sources, and any news that could break it), and one question. Say that you can't hear the sound, so they should watch it once with the volume up.

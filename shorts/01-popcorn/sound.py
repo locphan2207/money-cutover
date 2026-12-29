@@ -1,21 +1,20 @@
-# Timed to the script: s(i) and e(i) are the start and end of line i.
-W=lambda i,f:s(i)+(e(i)-s(i))*f
-def stops():  # where the music drops out
-    return [(e(1)-.1,s(2)-.1),(s(3)-.1,s(3)+.5),(e(5)-.3,e(5)+.15)]
-
+# Timed to the script by line id: s('raise'), e('cut'), W('raise',.45). stops(): where the music drops out.
+CUT=W('studio',.35);UP=[W('raise',.45)+i*.17 for i in range(5)];DN=W('instead',.3);BK=W('instead',.62);T15=W('fifteen',.12);PAY=W('extra',.4)
+def stops(): return [(e('cut')-.1,s(2)-.1),(CUT-.1,CUT+.7),(s('need')-.05,e('need')+.1),(DN-.1,DN+.35),(T15-.1,T15+.4)]
 def sfx():
-    for t in(s(2)-.05,s(2)+.1): add(x,t,thud,.6);add(x,t,pap(),.4)
-    for i in range(10): add(x,s(2)-.1+i*.04,pop(400+i*40),.14)
-    for i,f in enumerate((.5,.68,.86)): add(x,W(2,f)+.1,pap(),.5);add(x,W(2,f)+.1,pop(420+i*140),.35)
-    add(x,s(3)+.25,wh(1.1),.35)
-    for i in range(18): add(x,s(3)+.3+i*.065,pop(240+rg.random()*140),.13)
-    add(x,W(4,.3)+.1,thud,.6);add(x,W(4,.3)+.1,pap(),.5)
-    for i in range(14): add(x,W(4,.3)+.2+i*.05,pop(260+rg.random()*160),.13)
-    for i,f in enumerate((.7,.82,.94)): add(x,W(4,f)+.1,pap(),.5);add(x,W(4,f)+.1,pop(420+i*140),.35)
-    add(x,s(5)-.6,wh(.6),.45);add(x,s(5)-.05,thud,.6);add(x,s(5)+.3,pap(),.4)
-    for j in range(3):
-        a=W(5,.5)+j*.42
-        for i in range(5): add(x,a+.45+i*.05,pop(460+j*120+i*40),.26)
-        add(x,a+.6,pap(),.45)
-    for i in range(42): add(x,e(5)+.15+rg.random()**1.6*1.2,pop(400+rg.random()*700),.28)
-    add(x,s(6)+.1,wh(.9),.35);add(x,s(6)+.9,thud,.6);add(x,s(6)+1.0,pap(),.6)
+    land(s('ten')-.2,.5)
+    for i in range(4): add(x,s('notall')+.5+i*.15,pap(),.22)
+    tear(CUT);land(CUT+.85,.45)
+    for i in range(3): add(x,W('bills',.42+i*.2)-.05,wh(.3),.25);land(W('bills',.42+i*.2)+.27,.65)
+    scenes(s('raise')-.35)
+    for i,u in enumerate(UP): add(x,u+.05,pop(420+i*90),.42);add(x,u+.05,pap(),.3)
+    steps(s('fewer')+.2,1.2);add(x,DN,wh(.36),.35);add(x,DN+.18,pop(380),.4);steps(DN+.3,.8);add(x,BK,wh(.3),.35);land(BK+.3,.85)
+    coins(s('two')+.1,10,.03,.2);land(W('two',.72)+.1,.4);land(W('two',.72)+.4,.4)
+    scenes(s('same')-.4)
+    for i in range(5): add(x,s('same')+.3+i*.2,pop(430+i*50),.3);add(x,s('same')+.3+i*.2,pap(),.25)
+    land(s('extra')+.05,.4);coins(PAY+.6,14,.06,.25);land(PAY+1.1,.45)
+    add(x,W('cheap',.18),wh(.36),.35);add(x,W('cheap',.18)+.18,pop(300),.4)
+    for i in range(8): add(x,W('cheap',.5)+i*.13,pap(),.16)
+    add(x,T15,wh(.36),.35);add(x,T15+.18,pop(720),.45);land(T15+.2,.5);coins(T15+.9,16,.05,.22)
+    add(x,W('why',.2),wh(.36),.3);add(x,W('why',.62),wh(.36),.3);add(x,W('why',.62)+.18,pop(430),.4)
+    for i in range(34): add(x,e('why')+.1+rg.random()**1.5*.9,pop(400+rg.random()*700),.25)

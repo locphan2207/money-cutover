@@ -1,14 +1,15 @@
 # 05 Google
 
-**Checked by the user against the sources: not yet**
+**The point:** Keeping $64 is better than losing the whole $100.
 
-Read from search excerpts only.
+**Checked by the user against the sources: not yet.** Read from search excerpts only.
 
 | In the video | Source |
 |---|---|
-| "Most people never do" and "gets most of the searches" | [MacStories, on the court ruling](https://www.macstories.net/news/googles-antitrust-loss-why-apple-doesnt-just-build-a-search-engine-and-what-comes-next/): in 2020 Google estimated it would lose 60 to 80% of its searches on Apple devices without this spot. The [judge's findings](https://en.wikisource.org/wiki/United_States_v._Google/Findings_of_Fact/Section_6A) cite a 2018 Google estimate of 80% |
-| About $20 billion in 2022 | [Yahoo Finance, May 2024](https://finance.yahoo.com/news/google-payments-apple-reached-20-220947331.html), from US court documents |
-| A judge banned exclusive deals but not the payments, appeals pending | [9to5Mac, May 2026](https://9to5mac.com/2026/05/22/google-defends-its-safari-deal-with-apple-in-antitrust-ruling-appeal/) |
+| Google gives Apple $36 of every $100 | [MacRumors, November 2023](https://www.macrumors.com/2023/11/13/apple-google-safari-search-revenue/): 36% of ad money from Safari searches, said in court |
+| About $20 billion in 2022 | [MacRumors, May 2024](https://www.macrumors.com/2024/05/01/google-default-search-engine-safari-20-billion/), from US court documents |
+| Most people never change it, and Google could lose most of that money | [MacStories, on the court ruling](https://www.macstories.net/news/googles-antitrust-loss-why-apple-doesnt-just-build-a-search-engine-and-what-comes-next/): in 2020 Google estimated it would lose 60 to 80% of its searches on Apple devices without this spot |
+| A judge said Google broke the law. It can still pay, but Apple has to be free to offer others. Both sides appealed | [9to5Mac, May 2026](https://9to5mac.com/2026/05/22/google-defends-its-safari-deal-with-apple-in-antitrust-ruling-appeal/) |
 | A bill is 0.0043 inches thick | [US Bureau of Engraving and Printing, archived page](https://webharvest.gov/peth04/20041015012917/http://www.moneyfactory.com/section.cfm/19) |
 | Planes fly at about 36,000 feet | [Time](https://time.com/5309905/how-high-do-planes-fly/): 31,000 to 38,000 feet |
 
@@ -17,15 +18,15 @@ Read from search excerpts only.
 **Check on posting day:** the appeals court had not ruled as of December 28, 2026. One report puts the hearing in January 2027. If payments are banned, the script needs changing.
 
 **Careful with:**
-- This is about Safari, the iPhone's own browser. The small print says so.
-- Google's estimate is about searches it would lose. "Most people never change it" is what we take from it, not a direct count of people.
-- The crowd (8 of 10 at Apple's pick) is a picture of that estimate, not a survey.
+- The $36 is a share of ad money, not profit, and only covers Safari, the iPhone's own browser. The small print says so.
+- The $64 is before Google's own costs. The small print says so.
+- "Most people never change it" is what we take from Google's estimate, not a direct count of people.
 - Google and Apple both say Google was picked because it is the best.
 
 ## Post caption
 
-Most people never change the search engine on their iPhone. In 2022, Google paid Apple about $20 billion to be the one already there.
+For every $100 Google makes from iPhone searches, it hands Apple $36. Here's why that's a good deal for Google.
 
 What should we cut open next?
 
-Based on US court documents. Educational only, not financial advice.
+Based on US court documents. Both sides have appealed. Educational only, not financial advice.

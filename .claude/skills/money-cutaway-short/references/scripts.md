@@ -4,7 +4,7 @@ Every script starts with the question, then "Let's cut it open.", and ends with 
 
 ## Google: approved
 
-The user said "GOOD". The video in `shorts/05-google` still uses an older, shorter script.
+The user said "GOOD".
 
 > Why does Google pay Apple billions?
 > When you search on Google, you see ads. Companies pay Google for those ads.
@@ -22,7 +22,7 @@ Careful: the $36 is a cut of ad money, not profit, and covers searches in Safari
 
 ## Popcorn: approved, "this is good"
 
-One easy example ($10 ticket, $10 popcorn) runs through every line, and each line gives the reason for the next. The user turned down a shorter version that skipped the reasons. The video still uses an older script.
+One easy example ($10 ticket, $10 popcorn) runs through every line, and each line gives the reason for the next. The user turned down a shorter version that skipped the reasons.
 
 > Why does movie popcorn cost so much?
 > Say a movie ticket is $10. The theater doesn't keep all of it. More than half goes to the movie studio.
@@ -37,7 +37,7 @@ Careful: the prices are examples, and the small print says so. The $2 is Cinemar
 
 ## Rivian: approved, "good"
 
-Explains the cause (a factory needs to build enough cars) with one easy example, and says what has improved since. The video is still the old style.
+Explains the cause (a factory needs to build enough cars) with one easy example, and says what has improved since.
 
 > Why is Volkswagen paying Rivian billions?
 > New cars need a lot of software. It runs the screen, the battery, even the updates.
@@ -51,13 +51,11 @@ Explains the cause (a factory needs to build enough cars) with one easy example,
 > It still loses money overall, because it also pays for stores, staff and designing new cars.
 > So Volkswagen pays to get software that works. And Rivian uses the money to try to get big enough to make a profit.
 
-Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) for the third quarter of 2026: the R2 is its best seller, and gross profit was $176M. Not yet opened: the size of Volkswagen's deal and its earlier software trouble.
+Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) for the third quarter of 2026: the R2 is its best seller, and gross profit was $176M. The size of the deal and the software trouble come from search excerpts, listed in `shorts/04-rivian/sources.md`.
 
 Careful: the $176M is cars and software together. Software made $256M and cars alone still lost $80M, with help from a tariff refund and regulatory credits. The overall loss was $913M, down from $1,173M a year earlier. Part of Volkswagen's money is a loan ($1B in October 2026), so say "puts in", not "gives". Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
 
-## Waiting for the user's yes
-
-### Concert
+## Concert: "remake all videos"
 
 > Why is it always Ticketmaster?
 > Say you own a concert hall. You need two things: bands to play, and a company to sell the tickets.
@@ -70,11 +68,11 @@ Careful: the $176M is cars and software together. Software made $256M and cars a
 > If the judge says no, the company could be split in two. Then a hall could switch ticket companies without losing concerts.
 > But right now, the same company has the concerts and the tickets. That's why it's always Ticketmaster.
 
-Checked in the [AP report on PBS](https://www.pbs.org/newshour/politics/ticketmaster-and-live-nation-had-monopoly-over-big-concert-venues-jury-finds): the verdict, $1.72, 22 states, and a possible breakup. Not yet opened: the threats testimony, and what has happened since April 2026.
+Checked in the [AP report on PBS](https://www.pbs.org/newshour/politics/ticketmaster-and-live-nation-had-monopoly-over-big-concert-venues-jury-finds): the verdict, $1.72, 22 states, and a possible breakup. Arena managers described the threat at the trial in March 2026. As of 14 December 2026 the judge had not ruled.
 
 Careful: Live Nation denies threatening halls. $1.72 is only for tickets at major concert venues. Check the news on posting day.
 
-### McDonald's
+## McDonald's: "remake all videos"
 
 > Why does every McDonald's taste the same?
 > McDonald's doesn't run most of its restaurants. About 95 of every 100 are run by other owners.

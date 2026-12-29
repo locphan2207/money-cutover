@@ -4,15 +4,15 @@ Numbers here came from search excerpts in December 2026. Look them up again befo
 
 ## Made
 
-All five have new scripts. The scripts are in `scripts.md`.
+All five were remade in December 2026 with new scripts and the shared paper props. The scripts are in `scripts.md`.
 
-| # | Question | Status |
+| # | Question | Length |
 |---|---|---|
-| 01 | Why does movie popcorn cost so much? | New script approved. Video still uses the older one |
-| 02 | Why is it always Ticketmaster? | Video is the old style. New script waiting for a yes |
-| 03 | Why does every McDonald's taste the same? | Video approved. New script waiting for a yes |
-| 04 | Why is Volkswagen paying Rivian billions? | New script approved. Video is the old style |
-| 05 | Why does Google pay Apple billions? | New script approved. Video still uses the shorter one |
+| 01 | Why does movie popcorn cost so much? | 52 s |
+| 02 | Why is it always Ticketmaster? | 66 s |
+| 03 | Why does every McDonald's taste the same? | 65 s |
+| 04 | Why is Volkswagen paying Rivian billions? | 76 s |
+| 05 | Why does Google pay Apple billions? | 61 s |
 
 ## Next
 

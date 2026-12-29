@@ -82,4 +82,4 @@ Fix everything you find before showing it. Then show the full script, a short li
 
 ## Length
 
-As long as the explanation needs, usually 50 to 85 seconds. The voice reads about 165 words a minute with pauses, so 180 words is about 65 seconds. Above about 50 seconds the video gets too big for the Drive connector (7.5 MB) at the normal quality, so check the size.
+As long as the explanation needs, usually 50 to 85 seconds. The voice reads about 165 words a minute with pauses, so 180 words is about 65 seconds. If a video comes out too big for the Drive connector (7.5 MB), the export makes a smaller copy by itself.

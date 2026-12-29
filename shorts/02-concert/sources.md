@@ -1,24 +1,27 @@
 # 02 Concert
 
-**Checked by the user against the filing: not yet**
+**The point:** The same company has the concerts and the tickets, so halls are afraid to switch.
 
-[Live Nation 2025 annual report](https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm) and [results](https://news.livenationentertainment.com/news/live-nation-entertainment-full-year-and-fourth-quarter-2025-results). Read from search excerpts only.
+**Checked by the user against the sources: not yet**
 
-| Line in the filing | Amount | In the video |
-|---|---|---|
-| Concerts revenue | About $20.9B | "About $21 billion" |
-| Concerts AOI | $687.1M (3.3%) | $3 of every $100 |
-| Ticketing revenue | $3,081.2M | About one seventh of concerts |
-| Ticketing AOI | $1,134.4M (36.8%) | $37 of every $100 |
+| In the video | Source |
+|---|---|
+| A jury said this was an illegal monopoly. Fans in 22 states paid $1.72 too much for each ticket. The company could be split in two | [AP on PBS, April 2026](https://www.pbs.org/newshour/politics/ticketmaster-and-live-nation-had-monopoly-over-big-concert-venues-jury-finds). Opened and read |
+| Live Nation says that's wrong and asked the judge to throw it out | [TheTicketingBusiness, July 2026](https://www.theticketingbusiness.com/2026/07/live-nation-asks-judge-to-overturn-monopoly-verdict-or-grant-new-trial/). Excerpt only |
+| Not decided yet | [Pollstar, 14 December 2026](https://news.pollstar.com/2026/12/14/the-year-in-the-biz-amongst-economic-uncertainly-regulatory-legal-challenges-the-shows-go-on/). The part of the trial about a breakup [moved into 2027](https://www.courthousenews.com/penalties-phase-of-live-nation-ticket-monopoly-trial-will-stretch-into-2027/). Excerpts only |
+| Live Nation could take its concerts to another hall, so you stay | Said by arena managers at the trial in March 2026 ([Variety](https://au.variety.com/2026/music/news/live-nation-ticketmaster-antitrust-trial-testimonies-33912), [Bloomberg](https://www.bloomberg.com/news/articles/2026-03-04/live-nation-threats-to-concert-venues-scrutinized-at-doj-trial)). A Minnesota arena stayed with Ticketmaster after being told concerts could move across the river. A Brooklyn arena switched and said its Live Nation shows dropped. Excerpts only |
 
-AOI is adjusted operating income, which leaves out some costs. The small print says so.
+**Check on the day of posting:** has the judge ruled? If yes, the lines from "Live Nation says that's wrong" to the end may need changing.
 
-**Check on the day of posting:** the video says Ticketmaster is the "same company". States won a monopoly case in 2026 and a forced sale is possible. No split found, but the latest news found was from June 2026.
+**Careful with:**
+- Live Nation denies threatening halls. The small print says so. The video says it "could" take its concerts away, never that it always does.
+- $1.72 is only for tickets at major concert venues.
+- "Split in two" is one possible outcome.
 
 ## Post caption
 
-The band fills the seats. The ticket booth fills the vault.
+Why don't concert halls just switch from Ticketmaster? Because the same company also has the concerts.
 
 What should we cut open next?
 
-Based on Live Nation's 2025 annual report. Profit here means adjusted operating income, which leaves out some costs. Educational only, not financial advice.
+Based on the April 2026 jury verdict. Live Nation disputes it, and the case isn't over. Educational only, not legal or financial advice.

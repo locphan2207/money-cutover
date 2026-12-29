@@ -1,61 +1,75 @@
-// Depth is to scale: 20 pixels = $1,000 per vehicle.
-const GY=1258,D1=204,UP=272,D3=1726,ROWS=14,RH=D3/ROWS,W=(i,f)=>lp(s(i),e(i),f);
-const memo={},M=(k,f)=>memo[k]??(memo[k]=f());
-const wide=(y,c,a,k)=>{let p=[[-900,4600],[-900,y]];for(let x=-900;x<=2000;x+=90)p.push([x,y+Math.sin(x/190+k)*a+jt(6)]);p.push([2000,4600]);return poly(p,c)};
-const bg=()=>M('sky',()=>{S(1);return wide(620,C.b2,60,0)}),ground=()=>M('ground',()=>{S(2);return wide(GY,C.b3,3,2)+wide(1650,'#c24f72',26,1)+wide(2130,'#a63f64',26,3)+wide(2700,'#8a3258',30,2)});
-// a pickup standing on 0,0, 480 wide
-const truck=(c=C.mt,lab='')=>M('truck'+c+lab,()=>{S(15);const hub=x=>blob(x,-44,47,C.pl)+blob(x,-44,21,C.wh,'');
- return poly([[-238,-54],[-240,-120],[-40,-122],[-8,-190],[98,-192],[150,-128],[224,-114],[240,-92],[240,-50]],c)+cr(-238,-76,478,28,C.p2,3,'')+poly([[-18,-126],[8,-176],[42,-177],[42,-126]],C.pl,'')+poly([[54,-126],[54,-177],[92,-177],[130,-126]],C.pl,'')
- +cr(222,-108,15,28,C.gd,2,'')+cr(-240,-114,13,28,C.tm,2,'')+cr(-6,-108,28,7,C.pl,1,'')+cr(60,-108,28,7,C.pl,1,'')+hub(-146)+hub(142)+(lab?G(cr(-52,-34,104,68,C.wh,4,'s2')+T(0,20,56,lab,C.tm),-130,-108,1,-5):'')});
-const person=(c,k,h)=>M('p'+c+k+h,()=>{S(60+k);const sk=['#c98d5e','#8a5a3c','#f0c39a'][k%3];return cr(-29,-76,58,76,c,4,'s2')+(h?cr(-38,-118,12,56,c,2,'')+cr(26,-118,12,56,c,2,''):'')+blob(0,-94,23,sk,'')+`<circle cx="-8" cy="-94" r="3" fill="${C.pl}"/><circle cx="8" cy="-94" r="3" fill="${C.pl}"/><path d="M-8 -85q8 7 16 0" stroke="${C.pl}" stroke-width="3" fill="none" stroke-linecap="round"/>`});
-const facade=side=>M('front'+side,()=>{S(40);const L0=side<0;let z=[];for(let i=0;i<=16;i++)z.push([540+(i%2?9:-7)+jt(3),400+i*53.5]);
- let b=poly(L0?[[52,404],[300,396],...z,[300,1262],[46,1256],[58,820]]:[...z,[800,1258],[1034,1262],[1024,830],[1030,398],[780,406]],C.pl);S(41);
- b+=L0?cr(104,540,330,190,C.wh,6)+cr(124,560,290,150,C.b2,5,'s2')+G(truck(C.mt),269,702,.5):cr(646,540,330,190,C.wh,6)+cr(666,560,290,150,C.b2,5,'s2')+G(M('bolt',()=>{S(43);return poly([[14,-62],[-34,10],[-4,8],[-16,62],[36,-14],[6,-12]],C.gd)}),811,634,1);
- for(let i=0;i<6;i++)b+=L0?cr(182,800+i*76,351,68,i%2?C.mt:C.wh,4,'s2'):cr(547,800+i*76,351,68,i%2?C.mt:C.wh,4,'s2');return b});
-const room=()=>M('room',()=>{S(5);let b=cr(56,404,968,854,C.p2,9)+cr(96,448,888,810,C.td,8)+cr(128,490,824,768,C.wh,7);S(6);
- b+=cr(190,580,320,240,C.p2,5,'s2')+cr(208,598,284,204,C.b2,4,'')+[[260,1],[330,.8],[440,1.15]].map(([x,k])=>G(M('pine'+k,()=>{S(8);return poly([[0,-130],[46,-60],[22,-60],[58,0],[-58,0],[-22,-60],[-46,-60]],C.mt)}),x,802,k)).join('')+cr(192,796,316,20,C.p2,3,'');
- b+=cr(580,580,310,240,C.pl,5,'s2');for(let i=0;i<3;i++)b+=G(truck([C.mt,C.wh,C.tm][i]),672,650+i*68,.28)+cr(760,624+i*68,96,14,C.b2,2,'')+cr(760,646+i*68,60,10,C.b3,2,'');return b});
-const slab=i=>M('slab'+i%5,()=>{S(120+i%5);return cr(-252,-19,504,19,i%2?C.gd:C.g2,2,'s2')});
-const block=(l,i)=>M('block'+l,()=>{S(300+i);return cr(-180,-92,360,92,[C.wh,C.tm,C.wh][i],5)+T(0,-22,72,l,[C.pl,C.wh,C.pl][i])});
-const HIT=[W(6,.24),W(6,.35),W(6,.46)],DD=[-UP+D1,560,1130,D3],t2=W(3,.52),t9=s(9)-.05,YOU=W(8,.12);
-// how far below the floor the wheels are
-const dep=t=>{if(t<HIT[0]){const q=P(t,W(2,.42),.38),b=P(t,W(2,.42)+.38,.25);let d=D1*q*q-Math.sin(b*Math.PI)*22;for(let i=0;i<14;i++)d-=(i<13?20:12)*io(P(t,t2+.22+i*.1,.14));const h=t-W(5,.55);if(h>0&&t<s(6)-.05)d-=Math.abs(Math.sin(h*9))*34;return d}
- if(t<YOU){let d=DD[0];HIT.forEach((h,i)=>d=lp(d,DD[i+1],out(P(t,h,.28))));return d}
- return D3-RH*io(P(t,YOU,.4))-(D3-RH)*io(P(t,t9,1.75))};
-const K=[[0,GY,1],[s(2)-.1,GY,1],[s(2)+.8,960,.9],[s(6)+.1,960,.9],[HIT[2]+.15,500,.48],[e(9)+.3,500,.48],[e(9)+1.05,GY,1],[99,GY,1]];
-const cam=t=>{let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1],q=io(P(t,a[0],b[0]-a[0]));return[lp(a[1],b[1],q),Math.exp(lp(Math.log(a[2]),Math.log(b[2]),q))]};
-const scis=op=>[-1,1].map(d=>`<g transform="rotate(${d*op})">${poly([[-9*d,0],[13*d,-20],[4*d,-190],[-7*d,-150]],C.wh)}${poly([[-6*d,-8],[10*d,-8],[-26*d,90],[-44*d,80]],C.gd,'s2')}<circle cx="${-46*d}" cy="118" r="38" fill="none" stroke="${C.gd}" stroke-width="20" filter="url(#s2)"/></g>`).join('')+`<circle r="9" fill="${C.pl}"/>`;
-const PC=[C.tm,C.mt,C.wh,C.b2];
-window.draw=t=>{t=Math.floor(t*15+.001)/15;const[gy,z]=cam(t),d=dep(t),close=io(P(t,e(9)+.35,.7)),party=t>W(5,.55)&&t<s(6)-.05;
- const hop=k=>party?-Math.abs(Math.sin((t-W(5,.55))*9+k))*46:0;
- let b=bg()+room()+G(person(C.tm,1,party),188,GY+hop(1),1.75)+G(person(C.p2,2,party),892,GY+hop(2),1.75)+ground();
- // the hole
- const F=t<HIT[0]?D1*io(P(t,W(2,.42)-.15,.3)):t<YOU?Math.max(D1,d):D3;
- if(F>1&&close<1){let h=M('hole'+Math.round(F/6),()=>{S(100);return cr(236,GY-3,608,F+24,C.pl,6,'s2')+cr(258,GY-3,564,F+6,'#2a0f3a',3,'')});
-  if(t<HIT[0]+.2){const sq=1-P(t,HIT[0],.18);let st='';for(let i=0;i<14;i++){const q=io(P(t,t2+i*.1,.32));if(q>0)st+=G(slab(i),lp(110,540,q),lp(GY+110,GY+D1-i*20+(i==13?0:0),q),lp(.25,1,q),0,lp(.25,i<13?1:.6,q))}h+=sq<1?`<g transform="translate(0 ${GY+D1}) scale(1 ${Math.max(.02,sq)}) translate(0 ${-GY-D1})">${st}</g>`:st}
-  if(t>YOU){const q=back(P(t,YOU,.35));h+=G(person(C.gd,0,1),540,GY+D3,q*1.02);
-   for(let r=0;r<ROWS;r++)for(let c=0;c<7;c++){if(r==0&&c==3)continue;const y=GY+D3-r*RH;if(y-RH<GY+d-14&&r>0)continue;const k=r?1:back(P(t,t9+c*.03,.25));if(k>0)h+=G(person(PC[(r*3+c*5)%4],(r+c*2)%3,1),540+(c-3)*78,y,k*1.02)}}
-  b+=close>0?`<g transform="translate(0 ${GY}) scale(1 ${1-close}) translate(0 ${-GY})">${h}</g>`:h}
- b+=G(truck(),540,GY+d,1.02,t>W(2,.42)&&t<W(2,.42)+.4?Math.sin(P(t,W(2,.42),.4)*Math.PI)*5:0);
- // costs land on the roof
- ['research','stores','staff'].forEach((l,i)=>{const q=P(t,HIT[i]-.3,.3),o=P(t,s(8)-.25+(2-i)*.07,.35);if(q>0&&o<1)b+=G(block(l,i),540+[6,-8,5][i]+o*o*1500,GY+d-194-i*94-(1-q*q)*1500-Math.sin(o*3)*120,1,[-1,1.5,-1][i]+o*50)});
- // labels
- const off=1-P(t,s(6)-.05,.2),k1=back(P(t,W(2,.55),.3))*off,bx=back(P(t,W(3,.22),.35))*off;
- if(k1>0)b+=tag('−$10,000',540,GY+D1+88,k1,350,74,C.wh,C.tm);
- if(bx>0)b+=G(M('box',()=>{S(210);return cr(-125,-88,250,176,C.mt,6)+T(0,-8,54,'software',C.pl)+T(0,48,46,'+ services',C.pl)}),92,GY+110,bx,-2)+tag('+$14,000',100,GY+D1+88,back(P(t,W(3,.68),.3))*off,286,60,C.wh,C.pl)+tag('Volkswagen',112,GY-6,back(P(t,W(4,.62),.3))*off,270,46,C.tm,C.wh);
- const off2=1-P(t,s(8)-.2,.25),k86=back(P(t,W(6,.66),.35))*off2,nx=back(P(t,s(7)+.35,.35))*off2;
- if(k86>0)b+=G(M('k86',()=>{S(220);return cr(-315,-130,630,290,C.wh,7)+T(0,24,126,'−$86,000',C.tm)+T(0,112,74,'per vehicle',C.pl)}),1190,GY+1540,k86,-2);
- if(nx>0)b+=G(M('next',()=>{S(230);return cr(-215,-330,430,660,C.wh,7)+T(0,-232,70,'next cars',C.pl)+[C.b2,C.mt,C.tm].map((c,i)=>G(truck(c),0,-60+i*172,.66)).join('')}),-40,GY+900,nx,2);
- const yk=back(P(t,YOU+.15,.3))*(1-P(t,e(9)+.2,.2)),ik=back(P(t,t9+.6,.35))*(1-P(t,e(9)+.2,.2));
- if(yk>0)b+=tag('you',90,GY+D3-50,yk,260,130,C.gd,C.pl);
- if(ik>0)b+=tag('investors',1170,GY+900,ik,620,130,C.wh,C.tm);
- // paper confetti
- if(t>W(5,.55)&&t<s(6)+1.6)for(let i=0;i<60;i++){const q=t-W(5,.55)-rnd(i+3)*.35;if(q<0)continue;const X=540+(rnd(i+50)-.5)*900*Math.min(1,q*1.6)+Math.sin(q*5+i)*18,Y=GY-250-(700+rnd(i+90)*420)*q+760*q*q;if(Y<GY-6)b+=G(M('cf'+i%8,()=>{S(260+i%8);return cr(-13,-9,26,18,[C.tm,C.mt,C.gd,C.b2][i%4],3,'s2')}),X,Y,1,rnd(i)*360+q*300)}
- const op=io(P(t,e(1)+.05,.85)),cz=io(P(t,s(10)+.15,.8)),o=op*(1-cz);if(o<1)b+=G(facade(-1),-o*760,o*60,1,-o*14)+G(facade(1),o*760,o*60,1,o*14);
- const ct=P(t,s(1)+.1,e(1)-s(1)+.05);if(t<e(1)+.12&&ct>0){const y=lp(1330,470,ct);b+=`<path d="M540 ${y-150}V1262" stroke="${C.wh}" stroke-width="7"/>`+G(scis(9+13*Math.abs(Math.sin(t*13))),540,y,1.15)}
- b+=M('sign',()=>{S(3);return G(cr(-250,-76,500,152,C.tm,8)+T(0,42,116,'CARS',C.wh),540,350,1,-1.5)});
- const hb=P(t,s(1)-.15,.55);if(hb<1)b+=G(truck(C.mt,'$?'),540+hb*hb*1300,1240+Math.abs(Math.sin(t*9))*-7,1.95,-hb*4);
- b+=nameCard(t,s(10)+.95);
- const fp=t<s(3)?['Rivian, 2025 average, before overhead. Our math.','In the third quarter of 2026, it was about $4,200.']:t<s(6)?['Rivian, 2025. Gross profit ÷ vehicles delivered, our math.','Volkswagen: a share of sales, through a joint venture.']:['Rivian, 2025. Net loss ÷ vehicles delivered, our math.','After all costs, not only the three shown.'];
- const fc=C.wh;
- return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" font-family="Bagel Fat One">${DEFS}<rect width="1080" height="1920" fill="${C.bg}"/><g transform="translate(540 ${gy}) scale(${z}) translate(-540 ${-GY})">${b}</g><rect width="1080" height="1920" fill="url(#grp)"/>${caption(t)}${t>s(2)&&t<s(8)-.1?fp.map((l,i)=>`<text x="540" y="${1526+i*32}" font-family="NP" font-weight="600" font-size="27" text-anchor="middle" fill="${fc}">${l}</text>`).join(''):''}</svg>`};
+// Two companies, each with what the other needs: Volkswagen has the money, Rivian has the software.
+const VX=292,RX=800,VWB='#3f5fae';
+const front=d=>{S(40);let b=poly(flat(d,zig()),C.pl);S(41);
+ b+=d<0?cr(104,540,330,190,C.wh,6)+cr(124,560,290,150,C.b2,5,'s2')+G(truck(C.mt),269,702,.5):cr(646,540,330,190,C.wh,6)+cr(666,560,290,150,C.b2,5,'s2')+G(poly([[14,-62],[-34,10],[-4,8],[-16,62],[36,-14],[6,-12]],C.gd),811,634,1);
+ for(let i=0;i<6;i++)b+=d<0?cr(182,800+i*76,351,68,i%2?C.mt:C.wh,4,'s2'):cr(547,800+i*76,351,68,i%2?C.mt:C.wh,4,'s2');return b};
+// software, as a little chip. ok: 1 works, 0 broken
+const chip=(ok=1)=>M('chip'+ok,()=>{S(20+ok);let b='';for(let i=0;i<4;i++)b+=cr(-96+i*52,-104,20,208,C.g2,2,'');b+=cr(-130,-80,260,160,ok?C.mt:'#b9a4ad',6)+T(0,-14,50,'software',C.pl);
+ return b+(ok?`<path d="M-30 32l22 22l42 -42" stroke="${C.wh}" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:`<path d="M-22 16l44 44m0 -44l-44 44" stroke="${C.tm}" stroke-width="15" stroke-linecap="round"/>`+poly([[34,-82],[52,-50],[40,-34],[62,-4],[54,-36],[70,-52],[52,-84]],C.wh,''))});
+const plant=(l='')=>M('plant'+l,()=>{S(30);let b=cr(120,-420,52,170,C.p2,3,'s2')+cr(198,-390,52,150,C.p2,3,'s2');const p=[[-290,0],[-290,-210]];for(let i=0;i<4;i++)p.push([-290+i*145,-300],[-290+(i+1)*145,-210]);p.push([290,0]);b+=poly(p,C.tm);for(let i=0;i<4;i++)b+=poly([[-278+i*145,-226],[-278+i*145,-276],[-206+i*145,-228]],C.gd,'');
+ return b+cr(-120,-128,240,130,C.pl,4,'')+(l?cr(-215,-206,430,74,C.wh,4,'s2')+T(0,-150,54,l,C.pl):'')});
+const smoke=(t,x,y)=>[0,1,2].map(i=>{const q=(t*.5+i/3)%1;return G(M('smk',()=>{S(33);return blob(0,0,34,C.b2,'')}),x+q*46,y-q*120,(.4+q)*Math.min(1,(1-q)*4))}).join('');
+const VW=(k=1,ky)=>G(office('Volkswagen',VWB,310,400),VX,GY,k,0,ky),RV=(k=1)=>G(office('Rivian',C.mt,220,230),RX,GY,k);
+const shades=[C.mt,C.gd,C.wh,C.b2,C.tm];
+const F1=s('own')-.35,F2=s('small')-.4,F3=s('day')-.35,F4=s('deal')-.35,F5=s('r2')-.35,F6=s('gross')-.05,F7=s('so')-.4,F8=s('big')-.08;
+const x=(t,a,b,f)=>t>a-.05&&t<b+.1?set(t,a,b-.25,f):'';
+function newcar(t){// what the software runs
+ const a=s('soft')+.35,go=out(P(t,s('cut')+1.2,.8)),dx=lp(900,0,go);
+ const lab=(l,f,x0,y0,x1,y1)=>{const k=on(t,W('runs',f),F1-.1);return k>0?`<path d="M${x0} ${y0}L${lp(x0,x1,k)} ${lp(y0,y1,k)}" stroke="${C.p2}" stroke-width="7"/>`+G(blob(0,0,13,C.tm,''),x0,y0,k)+tag(l,x1,y1,k,200,60,C.p2,C.gd):''};
+ return G(suv(C.gd),540+dx,GY,1.5)+G(chip(1),540,585,on(t,W('soft',.52))*1.15,Math.sin(t*3)*2)+(t>W('soft',.7)?`<path d="M540 690V${lp(690,915,P(t,W('soft',.7),.3))}" stroke="${C.p2}" stroke-width="9" stroke-dasharray="4 20" stroke-linecap="round"/>`:'')
+ +lab('screen',.28,640,970,835,850)+lab('battery',.5,430,1170,262,850)+lab('updates',.84,540,925,545,790)}
+function vwtry(t){// Volkswagen's own software breaks, money falls, cars wait
+ const br=W('late',.16),ok=t<br+.18,lt=W('late',.62);let b=VW(1);
+ const k=on(t,W('own',.55));b+=G(chip(ok?1:0),720,650,k*1.15*flip(t,br),t>br&&t<br+.8?Math.sin(t*34)*5:0,k*1.15);
+ for(let i=0;i<34;i++){const u=t-W('late',.2)-i*.045;if(u<0||u>1.5)continue;const X=VX+(rnd(i)-.5)*60+(rnd(i+5)-.3)*380*u,Y=780-420*u+1300*u*u;if(Y<GY+10)b+=G(coin(i,28),X,Y,Math.min(1,u*8),u*300)}
+ b+=tag('−$ billions',720,825,on(t,W('late',.3)),330,72,C.tm,C.wh);
+ [0,1].forEach(i=>{const q=on(t,lt+i*.18);b+=G(suv([C.b2,C.gd][i]),660+i*120,GY-6+i*4,q*.68)});
+ return b+tag('LATE',740,1040,on(t,W('late',.88)),210,84,C.wh,C.tm)}
+function meet(t){// small company with working software, big company with money
+ const n=s('needed'),w=W('needed',.32),c=W('needed',.7);let b=VW(on(t,F2+.05,s('needed')-.1),undefined);
+ const mv=io(P(t,n-.1,.6)),rx=lp(RX,300,mv);
+ b+=G(office('Rivian',C.mt,220,230),rx,GY,1)+G(chip(1),lp(790,300,mv),lp(790,800,mv),on(t,W('small',.62))*1.05,Math.sin(t*3)*2);
+ b+=tag('big',VX,730,on(t,F2+.4,n-.2),130,56,C.wh,C.pl)+tag('much smaller',RX,915,on(t,W('small',.28),W('small',.58)),260,50,C.wh,C.pl);
+ const kk=on(t,w);if(kk>0)b+=G(M('need',()=>{S(37);return `<g opacity="1">${blob(0,0,92,C.wh)}</g><circle r="74" fill="none" stroke="${C.g2}" stroke-width="7" stroke-dasharray="15 15"/>`+T(0,40,112,'$',C.g2)}),700,640,kk*(1+.04*Math.sin(t*6)))+tag('needs money',700,780,kk,300,60,C.tm,C.wh);
+ for(let i=0;i<6;i++){const q=on(t,c+i*.09);b+=G(M('ghost',()=>`<g opacity=".32">${truck(C.b2)}</g>`),[590,825][i%2],GY-Math.floor(i/2)*125,q*.46)}
+ return b}
+// a factory that costs $100 a day. More cars, smaller share each
+const T1=s('one'),T10=s('tencars'),TE=s('each');
+function works(t){const sm=TE-.05,lossy=t>sm;let b='';
+ const up=io(P(t,W('one',.02),.5));const fy=lp(GY,826,up),fk=lp(1.2,.72,up);
+ b+=smoke(t,540+145*fk,fy-430*fk)+G(plant(lossy?'':'$100 a day'),540,fy,fk);
+ if(lossy)b+=tag('Rivian',540,fy-125,on(t,sm+.05),220,66,C.wh,C.pl);
+ // the 100 dollars leaves the factory and lands on the cars
+ if(t>T1-.1&&t<T10){const k=on(t,W('one',.12),T10-.35),l=W('one',.62);b+=G(truck(C.mt),lp(1100,540,out(P(t,W('one',.12),.6))),GY,k*1.25)+tag('$100',540,lp(720,900,io(P(t,l,.35))),on(t,l-.2,T10-.35),290,140,C.tm,C.wh)}
+ const n=lossy?4:10;if(t>T10-.1)for(let i=0;i<10;i++){const c=i%5,r=Math.floor(i/5),X=212+c*164,Y=r?GY-4:GY-196,stay=i<5&&i!=4&&0||[0,2,4].includes(i);const k=on(t,T10+.05+i*.06,stay?1e9:sm+i*.02),l=W('tencars',.58)+i*.05;if(k<=0)continue;
+  const mx2=stay&&lossy?io(P(t,sm+.2,.4)):0,X2=lp(X,[250,540,830][i/2]||X,mx2),Y2=lp(Y,GY-4,mx2),z=lp(.33,.56,mx2);
+  b+=G(truck(shades[i%5]),X2,Y2,k*z)+tag('$10',X2,Y2-96,on(t,l,sm)*k,86,50,C.gd,C.pl);
+  if(stay&&lossy){const j=i/2;b+=tag('lost money',X2,Y2-160,on(t,W('each',.62)+j*.14),200,46,C.tm,C.wh);for(let m=0;m<5;m++){const u=t-W('each',.62)-j*.14-m*.09;if(u>0&&u<.8)b+=G(coin(m,20),X2+(rnd(m+j*7)-.5)*300*u,Y2-150-200*u+900*u*u,1-u*.6,u*300)}}}
+ return b}
+function trade(t){const a=s('swap'),m=W('swap',.02),g=W('swap',.72);let b=VW()+RV();
+ b+=sheet('d','DEAL',['money','for','software'],560,640,on(t,s('deal')+.75,a-.15)*.7,Math.sin(t*3)*2)+tag('2024',556,940,on(t,W('deal',.3),a-.15),200,76,C.gd,C.pl);
+ b+=fly(t,m,34,.085,.8,[VX+40,780],[RX,960],190,32)+tag('up to $5.8 billion',540,560,on(t,W('swap',.4)),540,82,C.gd,C.pl);
+ const q=io(P(t,g,.9)),k=on(t,a+.1);return b+G(chip(1),lp(RX,VX,q),lp(905,700,q)-Math.sin(q*Math.PI)*-60,k*lp(.8,1.0,q),Math.sin(t*3)*2)}
+function r2(t){const go=out(P(t,s('r2')+.75,.7)),best=s('best');let b='';
+ const mv=io(P(t,best-.25,.6)),X=lp(lp(330,640,go),540,mv);
+ if(t<best+.1)b=smoke(t,446,914)+G(plant('Rivian'),330,GY,.8*(1-mv))+(t<best-.3?fly(t,s('r2')+.05,9,.1,.6,[-60,600],[330,1000],120):'');
+ const W0=W('best',.45);const pod=on(t,best+.1);
+ if(pod>0)b+=G(M('pod',()=>{S(44);return cr(-390,-130,255,134,C.b2,4)+cr(-130,-250,260,254,C.tm,4)+cr(135,-95,255,99,C.b2,4)+T(0,-90,130,'1',C.wh)}),540,GY,1,0,pod)+G(truck(C.b3),277,GY-128,.5*on(t,best+.3))+G(M('van',()=>{S(45);return poly([[-230,-54],[-232,-250],[130,-254],[196,-150],[236,-130],[236,-50]],C.wh)+cr(-230,-76,466,28,C.p2,3,'')+poly([[96,-146],[96,-226],[130,-226],[180,-146]],C.pl,'')+hub(-146)+hub(142)}),803,GY-92,.5*on(t,best+.42));
+ b+=G(suv(C.gd),X,GY-250*mv-Math.sin(mv*Math.PI)*110,go*lp(1.18,.72,mv))+tag('R2',X-20,GY-lp(330,470,mv),on(t,W('r2',.36)),150,lp(98,98,mv),C.pl,C.gd)+tag('cheaper',300,560,on(t,W('r2',.56),best-.2),290,80,C.mt,C.pl);
+ if(t>best)for(let i=0;i<40;i++){const q=t-W('best',.72)-rnd(i+3)*.35;if(q<0||q>2)continue;const Y=740-(420+rnd(i+90)*300)*q+640*q*q;if(Y<GY-6)b+=G(M('cf'+i%8,()=>{S(260+i%8);return cr(-13,-9,26,18,[C.tm,C.mt,C.gd,C.b2][i%4],3,'s2')}),540+(rnd(i+50)-.5)*820*Math.min(1,q*1.6),Y,1,rnd(i)*360+q*300)}
+ return b}
+const r2crowd=t=>[0,1,2,3,4,5,6,7].map(i=>G(person(CC[i%5],i),170+i*106,1318+(i%2)*26-Math.abs(Math.sin(t*6+i))*9,1.3*on(t,W('r2',.72)+i*.05,s('gross')-.55))).join('');
+function money(t){// what comes in against what goes out
+ const g1=W('gross',.45),st=[W('still',.55),W('still',.66),W('still',.86)];let a=lp(0,-9,back(P(t,g1,.6)));a=lp(a,15,io(P(t,st[0]+.1,1.9)));a+=Math.sin(t*3)*.5;
+ const L=[...Array(9)].map((_,i)=>{const r=i<4?0:i<7?1:2,c=i<4?i:i<7?i-4:i-7;return G(coin(i,30),-84+r*28+c*56,-28-r*48,back(P(t,s('gross')+.1+i*.06,.3)))}).join('');
+ const Rr=G(M('mk',()=>{S(47);return cr(-105,-80,210,80,C.b2,4,'s2')+G(truck(C.p2),-28,-8,.26)+G(chip(1),66,-40,.24)}),0,0,back(P(t,s('gross')+.5,.35)))+['stores','staff','new cars'].map((l,i)=>{const q=P(t,st[i],.28);return q>0?G(M('bk'+l,()=>{S(48+i);return cr(-105,-72,210,72,[C.tm,C.wh,C.pl][i],4,'s2')+T(0,-20,46,l,[C.wh,C.pl,C.gd][i])}),[3,-4,2][i],-80-i*74-(1-q*q)*700):''}).join('');
+ return G(scales(a,L,Rr),540,GY,1.02)+tag('money in',285,560,on(t,s('gross')+.25),260,60,C.mt,C.pl)+tag('cost to make',795,560,on(t,s('gross')+.6,s('still')+.3),270,54,C.b2,C.pl)+tag('all costs',795,560,on(t,s('still')+.6),260,60,C.tm,C.wh)}
+function vwgets(t){const k=on(t,F7+.2),q=io(P(t,W('so',.45),.6));return VW()+G(suv(C.b2),710,GY,on(t,F7+.15)*.98)+G(chip(1),lp(VX,712,q),lp(690,900,q)-Math.sin(q*Math.PI)*170,k*lp(1.1,.72,q),Math.sin(t*3)*2)+(q>=1?[0,1,2,3,4,5].map(i=>G(poly([[-6,0],[6,0],[4,-44],[-4,-44]],C.gd,''),712+Math.cos(i*1.047)*150,900+Math.sin(i*1.047)*120,on(t,W('so',.45)+.6),i*60+90)).join(''):'')}
+function grow(t){const k=lp(.72,1.12,io(P(t,W('big',.12),2)));return smoke(t,540+145*k,GY-430*k)+smoke(t+.7,540+224*k,GY-400*k)+G(plant('Rivian'),540,GY,k)+fly(t,s('big')-.1,20,.1,.7,[-80,640],[470,1010],150)}
+const parade=t=>{let b='';const a=W('big',.35);for(let i=0;i<14;i++){const u=t-a-i*.42;if(u<0)continue;const X=540+(i%2?-1:1)*u*330;if(Math.abs(X-540)>1000)continue;b=G((i%3==1?truck:suv)(shades[(i*2)%5]),X,GY+[92,66][i%2],.62*Math.min(1,u*5))+b}return b};
+film({sign:'CARS',signW:500,front,room:()=>roomBox(C.p2,C.td),hookY:1235,hook:t=>[0,1,2,3,4,5].map(i=>{const q=(t*1.1+i/6)%1;return G(coin(i,40),-190+(i%3)*75,lp(-560,-215,q*q),Math.min(1,q*8),q*200)}).join('')+M('bed',()=>[...Array(9)].map((_,i)=>G(coin(i,40),-410+i%5*72,-228-Math.floor(i/5)*44)).join(''))+G(truck(C.mt),0,0,1.95)+tag('Rivian',-180,-150,1,300,96,C.wh,C.pl)+tag('Volkswagen',0,-640,1,600,118,VWB,C.wh),
+ cam:[[0,540,GY,1],[s('big')-.2,540,GY,1],[s('big')+1,540,1230,.72],[s('close')-.1,540,1230,.72],[s('close')+.6,540,GY,1],[99,540,GY,1]],
+ body:t=>x(t,s('cut')+1,F1,()=>newcar(t))+x(t,F1,F2,()=>vwtry(t))+x(t,F2,F3,()=>meet(t))+x(t,F3,F4,()=>works(t))+x(t,F4,F5,()=>trade(t))+x(t,F5,F6,()=>r2(t))+x(t,F6,F7,()=>money(t))+x(t,F7,F8,()=>vwgets(t))+x(t,F8,1e4,()=>grow(t)),
+ over:t=>(t>s('r2')&&t<F6+.3?r2crowd(t):'')+(t>F8&&t<s('close')+.7?parade(t):''),
+ ink:t=>t>s('big')+.3?C.wh:C.pl,
+ foot:[[0],[s('own')-.1,'Volkswagen’s software company, Cariad.'],[s('small')-.1],[s('day')-.1,'A made-up example.'],[s('each')-.1,'Rivian, 2024, on average for each vehicle it delivered.'],[s('deal')-.1],[s('swap')-.1,'Paid in steps as Rivian meets goals. Part of it is a loan.'],[s('best')-.1,'Third quarter of 2026.'],[s('gross')-.1,'Third quarter of 2026: $176 million more. Software made money,','cars alone did not. A tariff refund helped.'],[s('still')-.1,'Third quarter of 2026: a loss of $913 million overall.'],[s('so')-.1]]});
