@@ -6,8 +6,9 @@
   {"say": "But the building? That's often McDonald's. So you pay it rent.", "cap": "But the building? That’s often McDonald’s. So you pay it rent.", "gap": 0.9},
   {"say": "Now say you get bored, and swap the fries for broccoli.", "cap": "Now say you get bored, and swap the fries for broccoli.", "gap": 1.0},
   {"say": "McDonald's has strict rules. If you don't fix it, it can cancel your deal.", "cap": "McDonald’s has strict rules. If you don’t fix it, it can cancel your deal.", "gap": 0.4},
-  {"say": "And when the deal ends, so does your lease.", "cap": "And when the deal ends, so does your lease.", "gap": 1.3},
-  {"say": "So you could be left with a fryer, and nowhere to put it.", "cap": "So you could be left with a fryer, and nowhere to put it.", "gap": 1.6},
-  {"say": "That's a pretty good reason not to mess with the fries.", "cap": "That’s a pretty good reason not to mess with the fries.", "gap": 0.9},
+  {"say": "And when the deal ends, so does your lease.", "cap": "And when the deal ends, so does your lease.", "gap": 1.7},
+  {"say": "This really happened. A couple in Florida ran their McDonald's for more than twenty years.", "cap": "This really happened. A couple in Florida ran their McDonald’s for more than 20 years.", "gap": 0.5},
+  {"say": "It kept failing inspections. So McDonald's ended the deal, and a court made them stop.", "cap": "It kept failing inspections. So McDonald’s ended the deal, and a court made them stop.", "gap": 1.4},
+  {"say": "That's why owners stick to the rules, and your fries taste the same everywhere.", "cap": "That’s why owners stick to the rules, and your fries taste the same everywhere.", "gap": 1.0},
   {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]

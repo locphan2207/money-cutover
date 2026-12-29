@@ -1,8 +1,8 @@
 # Timed to the script: s(i) and e(i) are the start and end of line i.
 W=lambda i,f:s(i)+(e(i)-s(i))*f
-RIP=W(7,.86);UP=RIP+.35;DN=s(9)-.3
+RIP=W(7,.86);UP=RIP+.35;DN=s(8)+.55;HIT=W(9,.86);OUT=e(9)+.35
 def stops():  # where the music drops out
-    return [(e(1)-.1,s(2)-.1),(W(5,.84)-.1,W(5,.84)+.9),(RIP-.1,UP+1.3)]
+    return [(e(1)-.1,s(2)-.1),(W(5,.84)-.1,W(5,.84)+.9),(RIP-.1,UP+1.3),(W(9,.6)-.05,HIT+.7)]
 
 def sfx():
     land=lambda t,v=.5:(add(x,t,thud,v),add(x,t,pap(),v*.8))
@@ -18,6 +18,16 @@ def sfx():
     add(x,s(6)-.4,wh(.7),.35);land(W(6,.12)+.1,.45);land(W(6,.62)+.1,.45);add(x,W(6,.86)+.15,rip(.6),.65)
     land(s(7)+.45,.45);add(x,RIP,rip(.6),.7)
     add(x,UP+.05,wh(1.0),.5);add(x,UP+.42,thud,.65)
-    for i in range(6): add(x,e(8)+.2+i*.2,pap(),.22)
-    add(x,DN,wh(.7),.4);land(DN+.68,.75);add(x,W(9,.8)+.1,pop(620),.3);add(x,W(9,.8)+.3,pop(760),.3)
-    add(x,s(10)+.1,wh(.9),.35);land(s(10)+.95,.65)
+    for i in range(5): add(x,UP+1.6+i*.19,pap(),.22)
+    add(x,DN,wh(.7),.4);land(DN+.68,.75)
+    land(W(8,.36)+.1,.4)
+    a=W(8,.6);b=e(8)
+    for i in range(26): add(x,a+(b-a)*(i+1)/26,pap(),.15)
+    land(s(9)-.1,.4)
+    for i in range(4): add(x,W(9,.1+i*.065),pop(260-i*15),.45);add(x,W(9,.1+i*.065),pap(),.35)
+    land(W(9,.42)+.1,.4);add(x,W(9,.6),rip(.6),.7)
+    add(x,HIT-.14,wh(.2),.3);add(x,HIT,thud,.75);add(x,HIT+.02,pop(150),.6)
+    for i in range(5): add(x,OUT+.05+i*.2,pap(),.22)
+    add(x,s(10)-.2,wh(.8),.35);f=W(10,.42);add(x,f,wh(.35),.3)
+    for i in range(25): add(x,f+.25+(i%5+i//5)*.09+(i%3)*.012,pop(420+i*16),.16)
+    add(x,s(11)+.1,wh(.9),.35);land(s(11)+.95,.65)

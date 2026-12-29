@@ -49,6 +49,9 @@ It is ready when all of these are true:
 | "There's a name for this: traffic acquisition cost." | A vocabulary lesson |
 | "Google keeps $64 of every $100, more than it gives away." | True of any deal, so it isn't interesting |
 | "Popcorn helps pay for staff, rent and lights." | Clear, but a kid could guess it |
+| "You could be left with a fryer, and nowhere to put it." | A joke pretending to be an explanation. The user called it "way too bs" |
+| "That's a pretty good reason not to mess with the fries." | Filler. It says nothing |
+| "This really happened. A couple in Florida ran their McDonald's for more than 20 years." | Better: a true story proves the point |
 | "Most people never change the setting." | Worked: short, surprising, and about the viewer |
 
 To find a better reason, ask "why don't they just do the obvious thing instead?" Why not raise the ticket price? Why pay, if people would pick Google anyway?
@@ -58,7 +61,7 @@ To find a better reason, ask "why don't they just do the obvious thing instead?"
 ## Steps
 
 1. **Check the facts first.** Look up each claim again, even ones in `stories.md`, because years roll over and companies change. Prefer the company's annual report, court documents or the study itself. Search excerpts are not the document: if you could only read excerpts, say so in `sources.md` and to the user. Also check anything the script states as current, since news can break it.
-2. **Settle the point** (above), then **write `script.json`,** 20 to 45 seconds, following `style.md`.
+2. **Settle the point** (above), then **write `script.json`,** 20 to 50 seconds, following `style.md`.
 3. **Find the picture for the reason.** Each line should be something happening, clear with the sound off: a spider moving into settings nobody opens, a crowd leaving when the ticket price goes up. Coins and piles with labels explain a number, not a reason.
 4. **Draw `scene.js`** and run `make.sh shorts/NN-name` for the voice and a contact sheet at `build/NN-name/stills.jpg`. Look at it, and fix what is wrong. Then shoot the moments where things move with `node .../render.js shorts/NN-name stills 12.3,12.6,12.9`: most mistakes hide there.
 5. **Write `sound.py`,** then run `make.sh shorts/NN-name final`. It takes one to two minutes. Two videos can export at the same time.

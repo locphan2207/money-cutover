@@ -4,7 +4,7 @@ The point comes first: see "Get the point right first" in `SKILL.md`. This file 
 
 ## The writing
 
-Shape of every short (7 to 11 lines, 20 to 45 seconds). Take the time the explanation needs: popcorn needs 21 seconds, McDonald's needs 40. Longer is for explaining, never for extra facts.
+Shape of every short (7 to 12 lines, 20 to 50 seconds). Take the time the explanation needs: popcorn needs 21 seconds, McDonald's needs 48. Longer is for explaining, never for extra facts.
 
 | Part | Job | Example |
 |---|---|---|
@@ -22,6 +22,8 @@ Best examples to copy: `shorts/05-google/script.json` and `shorts/01-popcorn/scr
 - Every line must help the point. Cut the rest, even good facts.
 - Link the lines with "so", "but", "because" or "which means". If two lines could swap places, the story isn't connected yet.
 - Talk about the viewer when it's true: "your iPhone", "your seat".
+- A made-up example can explain how something works, but it can't prove it. Follow it with something that really happened, and look for that case before writing a clever line.
+- The last line before the close answers the opening question directly.
 - End on the answer and stop. No riddle, advice, lesson, summary or finance term: the user turned them all down.
 - Turn billions into $10 or $100. Say "about" when rounding.
 - One number is plenty, and none is fine. Say when prices are made-up examples.
