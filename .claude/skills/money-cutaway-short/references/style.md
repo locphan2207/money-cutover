@@ -1,41 +1,17 @@
 # Style
 
-The point comes first: see "Get the point right first" in `SKILL.md`. This file is about how to write and draw it.
+How to draw it, and how to set the words on screen. How to write the script is in `writing.md`.
 
-## The writing
+## The words on screen
 
-Shape of every short (8 to 13 lines, up to about 60 seconds). Take the time the explanation needs. Longer is for explaining, never for extra facts.
-
-| Part | Job | Example |
-|---|---|---|
-| 1. Hook | A question everyone has already wondered | "Why does movie popcorn cost so much?" |
-| 2. Signature | Always the same words | "Let's cut it open." |
-| 3. How it works | Who pays whom, and for what | "When you search on Google, you see ads. Companies pay Google for those ads." |
-| 4. The deal | What each side wants and gets | "So Google pays Apple to choose Google." |
-| 5. Why it's worth it | The surprising part, with one easy number | "Because Google still keeps $64." |
-| 6. Who loses, and what's happening now | The other side | "A judge said Google broke the law, because its deals kept other search engines out." |
-| 7. The answer | Answers the hook and closes the story | "Because keeping $64 is better than losing the whole $100." |
-| 8. Close | Always the same words | "What should we cut open next?" |
-
-The model to copy is the Google script in `scripts.md`.
-
-- Use short spoken sentences, one idea each. Dry and a little funny, never hype.
-- Don't skip steps. Read it as someone who knows nothing: is every thing you mention introduced before it matters?
-- For anything with a deal or a system in it, put the viewer inside: "Say you're one of them. You pay for the kitchen." Then walk through what happens to them. `shorts/03-mcdonalds` does this.
-- Every line must help the point. Cut the rest, even good facts.
-- Link the lines with "so", "but", "because" or "which means". If two lines could swap places, the story isn't connected yet.
-- Talk about the viewer when it's true: "your iPhone", "your seat".
-- A made-up example can explain how something works, but it can't prove it. Follow it with something that really happened, and look for that case before writing a clever line.
-- The last line before the close answers the opening question directly.
-- End on the answer and stop. No riddle, advice, lesson, summary or finance term: the user turned them all down.
-- Turn billions into $10 or $100. Say "about" when rounding.
-- Two or three easy numbers at most, and none is fine. Say when prices are made-up examples.
+- Every short opens with the question and "Let's cut it open.", and closes with "What should we cut open next?" Those two lines never change.
 - `say` is for the voice: spell numbers out, and add a comma where it should breathe. `cap` is what appears on screen: use digits, `$` and curly apostrophes. The words must match.
+- Long lines are fine in the script, but split them into several captions so the screen never fills up with text.
 - `gap` is the pause after a line, in seconds: 0.2 to 0.6 normally, about 1.0 after "Let's cut it open." while the building opens, and 0.8 or more before the close.
 
 ## Being fair with numbers
 
-- Small print stays on screen while numbers are shown: company, year, and what is left out.
+- Small print stays on screen while numbers are shown: company, year, and what is left out. Say when prices are made-up examples or our own math.
 - Call something profit only if it is. Money coming in is not profit. If a measure is adjusted, say so in the small print.
 - Company-wide averages are not one product: say "snacks", not "popcorn".
 - If a story is disputed, use "reportedly" or drop it.

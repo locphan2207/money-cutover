@@ -4,19 +4,19 @@ Numbers here came from search excerpts in December 2026. Look them up again befo
 
 ## Made
 
-All five are being rewritten to match the approved Google script. The scripts are in `scripts.md`.
+All five have new scripts. The scripts are in `scripts.md`.
 
 | # | Question | Status |
 |---|---|---|
 | 01 | Why does movie popcorn cost so much? | New script approved. Video still uses the older one |
 | 02 | Why is it always Ticketmaster? | Video is the old style. New script waiting for a yes |
 | 03 | Why does every McDonald's taste the same? | Video approved. New script waiting for a yes |
-| 04 | Why is Volkswagen paying Rivian billions? | Video is the old style. New script waiting for a yes |
+| 04 | Why is Volkswagen paying Rivian billions? | New script approved. Video is the old style |
 | 05 | Why does Google pay Apple billions? | New script approved. Video still uses the shorter one |
 
 ## Next
 
-These have a number but **no agreed point yet**. Find the point first, and drop the story if there isn't one.
+These have a number but **no research yet**. Do that first with `writing.md`, and drop the story if the reason isn't interesting.
 
 | # | Question | Number | Picture idea |
 |---|---|---|---|
@@ -46,7 +46,7 @@ These have a number but **no agreed point yet**. Find the point first, and drop 
 
 News about famous companies, everyday prices, matchups (Costco or Walmart), market ideas (splits, buybacks, short selling), and history (Enron, Blockbuster). Mix the types so the endings don't all feel the same.
 
-A story passes if: most people know the thing, the reason is surprising and fits in one sentence, it can be sourced, and the picture works with the sound off.
+A story passes if: most people know the thing, the reason is surprising, it can be sourced, and the picture works with the sound off.
 
 ## Sources found so far
 
