@@ -12,6 +12,8 @@
 | Up to $5.8 billion, 2024 | [InsideEVs](https://insideevs.com/news/724619/rivian-volkswagen-explained-cm/) for the first $5 billion plan, and [Der Standard](https://www.derstandard.at/story/3000000226007/vw-inv-auto-software-mit-us-hersteller-rivian-umsetzen) among others for $5.8 billion. Excerpts only |
 | It lost money on each car | [Rivian, full year 2024](https://www.businesswire.com/news/home/20250220451890/en). On average, before the deal paid off. Excerpt only |
 
+**Review, December 2026: FIX FIRST.** The line "making more from its cars and software than they cost to make" is true only for the two added together. Third quarter of 2026: cars alone lost $80M (a year earlier, $130M), software and services made $256M, and Volkswagen's joint venture was $354M of the $605M in software and services sales, 59%. Read on Rivian's results page. Don't post this version until the line is fixed.
+
 **Careful with:**
 - The $100 factory is a made-up example. The small print says so.
 - The $176M is cars and software together. Software made $256M and cars alone still lost $80M, with help from a tariff refund and regulatory credits. The small print says so.

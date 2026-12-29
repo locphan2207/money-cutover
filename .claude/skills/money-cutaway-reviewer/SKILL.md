@@ -48,6 +48,8 @@ Read `sources.md`, then don't trust it. For every number, date and claim in the 
 - Do the math again.
 - Check that the words mean what the source means: sales, money left after making the product, and money left after everything are different things.
 - Search for the newest news with this month and year. A ruling, a new quarter or a deal can make a true line false.
+- Split every total into its parts. A line can be true for the total and wrong for the part people will picture.
+- Judge the spoken words alone. Most viewers never read the small print, so it can add detail but can't correct a misleading line.
 - Look for what is missing: the fact that would change how a viewer sees the story.
 
 ## 4. Watch the video (video reviews only)
@@ -98,5 +100,7 @@ Couldn't check: the sound, and any page I couldn't open
 - Say what the viewer would think, not which rule was broken. Then offer a fix that works with the lines around it: a line is often only where the problem shows, and the cause is a step missing before it.
 - Finding nothing is a real result, so don't invent problems. But a "READY" must show the work: what you understood, and every fact in the table.
 - Facts the owner should check on posting day go under "Couldn't check". Alone, they don't block a "READY".
+
+If a finding would also change a script the owner has approved, still report it. Approval means they liked it, not that every fact in it holds.
 
 On a second review, read everything again from the top. Fixing one line often breaks the one after it.

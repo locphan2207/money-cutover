@@ -20,6 +20,8 @@ Then:
 
 - Open the real document (annual report, results, ruling, study) for every number in the script. A search result is a hint, not a source. Try opening one early: cloud sessions often block these sites, and the user can allow them in the environment's network settings. In December 2026, Rivian's newsroom and PBS opened (Rivian's text is in the page's `__NEXT_DATA__`). The SEC wants a contact email from automated readers, so ask the user first and never send theirs without a yes. McDonald's refuses automated readers. If a page still won't open, find the same fact in a second independent place, and tell the user which facts you couldn't open.
 - Keep the terms straight: money coming in, money left after making the product, and money left after everything are three different things.
+- Open up any total before using it. "Cars and software together made money" was true for Rivian, but its cars alone lost money, and more than half of its software sales came from Volkswagen. The parts were the real story.
+- Small print can't rescue a spoken line. If a viewer who only listens would believe something wrong, change the line.
 - If two sources disagree, find out why before using either.
 
 > **What went wrong:** the Rivian script used 2025 numbers and said it loses money, but not why (its factory wasn't building enough cars) or that things had improved in 2026. The user asked if it was trying to make Rivian look bad.
