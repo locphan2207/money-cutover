@@ -16,6 +16,25 @@ How to draw it, and how to set the words on screen. How to write the script is i
 - Company-wide averages are not one product: say "snacks", not "popcorn".
 - If a story is disputed, use "reportedly" or drop it.
 
+## Pictures that explain
+
+The picture acts out the line while it is being said. With the sound off and the captions covered, the story should still make sense.
+
+- **Draw the reason, not the number.** Live Nation holds the band and the ticket booth on two ropes. You switch the booth, and the band is carried away to another hall. No chart explains it better.
+- **One idea on screen at a time.** Give each its own small scene that unfolds from the floor and folds flat, instead of crowding one room.
+- **Keep the same object for the same thing.** The $10 ticket that tears in the first scene is the ticket that goes up to $15 later.
+- **Show what would happen, then undo it.** The price goes up and people leave. It goes back down and they return. That is how a viewer sees the reason.
+- **Put "you" in it** when the script says "you": one person, labeled, whose face changes.
+- **End on the comparison** that answers the question: 64 coins next to an empty board, a few coins against a whole restaurant.
+- Make the thing the line is about the largest thing there, and keep crowds away from it.
+
+| Line | On screen |
+|---|---|
+| "But then fewer people would come." | The ticket says $15 and most of the crowd walks off |
+| "And most people never change it." | A spider builds a web over the settings |
+| "If it builds 10 cars, each one only has to cover $10." | The $100 on one car becomes ten $10 tags on ten cars |
+| "Then you lose the name, and the building you rent." | The sign falls off, and a hand lifts the building away and leaves you standing there |
+
 ## The look: Paper Cut
 
 - Cut paper with wobbly edges, layered with soft shadows and light grain. No gradients, outlines, or realistic 3D.

@@ -71,7 +71,7 @@ The user got tired of finding the problems. That is your job. Read the script on
 - [ ] Does the last line answer the first?
 - [ ] Is my most interesting fact in the script, not in my notes to the user?
 
-Fix everything you find before showing it. Then show the full script, a short list of facts you couldn't confirm, and one question. **Get a yes before drawing.**
+Fix everything you find, then use the `money-cutaway-reviewer` skill, which reads it with fresh eyes. Then show the user the full script, a short list of facts you couldn't confirm, and one question. **Get a yes before drawing.**
 
 ## When the user points at a line
 

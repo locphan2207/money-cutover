@@ -61,10 +61,6 @@ All stand on 0,0. Place them with `G`.
 | Search results turning into ads, 100 coins splitting 64 and 36, a stack rising past planes, boarded-up doors | `05-google` |
 | The older videos (vault of coins, hole drawn to scale, cinema seats from behind) | `git show bff482c:shorts/NN-name/scene.js` |
 
-## Before you export
-
-Look at the contact sheet, then at 25 to 40 moving moments. What went wrong last time: labels wider than their paper (`tag` now grows to fit), a crowd standing in front of the word that matters, a label covering another label, and a scene folding before its last word.
-
 Anything sized by a number must be to scale: coin counts and pile heights are the data.
 
 ## Sound

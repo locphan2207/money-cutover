@@ -55,7 +55,7 @@ Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-rel
 
 Careful: the $176M is cars and software together. Software made $256M and cars alone still lost $80M, with help from a tariff refund and regulatory credits. The overall loss was $913M, down from $1,173M a year earlier. Part of Volkswagen's money is a loan ($1B in October 2026), so say "puts in", not "gives". Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
 
-## Concert: "remake all videos"
+## Concert: approved, "so good now"
 
 > Why is it always Ticketmaster?
 > Say you own a concert hall. You need two things: bands to play, and a company to sell the tickets.
@@ -72,7 +72,7 @@ Checked in the [AP report on PBS](https://www.pbs.org/newshour/politics/ticketma
 
 Careful: Live Nation denies threatening halls. $1.72 is only for tickets at major concert venues. Check the news on posting day.
 
-## McDonald's: "remake all videos"
+## McDonald's: approved, "so good now"
 
 > Why does every McDonald's taste the same?
 > McDonald's doesn't run most of its restaurants. About 95 of every 100 are run by other owners.
