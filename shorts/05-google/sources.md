@@ -6,7 +6,7 @@ Read from search excerpts only.
 
 | In the video | Source |
 |---|---|
-| About $36 of every $100 from ads on Safari searches goes to Apple | [CNBC, November 2023](https://www.cnbc.com/2023/11/14/google-pays-apple-36percent-of-safari-search-revenue-sundar-pichai.html): said in court by Google's own expert, then confirmed by its CEO |
+| "Most people never do" and "gets most of the searches" | [MacStories, on the court ruling](https://www.macstories.net/news/googles-antitrust-loss-why-apple-doesnt-just-build-a-search-engine-and-what-comes-next/): in 2020 Google estimated it would lose 60 to 80% of its searches on Apple devices without this spot. The [judge's findings](https://en.wikisource.org/wiki/United_States_v._Google/Findings_of_Fact/Section_6A) cite a 2018 Google estimate of 80% |
 | About $20 billion in 2022 | [Yahoo Finance, May 2024](https://finance.yahoo.com/news/google-payments-apple-reached-20-220947331.html), from US court documents |
 | A judge banned exclusive deals but not the payments, appeals pending | [9to5Mac, May 2026](https://9to5mac.com/2026/05/22/google-defends-its-safari-deal-with-apple-in-antitrust-ruling-appeal/) |
 | A bill is 0.0043 inches thick | [US Bureau of Engraving and Printing, archived page](https://webharvest.gov/peth04/20041015012917/http://www.moneyfactory.com/section.cfm/19) |
@@ -17,14 +17,15 @@ Read from search excerpts only.
 **Check on posting day:** the appeals court had not ruled as of December 28, 2026. One report puts the hearing in January 2027. If payments are banned, the script needs changing.
 
 **Careful with:**
-- The 36% covers all Safari searches, not only iPhones. The small print says so.
-- "Keeps the other sixty-four" is before Google's own costs. The small print says so.
-- "That's why Google pays billions" is our explanation. Google also says people choose it because it is better.
+- This is about Safari, the iPhone's own browser. The small print says so.
+- Google's estimate is about searches it would lose. "Most people never change it" is what we take from it, not a direct count of people.
+- The crowd (8 of 10 at Apple's pick) is a picture of that estimate, not a survey.
+- Google and Apple both say Google was picked because it is the best.
 
 ## Post caption
 
-Google pays to be the search box on your iPhone. About $36 of every $100 it makes from Safari searches goes to Apple. In 2022, that was about $20 billion.
+Most people never change the search engine on their iPhone. In 2022, Google paid Apple about $20 billion to be the one already there.
 
 What should we cut open next?
 
-Based on US court documents and testimony. Educational only, not financial advice.
+Based on US court documents. Educational only, not financial advice.

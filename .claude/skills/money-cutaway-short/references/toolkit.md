@@ -38,7 +38,7 @@
 | Object falling into a hole drawn to scale, weights landing on it, people lifting it out | `04-rivian` |
 | Car, showroom, confetti | `04-rivian` |
 | Something enormous rising past clouds and planes, camera pulling far back or zooming in | `05-google` |
-| Phone, search box, results that turn into ads, 100 coins split two ways | `05-google` |
+| Phone settings list, spider web, a crowd running between doors | `05-google` |
 
 `M(key,fn)` in `02-concert` draws a shape once and reuses it. Use it when there are many objects. The key must be different for each different shape: two shapes sharing a key once put a pink hill where a burger should be.
 

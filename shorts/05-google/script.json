@@ -1,12 +1,9 @@
 [
   {"say": "Why does Google pay Apple billions of dollars?", "cap": "Why does Google pay Apple billions?", "gap": 0.2},
   {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
-  {"say": "Search in Safari on an iPhone, and you get Google.", "cap": "Search in Safari on an iPhone, and you get Google.", "gap": 0.6},
-  {"say": "That's because Google pays Apple for that spot.", "cap": "That’s because Google pays Apple for that spot.", "gap": 0.8},
-  {"say": "In twenty twenty-two, it paid about twenty billion dollars.", "cap": "In 2022, it paid about $20 billion.", "gap": 0.3},
-  {"say": "Stacked in hundred dollar bills, that's about twice as high as planes fly.", "cap": "Stacked in $100 bills, that’s about twice as high as planes fly.", "gap": 0.7},
-  {"say": "Why pay that much? Because Google makes money from the ads you see.", "cap": "Why pay that much? Because Google makes money from the ads you see.", "gap": 0.9},
-  {"say": "Out of every hundred dollars, Apple gets about thirty-six. Google keeps the other sixty-four.", "cap": "Out of every $100, Apple gets about $36. Google keeps the other $64.", "gap": 0.6},
-  {"say": "That's why Google pays billions. It still keeps more than it gives away.", "cap": "That’s why Google pays billions. It still keeps more than it gives away.", "gap": 1.2},
+  {"say": "Your iPhone comes with Google already picked.", "cap": "Your iPhone comes with Google already picked.", "gap": 0.45},
+  {"say": "You can change it. But most people never do.", "cap": "You can change it. But most people never do.", "gap": 0.8},
+  {"say": "So whoever Apple picks, gets most of the searches.", "cap": "So whoever Apple picks gets most of the searches.", "gap": 1.0},
+  {"say": "In twenty twenty-two, Google paid about twenty billion dollars, to be the one.", "cap": "In 2022, Google paid about $20 billion to be the one.", "gap": 2.5},
   {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]

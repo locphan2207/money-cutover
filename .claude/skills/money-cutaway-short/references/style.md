@@ -4,20 +4,22 @@
 
 ## The writing
 
-Shape of every short (9 or 10 lines, 30 to 36 seconds):
+Shape of every short (7 to 9 lines, 20 to 30 seconds):
 
-| Part | Job | Popcorn |
+| Part | Job | Example |
 |---|---|---|
 | 1. Hook | A question everyone has already wondered | "Why does movie popcorn cost so much?" |
 | 2. Signature | Always the same words | "Let's cut it open." |
-| 3 to 4. The problem | One simple situation, with small round numbers | "You pay $10 for a movie ticket. About $6 of that goes to the movie studio." |
-| 5 to 7. The reason | Each line follows from the one before | "So it needs to make money another way. Snacks." |
-| 8. The answer | Starts with "That's why" and answers the hook in plain words | "That's why popcorn costs so much. It helps keep the theater open." |
-| 9. Close | Always the same words | "What should we cut open next?" |
+| 3 to 5. The reason | Each line follows from the one before | "You can change it. But most people never do." |
+| 6. The answer | Answers the hook in plain words | "In 2022, Google paid about $20 billion to be the one." |
+| 7. Close | Always the same words | "What should we cut open next?" |
 
 - Use short spoken sentences, one idea each. Dry and a little funny, never hype.
-- **One point per video, and say it out loud.** Before writing, finish this sentence: "[Hook question]? Because ___." Every line must help that answer. Cut the rest, even good facts. The user found earlier versions hard to understand because they gave numbers and left the viewer to work out the answer.
-- Read the script to the end as a stranger. Each line should lead to the next with "so", "but" or "because".
+- **One point per video, in one short sentence, agreed before writing.** Example: "Google pays Apple billions because most people never change their phone's settings." If it needs a second sentence, it isn't ready.
+- **It must not be guessable.** If a kid could answer the question before watching, find a better reason or drop the video. "They charge more to pay the bills" failed this test.
+- Every line must help the point. Cut the rest, even good facts. Four or five lines in the middle is enough, and one or two numbers. Shorter than 30 seconds is good.
+- Each line leads to the next with "so", "but" or "because".
+- Draw the reason, not the numbers: a spider on the settings, a crowd running to Apple's pick.
 - No riddles, advice, lessons or finance terms at the end. The user turned them all down.
 - Turn billions into $10 or $100. Say "about" when rounding.
 - Two or three numbers at most. A viewer remembers one.
