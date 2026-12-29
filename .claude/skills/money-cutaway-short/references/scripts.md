@@ -25,13 +25,15 @@ Careful: the $36 is a cut of ad money, not profit, and covers searches in Safari
 ### Popcorn
 
 > Why does movie popcorn cost so much?
-> When you buy a movie ticket, the theater doesn't keep all of your money. More than half goes to the movie studio.
-> The theater could raise the ticket price. But the studio would take part of that too, and fewer people would come.
-> So the theater makes its money on snacks instead. It doesn't share that money with the studio.
-> When you spend $10 on snacks, the food costs the theater about $2.
-> That extra money lets the theater keep its tickets cheaper, so more people come.
-> So people who buy popcorn pay more. And people who skip it get a cheaper ticket because of them.
-> That's why popcorn costs so much: so the ticket doesn't have to.
+> Say a movie ticket is $10. The theater doesn't keep all of it. More than half goes to the movie studio.
+> The theater keeps about $4. And it still has to pay for the staff, the rent and the lights.
+> So it needs more money. It could raise the ticket to $15. But then fewer people would come.
+> So it leaves the ticket at $10, and charges $10 for popcorn instead. Making that popcorn costs it about $2.
+> Everyone pays the same $10 for the ticket. But the people who buy popcorn give the theater the extra money it needs.
+> If popcorn was cheap, the theater would need that money from somewhere else. Like a $15 ticket, for everyone.
+> That's why popcorn costs so much: so the ticket can stay at $10.
+
+Careful: the prices are examples, and the small print says so. The $2 is Cinemark's average for all snacks, supplies only. "Pricier snacks keep tickets cheaper" comes from a study of one cinema chain in Spain.
 
 ### Concert
 
@@ -65,6 +67,6 @@ Careful: the $36 is a cut of ad money, not profit, and covers searches in Safari
 > Volkswagen tried to make its own car software, and had problems for years.
 > So they made a deal. Volkswagen puts in up to $5.8 billion, and gets to use Rivian's software in its own cars.
 > Rivian gets money to keep building cars.
-> In 2025, selling software and services made Rivian more than it lost building cars.
+> In 2025, Rivian lost about $430 million building cars. But it made about $580 million from software and services.
 > But Rivian also pays for research, stores and staff. After all of that, it still lost about $3.6 billion.
 > So Volkswagen pays because it needs the software. And Rivian sells it because it needs the money.

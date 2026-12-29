@@ -47,6 +47,7 @@ Many scripts were turned down for being unclear, too narrow, one-sided or open-e
 |---|---|
 | "So they split the money." | "So Google pays Apple to choose Google. It gives Apple part of its ad money." |
 | "Those searches are worth a fortune." | "When you search on Google, you see ads. Companies pay Google for those ads." |
+| "People who skip popcorn get a cheaper ticket." (Cheaper than what? Everyone pays the same.) | "The ticket stays at $10. If popcorn was cheap, it might be $15, for everyone." |
 | "Deals like this." | "Its deals kept other search engines out." |
 
 **4. End by closing the story.** The last line answers the opening question, using what the viewer just learned: "So Google keeps paying. Because keeping $64 is better than losing the whole $100." If the viewer would ask "so what happened?" or "but what do they get?", it isn't finished.
