@@ -82,6 +82,7 @@ Each of these has happened before:
 - A big empty wall: fill it with something that belongs there, or make the objects larger
 
 - People or feet showing below the building after it closes
+- A background edge running through the small print, most often when the camera pulls back
 - Something in front hiding the person or thing the line is about
 
 ## When the user gives feedback

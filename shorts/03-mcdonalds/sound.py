@@ -1,24 +1,18 @@
 # Timed to the script: s(i) and e(i) are the start and end of line i.
+W=lambda i,f:s(i)+(e(i)-s(i))*f
 def stops():  # where the music drops out
-    return [(e(1)-.1,s(2)-.1),(s(6)-.15,s(6)+1.5),(s(9)-.1,s(9)+1.15)]
-
-def dig(t0,n):  # ground opens, coins stack up, label lands
-    add(x,t0,bp(rg.normal(size=int(.6*sr)),50,300)*np.sin(np.pi*tt(.6)/.6),.8)
-    for i in range(n): add(x,t0+.45+i*1.1/n,pop(300+i*18),.2);add(x,t0+.45+i*1.1/n,pap(),.14)
-    add(x,t0+1.5,thud,.7);add(x,t0+1.5,pap(),.5)
+    return [(e(1)-.1,s(2)-.1),(W(3,.62)-.1,W(3,.62)+.7),(W(5,.5)-.15,W(5,.5)+1.2)]
 
 def sfx():
-    add(x,s(2)+.25,wh(.4),.3)
-    for i in range(16): add(x,s(2)+.4+i*.025,pop(420+i*30),.14)
-    for i in range(48): add(x,s(2)+2.25+i*.0225,pap(),.16)
-    add(x,s(2)+3.4,thud,.7);add(x,s(2)+3.4,pap(),.5)
-    for t0 in(s(3)+1.0,s(3)+3.0):
-        add(x,t0,pap(),.5);add(x,t0,thud,.4)
-        for j in range(4): add(x,t0+.75+j*.13,pop(620-j*50),.3)
-    add(x,s(4),wh(1.0),.4);add(x,s(4)+1.35,thud,.7)
-    for i in range(18): add(x,s(4)+1.8+i*.03,pop(400+i*35),.18)
-    dig(s(5)+.1,36);dig(s(6)+.1,39);dig(s(7)+.1,25)
-    add(x,s(8)-.2,wh(.9),.4)
-    add(x,s(9)+.7,wh(.5),.45);add(x,s(9)+1.1,thud,.7)
-    for i in range(38): add(x,s(9)+1.15+rg.random()**1.6*1.2,pop(400+rg.random()*700),.26)
-    add(x,s(10)+.1,wh(.9),.35);add(x,s(10)+.9,thud,.6);add(x,s(10)+1.0,pap(),.6)
+    add(x,s(2)-.35,wh(.4),.3)
+    for i in range(16): add(x,s(2)-.15+i*.025,pop(420+i*30),.14)
+    for i in range(38): add(x,W(2,.35)+.05+i*.02,pap(),.16)
+    a=W(2,.35)+.8;add(x,a,thud,.6);add(x,a,pap(),.5)
+    f=W(3,.62);add(x,f,wh(.35),.4);add(x,f+.2,pop(300),.5);add(x,f+.3,pop(620),.4);add(x,f+.35,pap(),.5)
+    add(x,s(4)-.2,wh(.8),.35);add(x,s(4)+.85,thud,.75);add(x,s(4)+.87,pap(),.5)
+    u=W(5,.5)
+    for i in range(9): add(x,s(5)+i*.11,pap(),.2)
+    add(x,u-.1,rip(.7),.6);add(x,u+.05,wh(1.0),.5);add(x,u+.42,thud,.6)
+    for i in range(5): add(x,e(5)+.6+i*.2,pap(),.22)
+    d=s(6)-.35;add(x,d,wh(.7),.4);add(x,d+.68,thud,.75);add(x,d+.7,pap(),.5)
+    add(x,s(6)+.95,thud,.6);add(x,s(6)+1.0,pap(),.6)

@@ -8,7 +8,7 @@ Numbers here came from search excerpts in December 2026. Look them up again befo
 |---|---|---|---|
 | 01 | Why does movie popcorn cost so much? | Popcorn is expensive so the ticket can be cheaper | Remade around its point. User still to check the sources |
 | 02 | Who really makes money when you go to a concert? | None agreed | Old style. Needs a point, then a remake |
-| 03 | Does McDonald's sell burgers? Or rent? | None agreed | Old style. Needs a point, then a remake |
+| 03 | Why does every McDonald's taste the same? | Because McDonald's can kick the owners out of the building | Remade around its point. User still to check the sources |
 | 04 | You buy a Rivian. Does Rivian make money? | None agreed | Old style and the weakest: "a car company loses money" surprises nobody |
 | 05 | Why does Google pay Apple billions? | Because most people never change their phone's settings | Remade, and the user said it's good. User still to check the sources |
 
@@ -26,7 +26,7 @@ These have a number but **no agreed point yet**. Find the point first, and drop 
 - Popcorn: the study covers one cinema chain in Spain. Say so in the small print.
 - Google and Apple: the court case is still moving. Check the news on posting day.
 - Rivian: use the full year. The third quarter of 2026 was helped by a one-time tariff refund and regulatory credits. Per-vehicle numbers are our own division, so say so on screen. Never hint at where the stock goes.
-- McDonald's: rent is money coming in, not profit. Not every franchise owner pays rent (some only pay fees), so say "many".
+- McDonald's: it isn't the landlord everywhere (some owners only pay fees), so say "often". Losing the restaurant is possible, not common.
 - Blockbuster: its former CEO disputes that serious Netflix talks happened.
 - Delta: the $8.2B is money coming in, not profit. Never say the card earns more than the airline.
 - GameStop: a history lesson about how short selling works, never a trade idea.
@@ -52,6 +52,7 @@ A story passes if: most people know the thing, the reason is surprising and fits
 - Google's 60 to 80% estimate: https://www.macstories.net/news/googles-antitrust-loss-why-apple-doesnt-just-build-a-search-engine-and-what-comes-next/
 - Cinemark: https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/cnk-20251231.htm
 - Live Nation: https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm
+- McDonald's and the owner who lost the lease: https://media.ca11.uscourts.gov/opinions/pub/files/19973308.MAN.pdf
 - McDonald's: https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm
 - Rivian: https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm
 - Google and Apple: https://www.cnbc.com/2023/11/14/google-pays-apple-36percent-of-safari-search-revenue-sundar-pichai.html
