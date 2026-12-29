@@ -40,11 +40,11 @@ function works(t){const sm=TE-.05,lossy=t>sm;let b='';
  b+=smoke(t,540+145*fk,fy-430*fk)+G(plant(lossy?'':'$100 a day'),540,fy,fk);
  if(lossy)b+=tag('Rivian',540,fy-125,on(t,sm+.05),220,66,C.wh,C.pl);
  // the 100 dollars leaves the factory and lands on the cars
- if(t>T1-.1&&t<T10){const k=on(t,W('one',.12),T10-.35),l=W('one',.62);b+=G(truck(C.mt),lp(1100,540,out(P(t,W('one',.12),.6))),GY,k*1.25)+tag('$100',540,lp(720,900,io(P(t,l,.35))),on(t,l-.2,T10-.35),290,140,C.tm,C.wh)}
+ if(t>T1-.1&&t<T10){const k=on(t,W('one',.12),T10-.35),l=W('one',.62);b+=G(truck(C.mt),lp(1100,540,out(P(t,W('one',.12),.6))),GY,k*1.25)+tag('$100',540,lp(720,938,io(P(t,l,.35))),on(t,l-.2,T10-.35),250,104,C.gd,C.pl)}
  const n=lossy?4:10;if(t>T10-.1)for(let i=0;i<10;i++){const c=i%5,r=Math.floor(i/5),X=212+c*164,Y=r?GY-4:GY-196,stay=i<5&&i!=4&&0||[0,2,4].includes(i);const k=on(t,T10+.05+i*.06,stay?1e9:sm+i*.02),l=W('tencars',.58)+i*.05;if(k<=0)continue;
   const mx2=stay&&lossy?io(P(t,sm+.2,.4)):0,X2=lp(X,[250,540,830][i/2]||X,mx2),Y2=lp(Y,GY-4,mx2),z=lp(.33,.56,mx2);
   b+=G(truck(shades[i%5]),X2,Y2,k*z)+tag('$10',X2,Y2-96,on(t,l,sm)*k,86,50,C.gd,C.pl);
-  if(stay&&lossy){const j=i/2;b+=tag('lost money',X2,Y2-160,on(t,W('each',.78)+j*.14),200,46,C.tm,C.wh);for(let m=0;m<5;m++){const u=t-W('each',.78)-j*.14-m*.09;if(u>0&&u<.8)b+=G(coin(m,20),X2+(rnd(m+j*7)-.5)*300*u,Y2-150-200*u+900*u*u,1-u*.6,u*300)}}}
+  if(stay&&lossy){const j=i/2;b+=tag('lost money',X2,Y2-160,on(t,W('each',.78)+j*.14),200,46,C.tm,C.wh);for(let m=0;m<5;m++){const u=t-W('each',.78)-j*.14-m*.09;if(u>0&&u<.8)b+=G(coin(m,20),X2+(rnd(m+j*7)-.5)*420*u,Y2-84-60*u+520*u*u,1-u*.6,u*300)}}}
  return b}
 function trade(t){const a=s('swap'),m=W('swap',.02),g=W('swap',.72);let b=VW()+RV();
  b+=sheet('d','DEAL',['money','for','software'],560,640,on(t,s('deal')+.75,a-.15)*.7,Math.sin(t*3)*2)+tag('2024',556,940,on(t,W('deal',.3),a-.15),200,76,C.gd,C.pl);
@@ -61,7 +61,7 @@ function r2(t){const go=out(P(t,s('r2')+.75,.7)),best=s('best');let b='';
 const r2crowd=t=>[0,1,2,3,4,5,6,7].map(i=>G(person(CC[i%5],i),170+i*106,1318+(i%2)*26-Math.abs(Math.sin(t*6+i))*9,1.3*on(t,W('r2',.78)+i*.05,s('gap')-.5))).join('');
 const bars=(n,at)=>[...Array(n)].map((_,i)=>{const q=i<4?0:i<7?1:i<9?2:3,c=i<4?i:i<7?i-4:i<9?i-7:0;return G(coin(i,30),-84+q*28+c*56,-28-q*48,at(i))}).join('');
 function gap(t){// cars alone: they cost more to make than they bring in, by less than a year ago
- const a0=s('gap'),h=W('gap',.36),n=W('gap',.8);let a=lp(lp(0,17,back(P(t,h,.6))),7,io(P(t,n-.1,.7)))+Math.sin(t*3)*.4;
+ const a0=s('gap'),h=W('gap',.33),n=W('gap',.66);let a=lp(lp(0,17,back(P(t,h,.6))),7,io(P(t,n-.1,.7)))+Math.sin(t*3)*.4;
  const L=bars(9,i=>back(P(t,i<6?a0+.15+i*.05:n-.1+(i-6)*.12,.3))),Rr=G(M('cst',()=>{S(47);return cr(-112,-112,224,112,C.b2,4,'s2')+G(truck(C.p2),0,-14,.42)}),0,0,back(P(t,a0+.2,.35)));
  const short=on(t,h+.15),now=t>n+.18;
  return G(scales(a,L,Rr),540,GY,1.02)+tag('cars bring in',296,560,on(t,a0+.55),290,46,C.mt,C.pl)+tag('cost to make',784,560,on(t,a0+.3),280,46,C.b2,C.pl)
@@ -76,10 +76,10 @@ function soft2(t){// software makes money, and 59 of every 100 dollars of its sa
   b+=tag('of every $100 in sales',540,710,on(t,h+.35,m-.1),560,54,C.wh,C.pl)+tag('Volkswagen $59',346,690,on(t,W('half',.84)),400,50,C.wh,VWB)+tag('others $41',772,690,on(t,W('half',.84)+.12),270,50,C.wh,C.pl)}
  return b}
 function money(t){// everything together: the other costs tip it
- const z=s('still'),D=[.17,.21,.25].map(f=>W('still',f)),st=[.6,.7,.88].map(f=>W('still',f));let a=lp(-8,15,back(P(t,D[2]+.15,.6)))+Math.sin(t*3)*.5;
+ const z=s('still'),D=[.15,.185,.22].map(f=>W('still',f)),st=[.53,.62,.76].map(f=>W('still',f));let a=lp(-8,15,back(P(t,D[2]+.15,.6)))+Math.sin(t*3)*.5;
  const L=bars(9,i=>back(P(t,z-.2+i*.03,.3)));
  const bk=(l,i)=>M('bk'+l+i,()=>{S(48+i);return cr(-105,-72,210,72,[C.tm,C.mt,C.pl][i],4,'s2')+(l?T(0,-20,46,l,[C.wh,C.pl,C.gd][i]):'')});
- const Rr=G(M('mk',()=>{S(47);return cr(-105,-80,210,80,C.b2,4,'s2')+G(truck(C.p2),-28,-8,.26)+G(chip(1),66,-40,.24)}),0,0,back(P(t,z-.15,.35)))+['stores','staff','new cars'].map((l,i)=>{const q=P(t,D[i],.28);return q>0?G(bk(t>st[i]+.1?l:'',i),[3,-4,2][i],-80-i*74-(1-q*q)*700,1+.18*Math.sin(Math.PI*P(t,st[i],.35))):''}).join('');
+ const Rr=G(M('mk',()=>{S(47);return cr(-105,-80,210,80,C.b2,4,'s2')+G(truck(C.p2),-28,-8,.26)+G(chip(1),66,-40,.24)}),0,0,back(P(t,z-.15,.35)))+['stores','staff','design'].map((l,i)=>{const q=P(t,D[i],.28);return q>0?G(bk(t>st[i]+.1?l:'',i),[3,-4,2][i],-80-i*74-(1-q*q)*700,1+.18*Math.sin(Math.PI*P(t,st[i],.35))):''}).join('');
  return G(scales(a,L,Rr),540,GY,1.02)+tag('money in',285,560,on(t,z),260,60,C.mt,C.pl)+tag('all costs',795,560,on(t,z+.2),260,60,C.tm,C.wh)}
 function vwgets(t){const k=on(t,F7+.2),q=io(P(t,W('so',.45),.6));return VW()+G(suv(C.b2),710,GY,on(t,F7+.15)*.98)+G(chip(1),lp(VX,712,q),lp(690,900,q)-Math.sin(q*Math.PI)*170,k*lp(1.1,.72,q),Math.sin(t*3)*2)+(q>=1?[0,1,2,3,4,5].map(i=>G(poly([[-6,0],[6,0],[4,-44],[-4,-44]],C.gd,''),712+Math.cos(i*1.047)*150,900+Math.sin(i*1.047)*120,on(t,W('so',.45)+.6),i*60+90)).join(''):'')}
 function grow(t){const k=lp(.72,1.12,io(P(t,W('big',.12),2)));return smoke(t,540+145*k,GY-430*k)+smoke(t+.7,540+224*k,GY-400*k)+G(plant('Rivian'),540,GY,k)+fly(t,s('big')-.1,20,.1,.7,[-80,640],[470,1010],150)}
@@ -89,4 +89,4 @@ film({sign:'CARS',signW:500,front,room:()=>roomBox(C.p2,C.td),hookY:1235,hook:t=
  body:t=>x(t,s('cut')+1,F1,()=>newcar(t))+x(t,F1,F2,()=>vwtry(t))+x(t,F2,F3,()=>meet(t))+x(t,F3,F4,()=>works(t))+x(t,F4,F5,()=>trade(t))+x(t,F5,F6,()=>r2(t))+x(t,F6,FA,()=>gap(t))+x(t,FA,FB,()=>soft2(t))+x(t,FB,F7,()=>money(t))+x(t,F7,F8,()=>vwgets(t))+x(t,F8,1e4,()=>grow(t)),
  over:t=>(t>s('r2')&&t<F6+.3?r2crowd(t):'')+(t>F8&&t<s('close')+.7?parade(t):''),
  ink:t=>t>s('big')+.3?C.wh:C.pl,
- foot:[[0],[s('own')-.1,'Volkswagen’s software company, Cariad.'],[s('small')-.1],[s('day')-.1,'A made-up example.'],[s('each')-.1,'Rivian, 2024, on average for each vehicle it delivered.'],[s('deal')-.1],[s('swap')-.1,'Paid in steps as Rivian meets goals. Part of it is a loan.'],[s('r2')-.1,'The starting price is lower than Rivian’s R1 models.'],[s('best')-.1,'Third quarter of 2026.'],[s('gap')-.1,'Third quarter of 2026, cars alone. A tariff refund and selling','clean-air credits to other companies helped.'],[s('soft2')-.1,'Third quarter of 2026: software and services,','before costs like stores, staff and design.'],[s('half')-.1,'Third quarter of 2026: 59% of software and services sales','came from Rivian’s joint venture with Volkswagen.'],[s('still')-.1,'Third quarter of 2026: a loss of $913 million overall.'],[s('so')-.1,'The first Volkswagen with it is due in 2027.'],[s('big')-.1]]});
+ foot:[[0],[s('own')-.1,'Volkswagen’s software company, Cariad.'],[s('small')-.1],[s('day')-.1,'A made-up example.'],[s('each')-.1,'Rivian, 2024, on average for each vehicle it delivered.'],[s('deal')-.1],[s('swap')-.1,'Paid in steps as Rivian meets goals. Part of it is a loan.'],[s('r2')-.1,'The starting price is lower than Rivian’s R1 models.'],[s('best')-.1,'Third quarter of 2026.'],[s('gap')-.1,'Third quarter of 2026, cars alone. The quarter before, it was $36 million.','A tariff refund and selling clean-air credits helped.'],[s('soft2')-.1,'Third quarter of 2026: software and services,','including repairs, before costs like stores, staff and design.'],[s('half')-.1,'Third quarter of 2026: 59% of software and services sales','came from Rivian’s joint venture with Volkswagen.'],[s('still')-.1,'Third quarter of 2026: a loss of $913 million overall.'],[s('so')-.1,'The first Volkswagen with it is due in 2027.'],[s('big')-.1]]});

@@ -1,5 +1,5 @@
 # Timed to the script by line id: s('raise'), e('cut'), W('raise',.45). stops(): where the music drops out.
-BR=W('late',.16);LT=W('late',.62);GH=W('gap',.36);GN=W('gap',.8);HM=W('half',.6);DR=[W('still',f) for f in(.17,.21,.25)];ST=[W('still',f) for f in(.6,.7,.88)]
+BR=W('late',.16);LT=W('late',.62);GH=W('gap',.33);GN=W('gap',.66);HM=W('half',.6);DR=[W('still',f) for f in(.15,.185,.22)];ST=[W('still',f) for f in(.53,.62,.76)]
 def stops(): return [(e('cut')-.1,s(2)-.1),(BR-.05,BR+.7),(s('here')-.1,s('day')-.1),(W('each',.68),W('each',.78)+.5),(DR[0]-.05,DR[2]+.7)]
 def sfx():
     add(x,s('soft')-.6,eng(.9),.3);land(W('soft',.52)+.1,.45);add(x,W('soft',.52),pop(520),.35)

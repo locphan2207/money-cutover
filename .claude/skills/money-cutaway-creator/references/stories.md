@@ -11,7 +11,7 @@ All five were remade in December 2026 with new scripts and the shared paper prop
 | 01 | Why does movie popcorn cost so much? | 52 s |
 | 02 | Why is it always Ticketmaster? | 66 s |
 | 03 | Why does every McDonald's taste the same? | 65 s |
-| 04 | Why is Volkswagen paying Rivian billions? | 86 s |
+| 04 | Why is Volkswagen paying Rivian billions? | 87 s |
 | 05 | Why does Google pay Apple billions? | 61 s |
 
 ## Next

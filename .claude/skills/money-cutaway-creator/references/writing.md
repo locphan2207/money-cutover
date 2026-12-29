@@ -22,6 +22,7 @@ Then:
 - Keep the terms straight: money coming in, money left after making the product, and money left after everything are three different things.
 - Open up any total before using it. "Cars and software together made money" was true for Rivian, but its cars alone lost money, and more than half of its software sales came from Volkswagen. The parts were the real story.
 - Small print can't rescue a spoken line. If a viewer who only listens would believe something wrong, change the line.
+- Before saying something is growing, shrinking or improving, look at the last four results, not only this one and a year ago. Rivian's gap was smaller than a year ago but bigger than the quarter before, so "getting smaller" was wrong and "smaller than it was a year ago" was right.
 - If two sources disagree, find out why before using either.
 
 > **What went wrong:** the Rivian script used 2025 numbers and said it loses money, but not why (its factory wasn't building enough cars) or that things had improved in 2026. The user asked if it was trying to make Rivian look bad.

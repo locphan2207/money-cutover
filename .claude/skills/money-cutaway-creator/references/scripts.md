@@ -48,9 +48,9 @@ Explains the cause (a factory needs to build enough cars) with one easy example,
 > So in 2024, they made a deal. Volkswagen puts in up to $5.8 billion, and Rivian shares its software.
 > That money helps Rivian build the R2, a car that costs less than its other ones, so more people can buy it.
 > By late 2026, the R2 was already its best seller.
-> Rivian's cars still cost more to make than they bring in, but that gap is getting smaller.
+> Rivian's cars still cost more to make than they bring in, but the gap is smaller than it was a year ago.
 > Its software already makes money. And more than half of its software sales come from Volkswagen.
-> But Rivian still loses money overall, because it also pays for stores, staff and designing new cars.
+> But Rivian still loses money overall, because it also pays for stores, staff and designing new cars and software.
 > So Volkswagen pays to get software that works. And Rivian uses the money to try to get big enough to make a profit.
 
 Checked in [Rivian's own results](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results) for the third quarter of 2026: the R2 is its best seller, cars alone were $80M short, and software and services made $256M, with 59% of those sales from Volkswagen. The size of the deal and the software trouble come from search excerpts, listed in `shorts/04-rivian/sources.md`.

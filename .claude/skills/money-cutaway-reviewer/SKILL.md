@@ -50,6 +50,7 @@ Read `sources.md`, then don't trust it. For every number, date and claim in the 
 - Search for the newest news with this month and year. A ruling, a new quarter or a deal can make a true line false.
 - Split every total into its parts. A line can be true for the total and wrong for the part people will picture.
 - Judge the spoken words alone. Most viewers never read the small print, so it can add detail but can't correct a misleading line.
+- For any trend ("getting smaller", "growing"), check the last four results.
 - Look for what is missing: the fact that would change how a viewer sees the story.
 
 ## 4. Watch the video (video reviews only)

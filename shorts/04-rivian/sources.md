@@ -7,7 +7,7 @@
 | In the video | Source |
 |---|---|
 | The R2 was already its best seller. It still loses money overall ($913M) | [Rivian, third quarter of 2026](https://rivian.com/newsroom/article/rivian-releases-third-quarter-2026-financial-results). Opened and read |
-| Cars still cost more to make than they bring in, but the gap is smaller: $80M short, from $130M a year earlier | Same page, "automotive gross profit". It names more cars delivered, regulatory credits and a tariff refund as the reasons, partly offset by the cost of starting up R2 production |
+| Cars still cost more to make than they bring in, but the gap is smaller than a year ago: $80M short, from $130M | Same page, "automotive gross profit". It names more cars delivered, regulatory credits and a tariff refund as the reasons, partly offset by the cost of starting up R2 production. The quarter before was $36M short ([second quarter of 2026](https://rivian.com/newsroom/article/rivian-releases-second-quarter-2026-financial-results), opened), so never say the gap keeps shrinking |
 | Its software makes money (+$256M), and more than half of its software sales come from Volkswagen ($59 of every $100) | Same page, "software and services". $354M of $605M came from its joint venture with Volkswagen, 59%. That part also includes repairs |
 | The R2 costs less than its other ones | Rivian's price pages: [R2](https://rivian.com/r2) from $57,990 and [R1S](https://rivian.com/r1s) from $83,990, read December 2026 |
 | The first Volkswagen with it is due in 2027 | [Volkswagen](https://www.volkswagen-group.com/en/press-releases/one-year-after-its-founding-joint-venture-between-volkswagen-group-and-rivian-shows-strong-progress-19980). Excerpt only |
@@ -19,6 +19,7 @@
 **Careful with:**
 - The $100 factory is a made-up example. The small print says so.
 - Cars and software added together made $176M, which hides that cars alone lost money. An earlier version said only the total, and was misleading.
+- Rivian's next delivery numbers are due in early January 2027, and full results probably in February. They could change the "best seller" and "gap" lines.
 - Too few cars is a big reason for the losses, not the only one. Parts and materials cost a lot too.
 - Part of Volkswagen's money is a loan, and it comes in steps. Say "puts in", not "gives".
 - Never say Rivian is profitable, and never hint at where the stock goes.
