@@ -1,6 +1,6 @@
 // Money Cutaway paper toolkit. Loaded before every shorts/<name>/scene.js. See references/toolkit.md
 const C={bg:'#f59ab0',b2:'#ee7f9b',b3:'#d9617f',pl:'#3a1850',p2:'#5b2a78',tm:'#f04a2a',td:'#c5301a',mt:'#8fd6c2',gd:'#ffc52e',g2:'#ffb013',wh:'#fff9f5'};
-const L=TL.lines,s=i=>L[i].s,e=i=>L[i].e;
+const L=TL.lines,at=i=>{if(typeof i!='string')return L[i];const l=L.find(l=>l.id==i);if(!l)throw Error('no line called '+i);return l},s=i=>at(i).s,e=i=>at(i).e;
 const cl=x=>Math.max(0,Math.min(1,x)),P=(t,a,d)=>cl((t-a)/d),io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,out=x=>1-Math.pow(1-x,3);
 const back=x=>x<=0?0:x>=1?1:1+2.7*Math.pow(x-1,3)+1.7*Math.pow(x-1,2),lp=(a,b,x)=>a+(b-a)*x;
 const rnd=i=>{let v=Math.sin(i*127.1+3.7)*43758.5453;return v-Math.floor(v)};let sd=1;const jt=a=>(rnd(sd++)-.5)*2*a,S=n=>{sd=n*97};
@@ -11,7 +11,7 @@ const T=(x,y,z,l,c,a='middle')=>`<text x="${x}" y="${y}" font-size="${z}" fill="
 const G=(b,x=0,y=0,k=1,r=0,ky=k)=>k<=0?'':`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(2)}) scale(${k} ${ky})">${b}</g>`;
 const hill=(y,c,a,k)=>{let p=[[-40,1980],[-40,y]];for(let x=0;x<=1140;x+=60)p.push([x,y+Math.sin(x/190+k)*a+jt(6)]);p.push([1140,1980]);return poly(p,c)};
 const pop=(r,i)=>{S(500+i);return blob(0,0,r,i%4?C.wh:'#ffe6a3')};
-const tag=(l,x,y,k,w,sz,c=C.pl,tc=C.gd)=>{S(l.length*7+3);return G(cr(-w/2,-sz*.72,w,sz*1.3,c,4,'s2')+T(0,sz*.36,sz,l,tc),x,y,k)};
+const tagW={},tag=(l,x,y,k,w,sz,c=C.pl,tc=C.gd)=>{if(k<=0)return'';const n=tagW[l+sz]??(mx.font=`${sz}px "Bagel Fat One"`,tagW[l+sz]=mx.measureText(l).width+sz*.7);w=Math.max(w,n);S(l.length*7+3);return G(cr(-w/2,-sz*.72,w,sz*1.3,c,4,'s2')+T(0,sz*.36,sz,l,tc),x,y,k)};
 // The channel name. MONEY is cut in two, centred on 0,0, and the cut rises to the right.
 const wmMoney=(ink=C.wh)=>{const z=[[-740,37],[-390,22],[-140,-3],[160,-25],[460,-48],[740,-73]],d=u=>`M${u?'-740 -500H740':'-740 500H740'}L${z.slice().reverse().map(p=>p.join(' ')).join('L')}Z`,m=T(0,87,255,'MONEY',ink);
  return [[1,26,-16],[0,-14,14]].map(([u,x,y])=>`<clipPath id="z${u}"><path d="${d(u)}"/></clipPath><g filter="url(#sh)"><g transform="translate(${x} ${y})"><g clip-path="url(#z${u})">${m}</g></g></g>`).join('')};

@@ -1,9 +1,20 @@
 [
-  {"say": "Why does movie popcorn cost so much?", "cap": "Why does movie popcorn cost so much?", "gap": 0.2},
-  {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
-  {"say": "Theaters could just charge more for the ticket.", "cap": "Theaters could just charge more for the ticket.", "gap": 0.35},
-  {"say": "But then fewer people would come.", "cap": "But then fewer people would come.", "gap": 0.8},
-  {"say": "So they keep the ticket cheaper, and charge more for popcorn.", "cap": "So they keep the ticket cheaper, and charge more for popcorn.", "gap": 0.9},
-  {"say": "Which means the person with the giant popcorn, is helping pay for your seat.", "cap": "Which means the person with the giant popcorn is helping pay for your seat.", "gap": 1.5},
-  {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+  {"id": "hook", "say": "Why does movie popcorn cost so much?", "cap": "Why does movie popcorn cost so much?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "ten", "say": "Say a movie ticket is ten dollars.", "cap": "Say a movie ticket is $10.", "gap": 0.25},
+  {"id": "notall", "say": "The theater doesn't keep all of it.", "cap": "The theater doesn’t keep all of it.", "gap": 0.2},
+  {"id": "studio", "say": "More than half goes to the movie studio.", "cap": "More than half goes to the movie studio.", "gap": 0.55},
+  {"id": "four", "say": "The theater keeps about four dollars.", "cap": "The theater keeps about $4.", "gap": 0.3},
+  {"id": "bills", "say": "And it still has to pay for the staff, the rent, and the lights.", "cap": "And it still has to pay for the staff, the rent and the lights.", "gap": 0.55},
+  {"id": "need", "say": "So it needs more money.", "cap": "So it needs more money.", "gap": 0.3},
+  {"id": "raise", "say": "It could raise the ticket to fifteen dollars.", "cap": "It could raise the ticket to $15.", "gap": 0.35},
+  {"id": "fewer", "say": "But then fewer people would come.", "cap": "But then fewer people would come.", "gap": 0.7},
+  {"id": "instead", "say": "So it leaves the ticket at ten dollars, and charges ten dollars for popcorn instead.", "cap": "So it leaves the ticket at $10, and charges $10 for popcorn instead.", "gap": 0.4},
+  {"id": "two", "say": "Making that popcorn costs it about two dollars.", "cap": "Making that popcorn costs it about $2.", "gap": 0.7},
+  {"id": "same", "say": "Everyone pays the same ten dollars for the ticket.", "cap": "Everyone pays the same $10 for the ticket.", "gap": 0.35},
+  {"id": "extra", "say": "But the people who buy popcorn give the theater the extra money it needs.", "cap": "But the people who buy popcorn give the theater the extra money it needs.", "gap": 0.6},
+  {"id": "cheap", "say": "If popcorn was cheap, the theater would need that money from somewhere else.", "cap": "If popcorn was cheap, the theater would need that money from somewhere else.", "gap": 0.3},
+  {"id": "fifteen", "say": "Like a fifteen dollar ticket, for everyone.", "cap": "Like a $15 ticket, for everyone.", "gap": 0.7},
+  {"id": "why", "say": "That's why popcorn costs so much. So the ticket can stay at ten dollars.", "cap": "That’s why popcorn costs so much: so the ticket can stay at $10.", "gap": 1.4},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]

@@ -2,7 +2,7 @@
 import json,sys,os,numpy as np,soundfile as sf
 from scipy.signal import resample_poly,butter,lfilter
 EP=sys.argv[1].rstrip('/');B=os.path.join('build',os.path.basename(EP))
-sr=48000;J=json.load(open(B+'/timing.json'));L=J['lines'];s=lambda i:L[i]['s'];e=lambda i:L[i]['e'];N=int(J['dur']*sr)
+sr=48000;J=json.load(open(B+'/timing.json'));L=J['lines'];at=lambda i:next(l for l in L if l['id']==i) if isinstance(i,str) else L[i];s=lambda i:at(i)['s'];e=lambda i:at(i)['e'];W=lambda i,f:s(i)+(e(i)-s(i))*f;N=int(J['dur']*sr)
 v,_=sf.read(B+'/voice.wav');v=resample_poly(v,2,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v/=abs(v).max()
 rg=np.random.default_rng(1);f=lambda m:440*2**((m-69)/12);tt=lambda d:np.arange(int(d*sr))/sr
 def add(b,t,x,g):
@@ -20,6 +20,9 @@ def rip(d): n=int(d*sr);return hp(rg.normal(size=n),1800)*(.35+.65*(np.sin(2*np.
 snip=lambda:np.concatenate([hp(rg.normal(size=int(.05*sr)),3500)*np.linspace(.2,.7,int(.05*sr)),hp(rg.normal(size=int(.04*sr)),5000)*np.exp(-90*tt(.04))*1.6])
 pap=lambda:bp(rg.normal(size=int(.09*sr)),700,5000)*np.exp(-45*tt(.09))
 eng=lambda d:bp(np.sign(np.sin(2*np.pi*(48*tt(d)+6*tt(d)**2))),60,420)*np.sin(np.pi*tt(d)/d)
+land=lambda t,v=.5:(add(x,t,thud,v),add(x,t,pap(),v*.8))
+def coins(t,n=6,gap=.1,v=.25):
+    for i in range(n): add(x,t+i*gap,pop(480+(i%7)*45),v)
 exec(open(EP+'/sound.py').read(),globals())  # defines stops() and sfx()
 # the theme tune: the same in every short
 m=np.zeros(N);bt=60/112;ch=[(41,[60,65,69,72]),(43,[62,67,71,74]),(45,[60,64,69,72]),(48,[60,64,67,72])];pat=[0,None,2,3,None,1,2,None]
