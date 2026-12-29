@@ -20,9 +20,9 @@ The user said "GOOD". The video in `shorts/05-google` still uses an older, short
 
 Careful: the $36 is a cut of ad money, not profit, and covers searches in Safari. Both sides have appealed, so check the news on posting day.
 
-## Waiting for the user's yes
+## Popcorn: approved, "this is good"
 
-### Popcorn
+One easy example ($10 ticket, $10 popcorn) runs through every line, and each line gives the reason for the next. The user turned down a shorter version that skipped the reasons. The video still uses an older script.
 
 > Why does movie popcorn cost so much?
 > Say a movie ticket is $10. The theater doesn't keep all of it. More than half goes to the movie studio.
@@ -35,38 +35,48 @@ Careful: the $36 is a cut of ad money, not profit, and covers searches in Safari
 
 Careful: the prices are examples, and the small print says so. The $2 is Cinemark's average for all snacks, supplies only. "Pricier snacks keep tickets cheaper" comes from a study of one cinema chain in Spain.
 
+## Waiting for the user's yes
+
 ### Concert
 
 > Why is it always Ticketmaster?
-> A concert hall needs two things: bands to play, and a company to sell the tickets.
-> Ticketmaster sells the tickets. And the company that owns Ticketmaster, Live Nation, also brings the bands.
-> So if a hall picks a different ticket seller, it could lose Live Nation's concerts.
-> One arena boss told a court that's what happened to him. Live Nation says it doesn't threaten anyone.
-> So many halls stay with Ticketmaster. And you can't buy your ticket anywhere else.
-> In 2026, a jury called it an illegal monopoly. It said Ticketmaster charged fans in many states $1.72 too much per ticket.
-> Live Nation is fighting that. If it loses, a judge could split the company in two.
-> Until then, halls still need the bands. So it's still Ticketmaster.
+> Say you own a concert hall. You need two things: bands to play, and a company to sell the tickets.
+> Ticketmaster sells tickets. And it's owned by Live Nation, a company that puts on concerts for a lot of big bands.
+> Now say you want to switch to a different ticket company. You can. But Live Nation could take its concerts to another hall.
+> Fewer concerts means you sell fewer tickets. So you stay with Ticketmaster.
+> A lot of big halls do the same. So if you're a fan, you can't shop around. You buy from Ticketmaster, or you don't go.
+> In 2026, a jury said this was an illegal monopoly. It said fans in 22 states paid $1.72 too much for each ticket.
+> Live Nation says that's wrong, and it's asking the judge to throw it out.
+> If the judge says no, the company could be split in two. Then a hall could switch ticket companies without losing concerts.
+> But right now, the same company has the concerts and the tickets. That's why it's always Ticketmaster.
+
+Careful: Live Nation denies threatening halls. $1.72 is only for tickets at major concert venues. Check the news on posting day.
 
 ### McDonald's
 
 > Why does every McDonald's taste the same?
-> McDonald's doesn't run most of its restaurants. About 95 of every 100 have another owner.
-> The owner gets a name everybody knows. In the US, an average McDonald's sells about $4 million of food a year.
-> McDonald's gets a part of every sale. And it often owns the building, so the owner pays it rent too.
-> But people only come because they know what they'll get. One bad McDonald's makes all of them look bad.
-> So McDonald's has strict rules, and it sends people to check.
-> If an owner keeps breaking the rules, McDonald's can end the deal. Then the owner loses the name and the lease.
-> It happened to a couple in Florida. After more than 20 years, they kept failing inspections, and a court made them stop.
-> So owners cook everything the McDonald's way. Because if they don't, they can lose the whole restaurant.
+> McDonald's doesn't run most of its restaurants. About 95 of every 100 are run by other owners.
+> Say you're one of them. You get to use the McDonald's name and menu. Often, you rent the building from McDonald's too.
+> In return, you pay McDonald's. On average, it gets about $13 out of every $100 you sell.
+> Now say you want to keep more money, so you buy cheaper fries.
+> Your customers get bad fries. But they don't blame you. They blame McDonald's, and they might stop going to all of them.
+> That hurts McDonald's and every other owner. So McDonald's makes everyone follow the same rules, and sends people to check.
+> If you keep breaking the rules, it can end your deal. Then you lose the name, and the building you rent.
+> McDonald's ended the deal with a couple in Florida who ran theirs for more than 20 years. It kept failing inspections.
+> So every owner makes the fries the same way. Saving a little on fries isn't worth losing the whole restaurant.
+
+Careful: $13 is our math for 2025, worldwide. Rents $10.4B plus royalties $6.0B, divided by about $129B sold at restaurants McDonald's doesn't run ($139B total minus $9.7B). Not every owner rents from McDonald's. The Florida owners disputed the inspections.
 
 ### Rivian
 
 > Why is Volkswagen paying Rivian billions?
-> Rivian makes electric cars. In 2025, it spent more money building them than it got from selling them.
-> But Rivian is good at something else: the software that runs the car.
-> Volkswagen tried to make its own car software, and had problems for years.
-> So they made a deal. Volkswagen puts in up to $5.8 billion, and gets to use Rivian's software in its own cars.
-> Rivian gets money to keep building cars.
-> In 2025, Rivian lost about $430 million building cars. But it made about $580 million from software and services.
-> But Rivian also pays for research, stores and staff. After all of that, it still lost about $3.6 billion.
-> So Volkswagen pays because it needs the software. And Rivian sells it because it needs the money.
+> New cars need a lot of software. It runs the screen, the battery, even the updates.
+> Volkswagen tried to make its own. It lost billions of dollars on it, and some of its new cars came out late.
+> Rivian is a much smaller car company. Its software works well. But it loses money on its cars.
+> So in 2024, they made a deal. Volkswagen puts in up to $5.8 billion, and Rivian shares its software.
+> Volkswagen gets software for its new cars, without starting over. And Rivian gets money coming in.
+> In 2025, Rivian lost about $10,000 on every car it sold. But it made about $14,000 per car from software and services, a lot of it thanks to Volkswagen.
+> So that covers the cars. But not everything else, like stores, staff and designing new cars. So Rivian still loses money.
+> So Volkswagen pays because it needs the software. And Rivian shares it because it needs the money.
+
+Careful: per-car numbers are our own math from Rivian's 2025 report. "Up to" matters, because part of the money depends on hitting goals. A September 2025 report said the partnership had problems. Check the news on posting day.

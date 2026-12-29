@@ -54,7 +54,9 @@ Many scripts were turned down for being unclear, too narrow, one-sided or open-e
 
 **5. Then check every fact.** If a line needs a long footnote to be fair, change the line.
 
-`references/scripts.md` has the Google script the user called "GOOD". Read it before writing: it is the model.
+`references/scripts.md` has the two scripts the user approved, Google and Popcorn. Read both before writing: they are the model. Both use one easy number example all the way through, and give the reason for every step.
+
+**Edit it yourself before the user sees it.** The user got tired of fixing scripts line by line. Read each line and ask: who is this about, compared to what, and why? Do things happen in the right order? If the user does point at one line, rewrite the whole script around the problem instead of patching that line.
 
 It also has to be:
 - **Not guessable.** If a kid could answer the question before watching, find a better reason. Asking "why don't they just do the obvious thing instead?" often finds one.

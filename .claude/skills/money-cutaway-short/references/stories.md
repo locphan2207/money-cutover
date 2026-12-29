@@ -8,7 +8,7 @@ All five are being rewritten to match the approved Google script. The scripts ar
 
 | # | Question | Status |
 |---|---|---|
-| 01 | Why does movie popcorn cost so much? | Video approved. New script waiting for a yes |
+| 01 | Why does movie popcorn cost so much? | New script approved. Video still uses the older one |
 | 02 | Why is it always Ticketmaster? | Video is the old style. New script waiting for a yes |
 | 03 | Why does every McDonald's taste the same? | Video approved. New script waiting for a yes |
 | 04 | Why is Volkswagen paying Rivian billions? | Video is the old style. New script waiting for a yes |
