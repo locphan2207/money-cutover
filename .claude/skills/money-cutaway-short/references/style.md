@@ -4,7 +4,7 @@ The point comes first: see "Get the point right first" in `SKILL.md`. This file 
 
 ## The writing
 
-Shape of every short (7 to 9 lines, 20 to 30 seconds):
+Shape of every short (7 to 11 lines, 20 to 45 seconds). Take the time the explanation needs: popcorn needs 21 seconds, McDonald's needs 40. Longer is for explaining, never for extra facts.
 
 | Part | Job | Example |
 |---|---|---|
@@ -17,6 +17,8 @@ Shape of every short (7 to 9 lines, 20 to 30 seconds):
 Best examples to copy: `shorts/05-google/script.json` and `shorts/01-popcorn/script.json`.
 
 - Use short spoken sentences, one idea each. Dry and a little funny, never hype.
+- Don't skip steps. Read it as someone who knows nothing: is every thing you mention introduced before it matters?
+- For anything with a deal or a system in it, put the viewer inside: "Say you're one of them. You pay for the kitchen." Then walk through what happens to them. `shorts/03-mcdonalds` does this.
 - Every line must help the point. Cut the rest, even good facts.
 - Link the lines with "so", "but", "because" or "which means". If two lines could swap places, the story isn't connected yet.
 - Talk about the viewer when it's true: "your iPhone", "your seat".

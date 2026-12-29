@@ -36,6 +36,7 @@
 | Crowd, stage, stall, queue | `02-concert` |
 | 100 little shops changing color | `03-mcdonalds` |
 | A giant hand lifting the whole building away, an owner left on the empty lot, one food turning into another | `03-mcdonalds` |
+| Papers that tear in two (`sheet`), "yours" and "not yours" labels, a fryer | `03-mcdonalds` |
 | `$100` as 100 coins, three piles compared underground | An older McDonald's: `git show 9f9f145:shorts/03-mcdonalds/scene.js` |
 | Object falling into a hole drawn to scale, weights landing on it, people lifting it out | `04-rivian` |
 | Car, showroom, confetti | `04-rivian` |

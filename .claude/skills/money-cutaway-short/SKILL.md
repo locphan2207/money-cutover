@@ -58,7 +58,7 @@ To find a better reason, ask "why don't they just do the obvious thing instead?"
 ## Steps
 
 1. **Check the facts first.** Look up each claim again, even ones in `stories.md`, because years roll over and companies change. Prefer the company's annual report, court documents or the study itself. Search excerpts are not the document: if you could only read excerpts, say so in `sources.md` and to the user. Also check anything the script states as current, since news can break it.
-2. **Settle the point** (above), then **write `script.json`,** 20 to 30 seconds, following `style.md`.
+2. **Settle the point** (above), then **write `script.json`,** 20 to 45 seconds, following `style.md`.
 3. **Find the picture for the reason.** Each line should be something happening, clear with the sound off: a spider moving into settings nobody opens, a crowd leaving when the ticket price goes up. Coins and piles with labels explain a number, not a reason.
 4. **Draw `scene.js`** and run `make.sh shorts/NN-name` for the voice and a contact sheet at `build/NN-name/stills.jpg`. Look at it, and fix what is wrong. Then shoot the moments where things move with `node .../render.js shorts/NN-name stills 12.3,12.6,12.9`: most mistakes hide there.
 5. **Write `sound.py`,** then run `make.sh shorts/NN-name final`. It takes one to two minutes. Two videos can export at the same time.
@@ -86,6 +86,8 @@ Each of these has happened before:
 - Something in front hiding the person or thing the line is about
 
 ## When the user gives feedback
+
+If the point is agreed but the video "needs work", look for a step the script skips. The first McDonald's remake said "break the rules" without ever saying there were rules, and named the landlord without saying why that mattered. The user's answer was that a video can be longer to explain things better.
 
 "I don't get it" or "it's boring" is about the point, not the wording. Don't swap the last line: go back to "Get the point right first" and rewrite the whole script. Changing only endings cost several rounds.
 

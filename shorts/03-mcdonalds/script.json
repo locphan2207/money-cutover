@@ -1,9 +1,13 @@
 [
   {"say": "Why does every McDonald's taste the same?", "cap": "Why does every McDonald’s taste the same?", "gap": 0.2},
   {"say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
-  {"say": "About ninety five of every one hundred, are run by someone else.", "cap": "About 95 of every 100 are run by someone else.", "gap": 0.5},
-  {"say": "So why doesn't anyone change the fries?", "cap": "So why doesn’t anyone change the fries?", "gap": 0.9},
-  {"say": "Because McDonald's is often their landlord, too.", "cap": "Because McDonald’s is often their landlord too.", "gap": 0.6},
-  {"say": "Break the rules, and you can lose the whole restaurant.", "cap": "Break the rules, and you can lose the whole restaurant.", "gap": 1.8},
+  {"say": "McDonald's doesn't run most of its restaurants. About ninety five of every one hundred, have another owner.", "cap": "McDonald’s doesn’t run most of its restaurants. About 95 of every 100 have another owner.", "gap": 0.6},
+  {"say": "Say you're one of them. You pay for the kitchen, and the seats.", "cap": "Say you’re one of them. You pay for the kitchen and the seats.", "gap": 0.5},
+  {"say": "But the building? That's often McDonald's. So you pay it rent.", "cap": "But the building? That’s often McDonald’s. So you pay it rent.", "gap": 0.9},
+  {"say": "Now say you get bored, and swap the fries for broccoli.", "cap": "Now say you get bored, and swap the fries for broccoli.", "gap": 1.0},
+  {"say": "McDonald's has strict rules. If you don't fix it, it can cancel your deal.", "cap": "McDonald’s has strict rules. If you don’t fix it, it can cancel your deal.", "gap": 0.4},
+  {"say": "And when the deal ends, so does your lease.", "cap": "And when the deal ends, so does your lease.", "gap": 1.3},
+  {"say": "So you could be left with a fryer, and nowhere to put it.", "cap": "So you could be left with a fryer, and nowhere to put it.", "gap": 1.6},
+  {"say": "That's a pretty good reason not to mess with the fries.", "cap": "That’s a pretty good reason not to mess with the fries.", "gap": 0.9},
   {"say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]
