@@ -27,7 +27,7 @@ These have a number but **no agreed point yet**. Find the point first, and drop 
 **Careful with**
 - Popcorn: the study covers one cinema chain in Spain. Say so in the small print.
 - Google and Apple: the court case is still moving. Check the news on posting day.
-- Rivian: use the full year. The third quarter of 2026 was helped by a one-time tariff refund and regulatory credits. Per-vehicle numbers are our own division, so say so on screen. Never hint at where the stock goes.
+- Rivian: show why it loses money (it needs to build more cars) and what has improved, not only the losses. Use the newest results, and say what helped them, like one-time refunds. Never hint at where the stock goes.
 - McDonald's: it isn't the landlord everywhere (some owners only pay fees), so say "often". Losing the restaurant is possible, not common.
 - Blockbuster: its former CEO disputes that serious Netflix talks happened.
 - Delta: the $8.2B is money coming in, not profit. Never say the card earns more than the airline.

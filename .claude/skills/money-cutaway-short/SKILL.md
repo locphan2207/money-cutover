@@ -40,6 +40,7 @@ Many scripts were turned down for being unclear, too narrow, one-sided or open-e
 - What does **each** side get out of it? Why does the one paying think it's worth it?
 - Who loses?
 - What is happening with it now?
+- Is it fair? Look up the newest results, not only last year's. If a company is losing money, say why, and what is getting better. The user caught a Rivian script that used old numbers and left out the main reason, which made the company look worse than it is.
 
 **3. Make every line say who does what, and why.** This is the most common failure:
 

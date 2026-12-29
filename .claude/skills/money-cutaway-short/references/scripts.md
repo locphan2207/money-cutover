@@ -72,11 +72,13 @@ Careful: $13 is our math for 2025, worldwide. Rents $10.4B plus royalties $6.0B,
 > Why is Volkswagen paying Rivian billions?
 > New cars need a lot of software. It runs the screen, the battery, even the updates.
 > Volkswagen tried to make its own. It lost billions of dollars on it, and some of its new cars came out late.
-> Rivian is a much smaller car company. Its software works well. But it loses money on its cars.
+> Rivian is a much smaller car company, but its software already worked. What it needed was money, to build a lot more cars.
+> Here's why. Say a car factory costs $100 a day to run. If it builds 1 car, that car has to cover the whole $100. If it builds 10 cars, each one only has to cover $10.
+> Rivian wasn't building enough cars yet, so it lost money on each one.
 > So in 2024, they made a deal. Volkswagen puts in up to $5.8 billion, and Rivian shares its software.
-> Volkswagen gets software for its new cars, without starting over. And Rivian gets money coming in.
-> In 2025, Rivian lost about $10,000 on every car it sold. But it made about $14,000 per car from software and services, a lot of it thanks to Volkswagen.
-> So that covers the cars. But not everything else, like stores, staff and designing new cars. So Rivian still loses money.
-> So Volkswagen pays because it needs the software. And Rivian shares it because it needs the money.
+> That money helps Rivian build the R2, a cheaper car that more people can buy.
+> By late 2026, the R2 was already its best seller. And Rivian was making more from its cars and software than they cost to make.
+> It still loses money overall, because it also pays for stores, staff and designing new cars.
+> So Volkswagen pays to get software that works. And Rivian uses the money to try to get big enough to make a profit.
 
-Careful: per-car numbers are our own math from Rivian's 2025 report. "Up to" matters, because part of the money depends on hitting goals. A September 2025 report said the partnership had problems. Check the news on posting day.
+Careful: "making more than they cost" is gross profit, $176M in the third quarter of 2026, with software included and help from one-time items. Cars alone were still slightly negative, and the overall loss was $913M. Never say Rivian is profitable, and never hint at where it goes next. The $100 factory is a made-up example. Check the newest results and news on posting day.
