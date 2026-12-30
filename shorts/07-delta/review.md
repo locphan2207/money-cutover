@@ -1,5 +1,11 @@
 # Review
 
+## Round 4, 2026-12-30: READY (words 436eb25e)
+
+A check of round 3's two small fixes. Both are done, and nothing around them broke.
+
+Posting day: Delta reports its 2026 results on January 12, 2027. After that, `paid`, `left`, `four`, `both`, `fuel` and the caption need new numbers. Check the proposed 10% limit on card interest.
+
 ## Round 3, 2026-12-30: READY (words d036642d)
 
 Every step can be followed, both sides get their reason, and the numbers were checked on the original documents. Both earlier must-fixes are gone.

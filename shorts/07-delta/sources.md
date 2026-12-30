@@ -1,6 +1,6 @@
 # 07 Delta
 
-**The point:** Delta is an airline, but it also sells its miles to American Express, which gives them to people who use the Delta card. That is about $1 of every $7 Delta brings in, and it only works because the planes fly.
+**The point:** Delta is an airline, but it also sells its miles to American Express, which gives them to people who use the Delta card. That is about $1 of every $7 Delta brings in, and it works because people mostly want those miles so they can fly.
 
 **Checked by the user against the sources: not yet**
 
@@ -27,6 +27,7 @@ Opened and read on 29 December 2026 unless a row says otherwise. "Annual report"
 | Fuel got much more expensive in 2026 | [Delta, third quarter of 2026](https://news.delta.com/sites/default/files/2026-10/delta-air-lines-announces-september-quarter-2026-results.pdf): $3.61 a gallon, up 60%, and $6 billion more for the year. PBS in [April](https://www.pbs.org/newshour/economy/as-jet-fuel-costs-soar-delta-joins-growing-list-of-u-s-airlines-raising-checked-bag-fees) has the cause, the war in the Middle East |
 | Tickets and American Express both brought Delta more money in 2026 | The first three quarters, each compared with a year earlier. Tickets (main cabin plus premium, our math): up 7%, 12% and 15%, or $38.2 billion for the nine months, from $34.2 billion. American Express: up 10% in the [first quarter](https://news.delta.com/sites/default/files/2026-04/delta-air-lines-announces-march-quarter-2026-results.pdf), 16% in the [second](https://s2.q4cdn.com/181345880/files/doc_financials/2026/q2/v2/Delta-Air-Lines-Announces-June-Quarter-2026-Results.pdf) and 15% in the third. Over $9 billion expected for 2026 |
 | Delta expects a smaller profit than the year before | Third quarter results above: about $4.5 billion before taxes for 2026. It was $5.0 billion in 2025, adjusted (2025 results) |
+| Delta is an airline. People mostly want its miles so they can fly | Delta's annual report, "loyalty program activity": of the miles used in 2025, $4,237 million went to travel and $219 million to other things, so about 95% was travel. Miles also work on partner airlines, so don't say they only have value because Delta's own planes fly |
 
 **The seven questions**
 1. **How does it work?** People spend on the card, stores pay American Express a fee, and American Express pays Delta for miles, perks and its name.
@@ -70,7 +71,7 @@ Each one shows from the line named until the next one starts. A slash is a new l
 | `empty` | 2025: about 35 million tickets were paid for with Delta miles. / On average, 16 of every 100 Delta seats were empty. |
 | `cash` | From a 2026 study of card fees in general. / American Express says its customers spend more at stores. |
 | `interest` | From a 2023 government report on credit cards in general. / People who pay the full bill usually come out ahead. |
-| `both` | First three quarters of 2026: tickets up 7%, 12% and 15%, / American Express up 10%, 16% and 15%, from a year earlier. |
+| `both` | Our math for tickets: 7%, 12%, 15%. American Express: 10%, 16%, 15%. / Growth in the first three quarters of 2026, from a year earlier. |
 | `fuel` | Delta’s forecast from October 2026, before taxes: / about $4.5 billion, from $5.0 billion in 2025 (adjusted). |
 | `airline` | none |
 

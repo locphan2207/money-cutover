@@ -18,7 +18,7 @@
   {"id": "interest", "say": "Cardholders do. But if they pay interest, it usually costs more than the miles are worth.", "cap": "Cardholders do. But if they pay interest, it usually costs more than the miles are worth.", "gap": 0.55},
   {"id": "both", "say": "In twenty twenty-six, tickets and American Express both brought Delta more money.", "cap": "In 2026, tickets and American Express both brought Delta more money.", "gap": 0.35},
   {"id": "fuel", "say": "But jet fuel got much more expensive, so Delta expects a smaller profit than the year before.", "cap": "But jet fuel got much more expensive, so Delta expects a smaller profit than the year before.", "gap": 0.6},
-  {"id": "airline", "say": "So Delta is an airline. Its miles are only worth something because its planes fly.", "cap": "So Delta is an airline. Its miles are only worth something because its planes fly.", "gap": 0.35},
+  {"id": "airline", "say": "So Delta is an airline. People mostly want its miles so they can fly.", "cap": "So Delta is an airline. People mostly want its miles so they can fly.", "gap": 0.35},
   {"id": "big", "say": "But selling miles to a credit card company brings in a lot of its money.", "cap": "But selling miles to a credit card company brings in a lot of its money.", "gap": 1.3},
   {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]
