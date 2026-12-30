@@ -1,5 +1,15 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words d036642d)
+
+Every step can be followed, both sides get their reason, and the numbers were checked on the original documents. Both earlier must-fixes are gone.
+
+Should fix (being made before the video, then checked again)
+- `airline`: "only" is too strong. Miles also work on partner airlines, and a small part goes to other things.
+- `both` small print: say the ticket numbers are our math.
+
+Posting day: Delta reports its 2026 results on January 12, 2027. After that, `paid`, `left`, `four`, `both`, `fuel` and the caption need new numbers. Check the proposed 10% limit on card interest.
+
 ## Round 2, 2026-12-29: FIX FIRST (words 7fb37ae8)
 
 Round 1's three must-fixes are done. The numbers hold on opened pages.
