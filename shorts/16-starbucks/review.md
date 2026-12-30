@@ -1,5 +1,17 @@
 # Review
 
+## Round 2, 2026-12-30: READY (words 0ce946e1)
+
+A first-time viewer can follow it from start to finish, every number holds, and round 1's must-fixes are done.
+
+Should fix
+- `early`: "lending Starbucks money for free" clashes with the bonus points a few lines earlier. Suggested: "getting only a few points in return".
+
+The team lead sent it back for length (323 words, about 1:50), so the new words need a new review.
+
+Not opened: Starbucks's 2026 annual report, Fortune.
+Posting day: the bonus points and $1 reward, the app's smallest reload, rulings on the debit fee cap, new results (late January 2027).
+
 ## Round 1, 2026-12-30: FIX FIRST (words 90c7d521)
 
 The numbers hold, and ten card fees becoming one is a real surprise, but two lines leave out what makes them make sense.
