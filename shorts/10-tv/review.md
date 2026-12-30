@@ -1,5 +1,15 @@
 # Review
 
+## Round 3, 2026-12-30: FIX FIRST (words 9bf0eabf)
+
+One spoken fact is wrong. Everything else holds, including the new glass lines. Third round without a READY, so this waits for the owner.
+
+Must fix
+1. `off`: turning tracking off did not work "on most TVs". In the study itself, it fully worked on 4 of the 8 tested TVs that track. Samsung, Roku, TCL and Vizio kept sending some. The Verge's summary was wrong, and we copied it. `says`, the small print and `sources.md` need to match.
+
+Should fix
+- `now`: say TVs cost slightly more than a year before, but far less than in 2007.
+
 ## Round 2, 2026-12-30: FIX FIRST (words b1a68501)
 
 The numbers hold up, but one example doesn't explain the price drop the video opens with.
