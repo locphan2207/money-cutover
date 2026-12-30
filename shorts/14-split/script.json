@@ -1,0 +1,20 @@
+[
+  {"id": "hook", "say": "Why do companies split their stock?", "cap": "Why do companies split their stock?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "share", "say": "A share is a small piece of a company.", "cap": "A share is a small piece of a company.", "gap": 0.4},
+  {"id": "one", "say": "In early twenty twenty-four, one share of Walmart cost about one hundred seventy-five dollars.", "cap": "In early 2024, one share of Walmart cost about $175.", "gap": 0.35},
+  {"id": "three", "say": "Then Walmart split its stock. Every share became three, about fifty-eight dollars each.", "cap": "Then Walmart split its stock. Every share became three, about $58 each.", "gap": 0.4},
+  {"id": "same", "say": "Together, they were still worth about one hundred seventy-five dollars. So the split itself made nobody richer.", "cap": "Together, they were still worth about $175. So the split itself made nobody richer.", "gap": 0.55},
+  {"id": "workers", "say": "So why do it? One reason was Walmart's workers. More than four hundred thousand were buying its stock from their paychecks.", "cap": "So why do it? One reason was Walmart’s workers. More than 400,000 were buying its stock from their paychecks.", "gap": 0.4},
+  {"id": "save", "say": "Say one worker saves sixty dollars. Before the split, that bought about a third of a share. After it, a whole one.", "cap": "Say one worker saves $60. Before the split, that bought about a third of a share. After it, a whole one.", "gap": 0.45},
+  {"id": "feel", "say": "It's the same amount of Walmart. Walmart just wanted a whole share to feel within reach.", "cap": "It’s the same amount of Walmart. Walmart just wanted a whole share to feel within reach.", "gap": 0.6},
+  {"id": "buffett", "say": "But Warren Buffett never split the original shares of Berkshire Hathaway, the company he ran.", "cap": "But Warren Buffett never split the original shares of Berkshire Hathaway, the company he ran.", "gap": 0.35},
+  {"id": "worry", "say": "He worried a split would bring in buyers who cared more about the price than the company.", "cap": "He worried a split would bring in buyers who cared more about the price than the company.", "gap": 0.5},
+  {"id": "slices", "say": "By nineteen ninety-six, one share cost more than thirty thousand dollars. So outsiders planned to sell small slices of one.", "cap": "By 1996, one share cost more than $30,000. So outsiders planned to sell small slices of one.", "gap": 0.4},
+  {"id": "fees", "say": "Buffett said they'd charge high fees. So Berkshire sold its own new, smaller share, for about eleven hundred dollars, and people could buy that instead.", "cap": "Buffett said they’d charge high fees. So Berkshire sold its own new, smaller share, for about $1,100, and people could buy that instead.", "gap": 0.45},
+  {"id": "later", "say": "In twenty ten, Berkshire did split the smaller shares, so even small investors could get one.", "cap": "In 2010, Berkshire did split the smaller shares, so even small investors could get one.", "gap": 0.4},
+  {"id": "still", "say": "But the original ones never split. Today, one costs more than eight hundred thousand dollars.", "cap": "But the original ones never split. Today, one costs more than $800,000.", "gap": 0.6},
+  {"id": "so", "say": "So a split doesn't change what a company is worth. It makes one share cheaper, so more people can afford a whole one.", "cap": "So a split doesn’t change what a company is worth. It makes one share cheaper, so more people can afford a whole one.", "gap": 0.4},
+  {"id": "both", "say": "That's why companies split their stock.", "cap": "That’s why companies split their stock.", "gap": 1.1},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]

@@ -1,0 +1,78 @@
+# 06 Blockbuster
+
+**The point:** Late fees brought Blockbuster hundreds of millions of dollars a year, and they also got movies back on the shelf. That is why it struggled to give them up, even though customers complained about them more than anything.
+
+**Checked by the user against the sources: not yet**
+
+**What was opened:** every number in the video now comes from a page that was opened and read in December 2026. sec.gov refuses automated readers (403), so Blockbuster's own filings were read as copies: the 2005 annual report on annualreports.com, the others on s6y.io. Two background facts that aren't in the video are excerpts only, and are marked below.
+
+| In the video | Source |
+|---|---|
+| Late fees were $795.8 million in 2000, 16.0% of all the money it took in ($4,960.1 million) | [Blockbuster, annual report for 2001](https://s6y.io/c/bloka/10-K-20020329/d10k.txt), which gives 2000 too: money from rentals "kept beyond the initial rental period". Opened and read. [NBC/AP](https://www.nbcnews.com/id/wbna39332696) also says nearly $800 million and 16%, opened |
+| Without that money, it would have lost hundreds of millions that year | Our math from the same annual report. It lost $31.8 million before taxes, after $116.5 million of loan interest. Take away $795.8 million, and the loss is about $830 million. Even if a third of that money had gone on costs that disappear too, it is still over $500 million. It assumes nothing replaced the fees. Opened |
+| Late fees were what customers complained about most | [Blockbuster, annual report for 2005](https://www.annualreports.com/HostedData/AnnualReports/PDF/BBI_2005_Form_10-K.pdf): "our most prevalent customer complaint". Opened |
+| Netflix mailed movies with no late fees | [NBC/AP](https://www.nbcnews.com/id/wbna39332696), [IMD](https://www.imd.org/future-readiness-indicator/home/what-netflix-real-origin-story-teaches-us/) (monthly plan from 1999) and [Wikipedia](https://en.wikipedia.org/wiki/Netflix,_Inc.). Opened |
+| In 2005 it stopped charging late fees at most of its U.S. stores | Annual report for 2005: all the Blockbuster stores it ran itself, from January 1, 2005, plus about 550 run by other owners. [NBC/AP](https://www.nbcnews.com/news/amp/wbna10478500): about 4,600 company stores, and about 1,060 run by others. So about 9 in 10 (our math). Opened |
+| By then, late fees brought in less, but it still gave up more than $500 million that year | Annual report for 2005: $722.1 million in 2003, $622.4 million in 2004 and $90.3 million in 2005. It says the program "reduced rental revenues by over $500 million". Opened |
+| An extra week for free, then you had to buy the movie | Annual report for 2005: a one-week "goodwill period", then "it is purchased by the customer", minus the rental fee. Bring it back within 30 days and you got the money back, minus $1.25. Opened |
+| 47 states said the ads misled people, and it settled (small print) | [California attorney general](https://oag.ca.gov/news/press-releases/attorney-general-lockyer-announces-settlement-blockbuster-over-no-late-fees), March 2005: California, 46 other states and Washington, D.C. Opened |
+| People rented more movies: rentals up 10.4% | [Blockbuster, second quarter of 2005](https://s6y.io/c/1085734/8-K-20050809/dex991.htm), compared with a year earlier. The release gives one total for all rentals. Blockbuster's rentals are movies and games, in stores and online, so the small print says that. Opened |
+| Late fees had made people bring movies back. A new movie could be gone for two weeks | [NBC/AP](https://www.nbcnews.com/news/amp/wbna10478500): Blockbuster's spokesman said "people are keeping the product out longer". The two weeks is one owner's example. Opened. Blockbuster's annual report for 2005 says its movie passes and dropping late fees "put a strain on the availability of the newest releases". Opened |
+| It had to buy more movies, with less money coming in | Second quarter of 2005: more buying "resulted from" its monthly pass and No Late Fees. The annual report for 2005 also names its online service. [The one for 2009](https://s6y.io/c/bloka/10-K-20100316/d10k.htm) says many owners kept or brought back late fees because they couldn't, or chose not to, buy the extra movies the program needed. All the money it took in fell from $6,053.2 million in 2004 to $5,864.4 million in 2005. All opened |
+| Some owners brought late fees back before the year was over, because they couldn't keep popular movies on the shelf | [NBC/AP](https://www.nbcnews.com/news/amp/wbna10478500) and [Fox/AP](https://www.foxnews.com/story/some-blockbuster-stores-applying-late-fees-again), December 2005: Arkansas from November 21, then Alabama, Mississippi and Tennessee. About 150 of the 550 had dropped the program. Opened |
+| Charging $1 a day for late movies by 2010 | [ABC7 Chicago](https://abc7chicago.com/archive/7309412/) and [SlashFilm](https://www.slashfilm.com/507900/blockbuster-brings-back-late-fees/): up to 10 days, and not called a late fee. Opened. The March 2010 date is on [Wikipedia](https://en.wikipedia.org/wiki/Blockbuster_(retailer)), opened. The [Dallas Morning News](https://www.dallasnews.com/business/2010/03/03/blockbuster-reinstates-late-fees-on-video-rentals/) opened for the reviewer, but not for the writer |
+| It owed almost $1 billion, was losing customers to Netflix, and filed for bankruptcy that September | [CBS/AP](https://www.cbsnews.com/news/blockbuster-files-for-bankruptcy-protection/), September 2010: debt "nearly $1 billion", and losing customers to Netflix and Redbox for years. Its court filing listed $1.46 billion of debt in total. Opened. September 23 is on Wikipedia, opened |
+
+## The seven questions
+
+1. **How does it work?** You rent a movie for two days or a week. Bring it back late, and you pay for the extra time.
+2. **What does each side get?** The store gets money and its movie back. The customer gets to keep it longer, but late fees were the top complaint.
+3. **Why not just drop them?** It did, in 2005. It gave up over $500 million of money coming in that year, and movies stayed out longer, so it had to buy more.
+4. **What caused the change?** Complaints, and rivals like Netflix using "no late fees" to stand out. Both reasons are in the annual report for 2005.
+5. **Who loses, and what do they say?** Customers paid. 47 states said the "No Late Fees" ads misled people, and Blockbuster settled. Blockbuster said the program was working, and that its rentals did better than other stores'. In 2010 it said its new charge was not a late fee.
+6. **What is happening now?** One Blockbuster is still open, in Bend, Oregon, run by its own owner (excerpt only). No news in December 2026 changes the story.
+7. **What would a fan or a critic say?** A fan: dropping late fees did bring more rentals, and heavy debt sank the company. A critic: late fees pushed people to Netflix, and "no late fees" wasn't really true. The script has the extra rentals, the debt, Netflix and having to buy the movie. The states' complaint is in the small print.
+
+**Careful with:**
+- Late fees are money coming in, not profit. Never call them profit.
+- Late fees fell from $795.8 million in 2000 to $622.4 million in 2004. Never let the $800 million stand for what it gave up in 2005. The first version did.
+- The company's loss in 2000 ($75.9 million) came after $180.1 million of old buyout costs written off on paper. So the script no longer says "it lost money that year". It says what would have happened without late fees, which is true with or without those costs.
+- The $500 million is late fees alone. More rentals made up for part of it: all its rental money fell 5% in 2005 ($223.4 million).
+- Don't say late fees, dropping them, or Netflix alone killed Blockbuster. Debt, Netflix and Redbox all mattered.
+- It tried charging by the extra day in some places from 2008, before the 2010 change. So say "by 2010", not "in 2010".
+- "Hated" is our word. Blockbuster's own is "most prevalent customer complaint".
+- A few articles say late fees were half its money. The filings don't support that.
+- Left out on purpose: Netflix reportedly offered itself for $50 million in 2000. Blockbuster's former boss disputes that serious talks happened (excerpt only), and the story works without it.
+- On posting day, check that the store in Bend and the brand have no big news. No line depends on either.
+
+## Small print
+
+Each one shows from the line named until the next one starts. A slash is a new line.
+
+| From line | Words |
+|---|---|
+| `rent` | none |
+| `sixteen` | Blockbuster, 2000: $796 million of $4.96 billion in sales, worldwide. |
+| `total` | Blockbuster, 2000. This is money coming in, not profit. |
+| `without` | Our math for 2000, if nothing had replaced the late fees. |
+| `hate` | none |
+| `stop` | All the Blockbuster stores it ran itself in the U.S., / and about half of those run by other owners. |
+| `gave` | Blockbuster: late fees were $622 million in 2004, / and $90 million in 2005. Money coming in, not profit. |
+| `week` | You could return it within 30 days for a refund, minus $1.25. / 47 states said the “No Late Fees” ads misled people. It settled. |
+| `more` | April to June 2005: up 10% from a year earlier. / That includes games and online rentals. |
+| `job` | none |
+| `house` | One store owner’s example, 2005. |
+| `buy` | Blockbuster, 2005. It said its monthly pass / and its online service were reasons too. |
+| `owners` | Late 2005: stores in Arkansas first, then nearby states. |
+| `again` | For up to 10 days. Blockbuster called it / an “additional daily rate”, not a late fee. |
+| `bust` | 2010. Redbox’s movie rental machines took customers too. |
+| `so` | Blockbuster: $796 million in 2000, $622 million in 2004. / Money coming in, not profit. |
+| `end` | none |
+
+## Post caption
+
+Blockbuster's late fees brought in almost $800 million in 2000. They also got the movies back.
+
+What should we cut open next?
+
+Based on Blockbuster's annual reports for 2001 and 2005. That is money coming in, not profit. Educational only, not financial advice.

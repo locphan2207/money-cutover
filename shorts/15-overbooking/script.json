@@ -1,0 +1,23 @@
+[
+  {"id": "hook", "say": "Why do airlines sell more tickets than seats?", "cap": "Why do airlines sell more tickets than seats?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "plane", "say": "Say a plane has one hundred seats, and each ticket is two hundred dollars.", "cap": "Say a plane has 100 seats, and each ticket is $200.", "gap": 0.35},
+  {"id": "miss", "say": "The airline sells them all. But five people don't show up.", "cap": "The airline sells them all. But 5 people don’t show up.", "gap": 0.35},
+  {"id": "empty", "say": "So five seats fly empty, when other people wanted them.", "cap": "So 5 seats fly empty, when other people wanted them.", "gap": 0.5},
+  {"id": "extra", "say": "Next time, it sells one hundred and five tickets. That's one thousand dollars more.", "cap": "Next time, it sells 105 tickets. That’s $1,000 more.", "gap": 0.35},
+  {"id": "full", "say": "If five people miss that flight too, everyone else gets a seat.", "cap": "If 5 people miss that flight too, everyone else gets a seat.", "gap": 0.5},
+  {"id": "twice", "say": "Didn't those five already pay? Yes. And often, the airline keeps their money, so it gets paid twice for one seat.", "cap": "Didn’t those 5 already pay? Yes. And often, the airline keeps their money, so it gets paid twice for one seat.", "gap": 0.6},
+  {"id": "many", "say": "Now say one hundred and two people show up for one hundred seats.", "cap": "Now say 102 people show up for 100 seats.", "gap": 0.4},
+  {"id": "ask", "say": "The airline has to ask who will wait for a later flight.", "cap": "The airline has to ask who will wait for a later flight.", "gap": 0.4},
+  {"id": "offer", "say": "It offers two hundred dollars. Nobody wants it. It offers three hundred. Two say yes.", "cap": "It offers $200. Nobody wants it. It offers $300. 2 say yes.", "gap": 0.4},
+  {"id": "math", "say": "That costs six hundred dollars. But the extra tickets brought in one thousand, so it comes out ahead.", "cap": "That costs $600. But the extra tickets brought in $1,000, so it comes out ahead.", "gap": 0.55},
+  {"id": "force", "say": "If too few say yes, it can pick who waits.", "cap": "If too few say yes, it can pick who waits.", "gap": 0.35},
+  {"id": "law", "say": "But by law, it usually owes them up to eight hundred dollars for this ticket. So volunteers are often cheaper.", "cap": "But by law, it usually owes them up to $800 for this ticket. So volunteers are often cheaper.", "gap": 0.6},
+  {"id": "lost", "say": "In twenty twenty-five, almost twenty-five thousand passengers were forced to wait. Extra tickets weren't always the reason.", "cap": "In 2025, almost 25,000 passengers were forced to wait. Extra tickets weren’t always the reason.", "gap": 0.35},
+  {"id": "rare", "say": "That's about one in thirty-six thousand.", "cap": "That’s about 1 in 36,000.", "gap": 0.45},
+  {"id": "now", "say": "Delta forced nobody. And in late twenty twenty-six, American said it would stop.", "cap": "Delta forced nobody. And in late 2026, American said it would stop.", "gap": 0.5},
+  {"id": "ban", "say": "Some consumer groups want extra tickets banned. But some experts say that could mean fewer cheap tickets.", "cap": "Some consumer groups want extra tickets banned. But some experts say that could mean fewer cheap tickets.", "gap": 0.8},
+  {"id": "so", "say": "So airlines sell more tickets than seats because a few people usually don't show up.", "cap": "So airlines sell more tickets than seats because a few people usually don’t show up.", "gap": 0.35},
+  {"id": "cheaper", "say": "And paying a few to wait usually costs less than flying with empty seats.", "cap": "And paying a few to wait usually costs less than flying with empty seats.", "gap": 1.3},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]

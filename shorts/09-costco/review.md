@@ -1,0 +1,27 @@
+# Review
+
+## Round 2, 2026-12-29: FIX FIRST (words 5d40a92b)
+
+Every spoken number holds, and round 1's fixes are done.
+
+Must fix
+1. `card`, `so`: shows the fee going up, but not that about 9 in 10 members still renewed, which weakens our explanation. Say it, then the missing step: if just 2 in 100 quit over the hot dog, Costco would lose more than the extra quarters bring in ($130 lost against $73.50 gained, for 100 memberships).
+
+Should fix
+- `less`: say why making the hot dogs itself helps.
+- What is happening now: in March 2026 the CEO said the price won't change as long as he's around.
+
+## Round 1, 2026-12-29: FIX FIRST (words 087fe52e)
+
+Every number holds, most of them on opened pages.
+
+Must fix
+1. `still`, `why`, `card`: our theory (the membership) is told as Costco's reason, and the boss's own reason is skipped: when you think of Costco, you think of the $1.50 hot dog. Give his first, then ours, and say it's ours.
+2. Post caption: "The reason is your membership card" needs "We think".
+
+Should fix
+- `raised` works against the point. Fold it into `card`: "$65 a year, up from $60 in 2024".
+- `trust`: "more likely to", not "they will".
+- `less`: small print for "a fair return" (2018) and not "a lot, or any" (2022).
+- `sources.md` says excerpts only, but the real pages open now.
+- Length: 291 words.

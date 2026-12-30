@@ -1,0 +1,22 @@
+[
+  {"id": "hook", "say": "Why is Costco's hot dog still a dollar fifty?", "cap": "Why is Costco’s hot dog still $1.50?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "same", "say": "It has cost a dollar fifty, with a drink, since the nineteen eighties.", "cap": "It has cost $1.50, with a drink, since the 1980s.", "gap": 0.3},
+  {"id": "rise", "say": "If it had gone up like other prices, it would be over four fifty today.", "cap": "If it had gone up like other prices, it would be over $4.50 today.", "gap": 0.5},
+  {"id": "boss", "say": "One of Costco's bosses once said the hot dog lost money, and asked to raise the price.", "cap": "One of Costco’s bosses once said the hot dog lost money, and asked to raise the price.", "gap": 0.35},
+  {"id": "no", "say": "The founder told him no, figure it out.", "cap": "The founder told him no, figure it out.", "gap": 0.4},
+  {"id": "less", "say": "Costco now makes the hot dogs itself, which costs less than buying them.", "cap": "Costco now makes the hot dogs itself, which costs less than buying them.", "gap": 0.45},
+  {"id": "still", "say": "But the boss also said people would still buy it at a dollar seventy-five.", "cap": "But the boss also said people would still buy it at $1.75.", "gap": 0.3},
+  {"id": "why", "say": "So why not take the extra quarter?", "cap": "So why not take the extra quarter?", "gap": 0.6},
+  {"id": "mind", "say": "He said when you think of Costco, you think of the dollar fifty hot dog.", "cap": "He said when you think of Costco, you think of the $1.50 hot dog.", "gap": 0.45},
+  {"id": "fear", "say": "He also said his biggest fear was losing members.", "cap": "He also said his biggest fear was losing members.", "gap": 0.45},
+  {"id": "card", "say": "To shop there, you pay a fee of at least sixty-five dollars a year.", "cap": "To shop there, you pay a fee of at least $65 a year.", "gap": 0.4},
+  {"id": "fees", "say": "After paying its bills, Costco makes about as much from those fees as from everything it sells.", "cap": "After paying its bills, Costco makes about as much from those fees as from everything it sells.", "gap": 0.5},
+  {"id": "trust", "say": "So Costco needs people to keep paying. And they're more likely to, if they trust its prices.", "cap": "So Costco needs people to keep paying. And they’re more likely to, if they trust its prices.", "gap": 0.4},
+  {"id": "know", "say": "We think that's how the hot dog helps. If it cost more, people might wonder what else does.", "cap": "We think that’s how the hot dog helps. If it cost more, people might wonder what else does.", "gap": 0.5},
+  {"id": "three", "say": "Costco sells about three hot dogs a year for each membership. So an extra quarter on each hot dog is just seventy-five dollars from a hundred members.", "cap": "Costco sells about 3 hot dogs a year for each membership. So an extra quarter on each hot dog is just $75 from 100 members.", "gap": 0.45},
+  {"id": "stayed", "say": "Most wouldn't quit over a quarter. When the fee went up in twenty twenty-four, more than nine in ten still renewed.", "cap": "Most wouldn’t quit over a quarter. When the fee went up in 2024, more than 9 in 10 still renewed.", "gap": 0.45},
+  {"id": "quit", "say": "But if just two of those hundred quit, Costco loses a hundred and thirty dollars.", "cap": "But if just 2 of those 100 quit, Costco loses $130.", "gap": 0.55},
+  {"id": "so", "say": "So the hot dog stays at a dollar fifty. A few extra quarters aren't worth losing a few members.", "cap": "So the hot dog stays at $1.50. A few extra quarters aren’t worth losing a few members.", "gap": 1.2},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]
