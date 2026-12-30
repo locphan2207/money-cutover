@@ -1,5 +1,12 @@
 # Review
 
+## Round 4, 2026-12-30: READY (words 11d078ac)
+
+A check of small wording changes made after round 3's READY: the downloads line, the note that the price jumped again, and Robinhood's reason ("had to set aside more cash to cover the trades"), checked against the hearing transcript. Nothing left to fix.
+
+Not opened: the SEC staff report behind the 123. The owner should open it before posting.
+Posting day: have the lending rules changed?
+
 ## Round 3, 2026-12-30: READY (words 32edaf5e)
 
 Easy to follow from question to answer, and every spoken claim held up. Both earlier must-fixes are done.
