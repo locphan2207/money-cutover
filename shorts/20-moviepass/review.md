@@ -1,5 +1,17 @@
 # Review
 
+## Round 2, 2026-12-30: READY (words 32008c34)
+
+Trimmed from 334 to 283 words. A first-time viewer can follow every step, and nothing false or unfair was found in the spoken lines. Round 1's must-fix ($27 for every $10) is done.
+
+Should fix (left as is)
+- `plan`: the bosses talked at least as much about ads as about theaters. Ads are only in the small print.
+- `who` and `shut`: "MoviePass's owner" can sound like a person. It was another company, Helios and Matheson.
+- `back`: could move to the small print to save time.
+
+Not opened: the government's own complaint and press releases. The Justice Department's case page was opened.
+Posting day: whether MoviePass has been sold, AMC's price, the court case (next hearing April 9, 2027).
+
 ## Round 1, 2026-12-30: FIX FIRST (words 1c737461)
 
 One spoken number is wrong as said. The rest of the story holds, and the ending answers the question.
