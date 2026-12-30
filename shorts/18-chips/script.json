@@ -15,11 +15,10 @@
   {"id": "tin", "say": "To make that light, ASML's machine fires a laser at melted tin, about fifty thousand times a second.", "cap": "To make that light, ASML’s machine fires a laser at melted tin, about 50,000 times a second.", "gap": 0.45},
   {"id": "years", "say": "It took ASML almost twenty years to get that working.", "cap": "It took ASML almost 20 years to get that working.", "gap": 0.5},
   {"id": "now", "say": "Chip makers now want more than ASML can build, with nobody else to buy from.", "cap": "Chip makers now want more than ASML can build, with nobody else to buy from.", "gap": 0.5},
-  {"id": "china", "say": "To keep China behind on chips, the U.S. pushed to keep the machine out.", "cap": "To keep China behind on chips, the U.S. pushed to keep the machine out.", "gap": 0.35},
-  {"id": "tsmc", "say": "It also stopped TSMC from making chips for the Chinese phone maker Huawei.", "cap": "It also stopped TSMC from making chips for the Chinese phone maker Huawei.", "gap": 0.35},
+  {"id": "china", "say": "The U.S. called sales of the machine to China a security risk, and got the Netherlands to block them.", "cap": "The U.S. called sales of the machine to China a security risk, and got the Netherlands to block them.", "gap": 0.35},
+  {"id": "tsmc", "say": "The U.S. also stopped TSMC from making chips for the Chinese phone maker Huawei.", "cap": "The U.S. also stopped TSMC from making chips for the Chinese phone maker Huawei.", "gap": 0.35},
   {"id": "huawei", "say": "So Huawei's chips are now made in China, in many turns, with the old pen.", "cap": "So Huawei’s chips are now made in China, in many turns, with the old pen.", "gap": 0.35},
-  {"id": "behind", "say": "One research firm puts Huawei's newest about three years behind Apple's.", "cap": "One research firm puts Huawei’s newest about 3 years behind Apple’s.", "gap": 0.45},
-  {"id": "copy", "say": "China is still working on its own machine.", "cap": "China is still working on its own machine.", "gap": 0.8},
+  {"id": "behind", "say": "One research firm puts Huawei's newest about three years behind Apple's.", "cap": "One research firm puts Huawei’s newest about 3 years behind Apple’s.", "gap": 0.8},
   {"id": "so", "say": "So every new iPhone depends on ASML because nobody else sells a machine that draws lines that thin in so few turns.", "cap": "So every new iPhone depends on ASML because nobody else sells a machine that draws lines that thin in so few turns.", "gap": 1.3},
   {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
 ]
