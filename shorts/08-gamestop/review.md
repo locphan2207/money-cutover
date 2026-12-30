@@ -1,5 +1,17 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words 32edaf5e)
+
+Easy to follow from question to answer, and every spoken claim held up. Both earlier must-fixes are done.
+
+Should fix (the first two are being made before the video, then checked again)
+- Downloads line: "More people were downloading games", because not everyone stopped going.
+- Price line, small print: it jumped again later that month. No hint about today's price.
+- Length: about 98 seconds. No step can go without leaving a hole.
+
+Not opened: the SEC staff report behind the 123 (it refused). The number rests on two sites that cite it. The owner should open it before posting.
+Posting day: have the lending rules changed? GameStop filed in December 2026 to sell new shares. No line depends on it.
+
 ## Round 2, 2026-12-29: FIX FIRST (words 9b3f5440)
 
 The numbers hold up, the coat example works, and round 1's must-fix is done.

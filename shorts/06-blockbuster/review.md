@@ -1,5 +1,19 @@
 # Review
 
+## Round 2, 2026-12-30: FIX FIRST (words deec1193)
+
+Clear, and every number checks out on opened pages. Round 1's must-fix is done.
+
+Must fix
+1. `bust`: sounds as if dropping late fees put it $1 billion in debt. It had borrowed that in 2004, before it dropped them, mostly to pay its shareholders. Say where the debt came from.
+
+Should fix
+- `bust`: "in loans", because its court filing listed $1.46 billion of debt in total.
+- `week`: you could still bring the movie back within 30 days and pay $1.25.
+- `without`: "hundreds of millions more", because it lost money anyway.
+- `owners`: say some Blockbusters were run by other owners.
+- Length: 272 words.
+
 ## Round 1, 2026-12-29: FIX FIRST (words f11e1314)
 
 Clear, and mostly holds up. It uses the 2000 number to explain a 2005 choice.

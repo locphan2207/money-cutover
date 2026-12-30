@@ -1,5 +1,18 @@
 # Review
 
+## Round 2, 2026-12-30: READY (words 1aab7c10)
+
+Every number holds on opened pages, both sides are heard, and round 1's must-fixes are done.
+
+Should fix (being made before the video, then checked again)
+- `who`, `need`: say Enron bought and sold gas and electricity, and who might stop doing business with it.
+- `guilty`: "an Enron manager".
+- `so`: "tricks, like counting loans as money it earned", because not every trick was a loan.
+- `late` small print: Enron said so on November 8, 2001.
+- `again` can be shorter.
+
+Posting day: don't post it back to back with 06, Blockbuster.
+
 ## Round 1, 2026-12-29: FIX FIRST (words ea1e35ff)
 
 The numbers are right, on opened pages. A viewer would learn the wrong reason the profits were fake.

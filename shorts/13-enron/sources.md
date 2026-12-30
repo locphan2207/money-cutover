@@ -10,6 +10,7 @@ Read on 29 December 2026. "Opened" means the page itself was read. "Excerpt only
 
 | In the video | Source |
 |---|---|
+| Bought and sold energy (`who`) | [PBS, "Coping with collapse"](https://www.pbs.org/newshour/show/coping-with-collapse): the country's largest trader of natural gas, also in electricity. Investigator's final report: trading was its largest business. Both opened |
 | Spent billions on projects like power plants, and some lost a lot (`who`, `plants`) | Investigator's final report: $5.8B spent in 1998, $5B in 1999 and $4.4B in 2000 (about $15B, our math), and "significant losses" on foreign power plants, water systems and other ventures. Over $1.2B each went into a power plant in India and a water company. Opened |
 | Needed loans, but too much debt would scare off trading partners (`need`) | Same report. Its earnings "generated little current cash flow", so debt was the only way left to pay. Debt would hurt its credit rating, and without a good rating it had to hand its trading partners a guarantee. Opened |
 | Made loans look like sales (`trick`) | Same report: Enron treated deals "as sales" though it "assumed liability for repayment of the debt". Opened |
@@ -38,7 +39,7 @@ Read on 29 December 2026. "Opened" means the page itself was read. "Excerpt only
 
 **Careful with:**
 - The bike and the $50 are made up. The friend is the bank, and the bike is the "sale".
-- Not all of the fake profit came from loans. The investigator lists six tricks. Some were tax deals, and some were protection Enron bought from companies tied to itself. So `court` says "and other tricks". Don't cut those words.
+- Not all of the fake profit came from loans. The investigator lists six tricks. Some were tax deals, and some were protection Enron bought from companies tied to itself. So `court` says "and other tricks", and `so` says "tricks, like". Don't cut those words, and don't say "mostly" loans: how the 96% splits is in his second report, which nobody could find.
 - An earlier version said Enron counted 20-year gas deals on the first day. That is true, and the SEC allowed it for gas trading in 1992 ([Senate staff report](https://www.govinfo.gov/content/pkg/CPRT-107SPRT82147/html/CPRT-107SPRT82147.htm), opened). But it is not one of the six tricks behind the $96, so the short was explaining the wrong thing.
 - `loan` says "prosecutors said", because the promise to the bank comes from the charges. The guilty plea covers faking the 2000 books, and describes a promise to a smaller partner. Never name the managers.
 - The first jury verdict against that manager, in 2006, was thrown out. The 2009 guilty plea is what stands. Another manager was found not guilty.
@@ -63,7 +64,7 @@ Each one shows from the line named until the next one starts. A slash is a new l
 | `loan` | From the US charges, 2003. |
 | `guilty` | Guilty plea in 2009. Another manager was found not guilty. |
 | `again` | none |
-| `late` | Numbers corrected on November 8, 2001. |
+| `late` | Enron said so on November 8, 2001. |
 | `broke` | Filed for bankruptcy on December 2, 2001. Jobs cut the next day. |
 | `court` | The investigator listed six kinds of tricks, not only loans. |
 | `four` | The investigator’s figures for 2000: tricks made 96% of the / $979 million profit. The $4 is our math. |

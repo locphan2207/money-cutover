@@ -1,5 +1,17 @@
 # Review
 
+## Round 2, 2026-12-30: READY (words ad6f4d21)
+
+Easy to follow, both sides get their say, and no false claim found.
+
+Should fix (being made before the video, then checked again)
+- `now`: say Delta still sold extra tickets, but paid volunteers instead.
+- `lost`, `rare`: "that's about 1 in 36,000" points at the wrong sentence. Swap them.
+- Post caption: "when too many people show up", not everyone.
+
+Not opened: the Transportation Department and Government Accountability Office reports.
+Posting day: has American forced anyone since its promise, and are the full 2026 numbers out?
+
 ## Round 1, 2026-12-29: FIX FIRST (words c0b5f09e)
 
 No false numbers.
