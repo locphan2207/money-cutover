@@ -88,3 +88,177 @@ Careful: Live Nation denies threatening halls. $1.72 is only for tickets at majo
 > So every owner makes the fries the same way. Saving a little on fries isn't worth losing the whole restaurant.
 
 Careful: $13 is our math for 2025, worldwide. Rents $10.4B plus royalties $6.0B, divided by about $129B sold at restaurants McDonald's doesn't run ($139B total minus $9.7B). Not every owner rents from McDonald's. The Florida owners disputed the inspections.
+
+## Blockbuster: not yet approved
+
+> What were Blockbuster's late fees worth?
+> Blockbuster stores rented out movies.
+> If you brought one back late, you paid a late fee.
+> In 2000, late fees brought in almost $800 million.
+> Without that money, Blockbuster would have lost hundreds of millions more that year.
+> But late fees were what customers complained about most.
+> And Netflix mailed movies, with no late fees.
+> So in 2005, Blockbuster stopped charging them at most U.S. stores.
+> Late fees brought in less by then, but it still gave up over $500 million that year.
+> You got an extra week for free. After that, Blockbuster charged you for the movie, or a small fee if you returned it.
+> People did rent more movies.
+> But without late fees, people kept movies longer, so nobody else could rent them.
+> So Blockbuster had to buy more movies, with less money coming in.
+> Later that year, some Blockbusters run by other owners brought late fees back. They couldn't keep popular movies on the shelf.
+> By 2010, Blockbuster itself charged $1 a day for late movies.
+> But it had an old debt. Before dropping late fees, it borrowed over $900 million, mostly to pay its shareholders.
+> It still owed almost $1 billion, and was losing customers to Netflix. In September 2010, it filed for bankruptcy.
+> So what were late fees worth? Hundreds of millions of dollars a year, and a movie on the shelf for the next person.
+> That's why Blockbuster struggled to give them up, though customers hated them.
+
+Reviewed as READY, with sources in `shorts/06-blockbuster/sources.md`.
+
+Careful: the $1 billion debt came before Blockbuster dropped late fees, so never say dropping them caused it. The fee money is money coming in, not profit. Check for news on Dish, which owns the Blockbuster name. Don't post it back to back with Enron, which also features Blockbuster.
+
+## Delta: not yet approved
+
+> Is Delta an airline or a credit card?
+> In 2025, the credit card company American Express paid Delta about $8 billion.
+> That's about $1 of every $7 Delta brought in.
+> American Express runs credit cards with Delta's name on them.
+> People who use them get miles, points they can trade for flights.
+> American Express buys those miles from Delta.
+> Say you spend $100 with the card. The store pays American Express about $2.
+> But on average, American Express pays Delta $3 or $4.
+> That buys miles, plus things like free bags and using Delta's name.
+> American Express can afford that because many cardholders pay it a yearly fee, or interest on unpaid bills.
+> Without Delta's miles, they might pick another card.
+> Delta gets paid before you fly, and decides how many miles flights cost. So your miles can lose value.
+> Delta still has to fly you. But if your seat would have been empty, that costs little extra.
+> So who loses? When stores raise prices to cover card fees, everyone pays.
+> People paying cash don't get miles back.
+> Cardholders do. But if they pay interest, it usually costs more than the miles are worth.
+> In 2026, tickets and American Express both brought Delta more money.
+> But jet fuel got much more expensive, so Delta expects a smaller profit than the year before.
+> So Delta is an airline. People mostly want its miles so they can fly.
+> But selling miles to a credit card company brings in a lot of its money.
+
+Reviewed as READY, with sources in `shorts/07-delta/sources.md`.
+
+Careful: the $8.2 billion is money coming in, not profit. Delta reports its 2026 results on January 12, 2027; after that `paid`, `left`, `four`, `both`, `fuel` and the caption need new numbers. Check the proposed 10% limit on card interest. The board that goes from 5 to 8 miles tickets is only an illustration.
+
+## GameStop: not yet approved
+
+> How did traders owe more GameStop shares than there were to buy?
+> A share is a piece of a company.
+> In January 2021, traders owed about 123 GameStop shares for every 100 you could buy.
+> Say Max borrows your coat for a fee.
+> He sells it to Ben for $100, but still owes you one.
+> If the price drops to $60, Max can buy it, return it, and keep $40, minus the fee.
+> Now Ben owns the coat. He lends it to Zoe, who sells it to Cara.
+> That's one coat, but two are owed. Max owes you, Zoe owes Ben.
+> Zoe can buy it back for Ben. Then Max can buy it back for you.
+> But Cara can charge more than she paid. Then Zoe loses money.
+> More people downloaded games instead of visiting GameStop, so traders bet its share price would drop.
+> They borrowed and sold shares, and some were borrowed and sold again.
+> That's still allowed today.
+> Reddit users knew those traders would have to buy shares back, so crowds bought first.
+> One share went from under $20 to almost $350.
+> Many who bet on a drop lost money, like Zoe. Together, they lost billions.
+> Then Robinhood and other apps stopped people from buying.
+> Robinhood said it had to set aside more cash to cover the trades.
+> Within two weeks, the price was near $50, and many late buyers lost too.
+> So traders owed more shares than there were to buy, because some were borrowed and sold again.
+
+Reviewed as READY, with sources in `shorts/08-gamestop/sources.md`.
+
+Careful: nobody could open the SEC staff report behind the 123, so open it before posting. Check that the lending rules haven't changed. A history lesson, never a trade idea.
+
+## Printer ink: not yet approved
+
+> Why does printer ink cost so much?
+> A small cartridge of HP black ink costs about $24. It prints about 120 pages.
+> A bottle of HP black ink costs about the same. It prints about 6,000 pages.
+> The cartridge goes in a $90 printer. The bottle goes in a $260 printer.
+> Why such a big gap? One reason is the cartridge. Many have a chip, and the piece that sprays the ink. A bottle just refills the ink.
+> But the bigger reason is how HP makes money. In 2024, its boss said it loses money on printers, and makes money on supplies, like ink.
+> So the printer can be cheap, and HP gets its money back when you buy ink.
+> Why not charge more for the printer? HP does, on the $260 one. HP earns more up front, so it needs less from the ink.
+> But in the store, the $90 one looks cheaper, because you don't see what the ink will cost.
+> It is cheaper, for about 1,000 black-and-white pages. After that, the $260 one costs less overall.
+> Now say you buy another company's cheaper ink for the $90 one. Then HP doesn't get its money back.
+> So HP printers like this one check for an HP chip. Without it, they can refuse to print.
+> HP says this protects its inventions and the print quality.
+> That's why ink costs so much. You're not just buying ink. You're helping pay for the printer.
+
+Reviewed as READY, with sources in `shorts/11-ink/sources.md`.
+
+Careful: check the two ink and two printer prices, and what HP's new boss says about ink (starts January 4, 2027). The coins for HP's money are only an illustration.
+
+## $15 gym: not yet approved
+
+> How can a gym cost only $15 a month?
+> Say you own a Planet Fitness. Rent, staff and other bills cost about $100,000 a month, however many people come.
+> With 1,000 members, each would have to pay $100.
+> But an average Planet Fitness has about 7,000 members.
+> At $15 each, that's $105,000. Enough for the bills.
+> 7,000 people would never fit at once. But on an average day, about 600 come.
+> In a whole month, about 6 out of 10 don't come even once.
+> Why do they keep paying? Many people think they'll go more than they do. And $15 can feel too small to bother quitting.
+> So people who stay home help pay for people who work out.
+> But $105,000 leaves almost nothing for you, or new machines.
+> So you also sell a $25 membership. Members can use any Planet Fitness, and bring a friend.
+> About 2 out of 3 members choose it.
+> And once a year, members pay a fee, usually $49.
+> Altogether, your gym brings in about $165,000 a month.
+> The $15 membership was $10 until 2024. In 2026, Planet Fitness tried $10 again. More people joined, but overall, not enough to make up for the lower price.
+> So a gym can cost $15 because thousands of people share the bill, most of them aren't there, and most of them pay more than $15.
+
+Reviewed as READY, with sources in `shorts/12-gym/sources.md`.
+
+Careful: check the $15, $24.99 and $49 prices and any new yearly results. People who joined before the 2024 change still pay $10. The $165,000 rests on Franchise Chatter's copy of the franchise document; Planet Fitness's own site wouldn't open.
+
+## Enron: not yet approved
+
+> How did Enron look rich when it was going broke?
+> Enron was a giant company that bought and sold energy, and spent billions on projects like power plants.
+> Some lost a lot of money.
+> So it needed loans. But if other companies saw too much debt, they might stop doing business with Enron.
+> So Enron made loans look like sales.
+> Say you borrow $50 from a friend, but tell everyone he bought your bike.
+> You look $50 richer. But you still owe him $50.
+> Enron did that with a plan to send Blockbuster movies to people's homes.
+> It sold a bank a share of the money it hoped to make, and counted $111 million as earnings.
+> But prosecutors said Enron secretly promised the bank it wouldn't lose money, so it was really a loan.
+> The plan flopped, and an Enron manager pleaded guilty to faking the books.
+> Enron did this again and again, through companies it helped set up, so most people never saw the debt.
+> In late 2001, Enron admitted some numbers were wrong.
+> People stopped trusting it, and within weeks, it was bankrupt. About 4,000 workers lost their jobs.
+> Later, a court investigator took fake sales and other tricks out of Enron's numbers.
+> For every $100 of profit Enron reported in 2000, only about $4 was left.
+> Enron owed more than twice what it showed.
+> Enron's top bosses said bad news stories killed a healthy company.
+> But a jury found two of them guilty of fraud.
+> So Enron looked rich because it used tricks, like counting loans as money it earned, and hid how much it owed.
+
+Reviewed as READY, with sources in `shorts/13-enron/sources.md`.
+
+Careful: one of the two bosses found guilty died before he was sentenced, so his conviction was erased; the small print says so. The $4 is our math. Check for news on the SEC proposal. Don't post it back to back with Blockbuster.
+
+## Stock splits: not yet approved
+
+> Why do companies split their stock?
+> A share is a small piece of a company.
+> In early 2024, one share of Walmart cost about $175.
+> Then Walmart split its stock. Every share became three, about $58 each.
+> Together, they were still worth about $175. So the split itself made nobody richer.
+> So why do it? One reason was Walmart's workers. More than 400,000 were buying its stock from their paychecks.
+> Say one worker saves $60. Before the split, that bought about a third of a share. After it, a whole one.
+> It's the same amount of Walmart. Walmart just wanted a whole share to feel within reach.
+> But Warren Buffett never split the original shares of Berkshire Hathaway, the company he ran.
+> He worried a split would bring in buyers who cared more about the price than the company.
+> By 1996, one share cost more than $30,000. So outsiders planned to sell small slices of one.
+> Buffett said they'd charge high fees. So Berkshire sold its own new, smaller share, for about $1,100, and people could buy that instead.
+> In 2010, Berkshire did split the smaller shares, so even small investors could get one.
+> But the original ones never split. Today, one costs more than $800,000.
+> So a split doesn't change what a company is worth. It makes one share cheaper, so more people can afford a whole one.
+> That's why companies split their stock.
+
+Reviewed as READY, with sources in `shorts/14-split/sources.md`.
+
+Careful: the main reason for Berkshire's 2010 split was buying a railroad partly with shares, which is only in the small print. Check that one original Berkshire share is still above $800,000, and that Berkshire and Walmart have no new split news.
