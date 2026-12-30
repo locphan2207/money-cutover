@@ -1,5 +1,12 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words cf87c3c5)
+
+All of round 2's notes are fixed, and nothing new broke. The facts that didn't change were checked in round 2.
+
+Length: 292 spoken words, about 106 seconds. Every step earns its place, but it will run long.
+Posting day: news on the SEC proposal, and don't post it back to back with 06, Blockbuster.
+
 ## Round 2, 2026-12-30: READY (words 1aab7c10)
 
 Every number holds on opened pages, both sides are heard, and round 1's must-fixes are done.
