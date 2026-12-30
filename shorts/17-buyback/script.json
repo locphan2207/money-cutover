@@ -1,0 +1,23 @@
+[
+  {"id": "hook", "say": "Where did almost half of Apple's shares go?", "cap": "Where did almost half of Apple’s shares go?", "gap": 0.35},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "share", "say": "A share is a small piece of a company.", "cap": "A share is a small piece of a company.", "gap": 0.3},
+  {"id": "left", "say": "For every one hundred Apple shares in twenty twelve, only about fifty-five are left.", "cap": "For every 100 Apple shares in 2012, only about 55 are left.", "gap": 0.3},
+  {"id": "gone", "say": "Apple bought the rest back from their owners, and canceled them.", "cap": "Apple bought the rest back from their owners, and canceled them.", "gap": 0.45},
+  {"id": "truck", "say": "Why? Say five friends own a food truck, with one share each.", "cap": "Why? Say 5 friends own a food truck, with 1 share each.", "gap": 0.25},
+  {"id": "five", "say": "It makes a profit of one hundred dollars a day, or twenty dollars a share.", "cap": "It makes a profit of $100 a day, or $20 a share.", "gap": 0.35},
+  {"id": "ana", "say": "Ana wants to sell. So the truck buys her share with its spare cash, and tears it up.", "cap": "Ana wants to sell. So the truck buys her share with its spare cash, and tears it up.", "gap": 0.35},
+  {"id": "four", "say": "It's the same truck, but with four shares. That's twenty-five dollars a share.", "cap": "It’s the same truck, but with 4 shares. That’s $25 a share.", "gap": 0.35},
+  {"id": "catch", "say": "But the truck has less cash. If it paid Ana too much, the other four friends lose money.", "cap": "But the truck has less cash. If it paid Ana too much, the other 4 friends lose money.", "gap": 0.5},
+  {"id": "buffett", "say": "In twenty twenty-one, Warren Buffett's company bought no Apple shares. But its piece of Apple grew, because Apple canceled other shares.", "cap": "In 2021, Warren Buffett’s company bought no Apple shares. But its piece of Apple grew, because Apple canceled other shares.", "gap": 0.3},
+  {"id": "bit", "say": "That extra piece was worth about one hundred fifty million dollars of Apple's profit that year.", "cap": "That extra piece was worth about $150 million of Apple’s profit that year.", "gap": 0.45},
+  {"id": "cash", "say": "Why not just give every owner cash? Apple does some of that. But cash can be taxed right away.", "cap": "Why not just give every owner cash? Apple does some of that. But cash can be taxed right away.", "gap": 0.25},
+  {"id": "tax", "say": "When Apple buys shares, only people who sell can owe tax.", "cap": "When Apple buys shares, only people who sell can owe tax.", "gap": 0.4},
+  {"id": "workers", "say": "Another reason: Apple pays workers partly in new shares. Canceling shares stops that from shrinking everyone else's piece.", "cap": "Another reason: Apple pays workers partly in new shares. Canceling shares stops that from shrinking everyone else’s piece.", "gap": 0.35},
+  {"id": "big", "say": "In twenty twenty-six, Apple spent about eighty-six billion dollars on its own shares.", "cap": "In 2026, Apple spent about $86 billion on its own shares.", "gap": 0.25},
+  {"id": "critics", "say": "Critics want more of that to go to workers and new inventions.", "cap": "Critics want more of that to go to workers and new inventions.", "gap": 0.25},
+  {"id": "first", "say": "Apple says it pays for the business first, and owners get the extra.", "cap": "Apple says it pays for the business first, and owners get the extra.", "gap": 0.3},
+  {"id": "now", "say": "But in twenty twenty-six, it dropped its goal of using up its extra cash. So it can keep more for new things.", "cap": "But in 2026, it dropped its goal of using up its extra cash. So it can keep more for new things.", "gap": 0.5},
+  {"id": "so", "say": "So almost half of Apple's shares are gone because Apple bought and canceled them. That makes each one left a bigger piece of Apple.", "cap": "So almost half of Apple’s shares are gone because Apple bought and canceled them. That makes each one left a bigger piece of Apple.", "gap": 0.9},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]
