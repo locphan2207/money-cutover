@@ -1,5 +1,12 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words adcc9132)
+
+All of round 2's notes are fixed, and nothing new broke. The facts that didn't change were checked in round 2.
+
+Not opened: the Transportation Department and Government Accountability Office reports.
+Posting day: has American forced anyone since its promise, has the $2,150 limit changed, and are the full 2026 numbers out?
+
 ## Round 2, 2026-12-30: READY (words ad6f4d21)
 
 Easy to follow, both sides get their say, and no false claim found.
