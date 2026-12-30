@@ -20,6 +20,7 @@ The first five were remade in December 2026 with new scripts and the shared pape
 | 12 | How can a gym cost only $15 a month? | 93 s |
 | 13 | How did Enron look rich when it was going broke? | 97 s |
 | 14 | Why do companies split their stock? | 93 s |
+| 15 | Why do airlines sell more tickets than seats? | 98 s |
 
 ## Next
 
@@ -29,7 +30,6 @@ These are written and researched, but not finished. Read `review.md` in the shor
 |---|---|---|
 | 09 | Why is Costco's hot dog still $1.50? | Three reviews without a READY. Waiting for the user to decide |
 | 10 | Why are TVs so cheap now? | Three reviews without a READY. Waiting for the user to decide |
-| 15 | Why do airlines sell more tickets than seats? | READY, video being made |
 
 After these, the queue is empty: pick from "Need work first" or find new ones.
 

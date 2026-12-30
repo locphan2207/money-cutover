@@ -262,3 +262,29 @@ Careful: one of the two bosses found guilty died before he was sentenced, so his
 Reviewed as READY, with sources in `shorts/14-split/sources.md`.
 
 Careful: the main reason for Berkshire's 2010 split was buying a railroad partly with shares, which is only in the small print. Check that one original Berkshire share is still above $800,000, and that Berkshire and Walmart have no new split news.
+
+## Overbooking: not yet approved
+
+> Why do airlines sell more tickets than seats?
+> Say a plane has 100 seats, and each ticket is $200.
+> The airline sells them all. But 5 people don't show up.
+> So 5 seats fly empty, when other people wanted them.
+> Next time, it sells 105 tickets. That's $1,000 more.
+> If 5 people miss that flight too, everyone else gets a seat.
+> Didn't those 5 already pay? Yes. And often, the airline keeps their money, so it gets paid twice for one seat.
+> Now say 102 people show up for 100 seats.
+> The airline has to ask who will wait for a later flight.
+> It offers $200. Nobody wants it. It offers $300. 2 say yes.
+> That costs $600. But the extra tickets brought in $1,000, so it comes out ahead.
+> If too few say yes, it can pick who waits.
+> But by law, it usually owes them up to $800 for this ticket. So volunteers are often cheaper.
+> In 2025, almost 25,000 passengers were forced to wait. That's about 1 in every 36,000.
+> Extra tickets weren't always the reason.
+> Delta sold extra tickets, paid volunteers, and forced nobody. In late 2026, American said it would stop forcing people.
+> Some consumer groups want extra tickets banned. But some experts say that could mean fewer cheap tickets.
+> So airlines sell more tickets than seats because a few people usually don't show up.
+> And paying a few to wait usually costs less than flying with empty seats.
+
+Reviewed as READY, with sources in `shorts/15-overbooking/sources.md`.
+
+Careful: the 100-seat plane is a made-up example. Check whether American has forced anyone since its promise, whether the $2,150 limit has changed, and whether the full 2026 numbers are out. The Transportation Department and Government Accountability Office reports wouldn't open.
