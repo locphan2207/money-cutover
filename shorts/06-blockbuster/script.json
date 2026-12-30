@@ -1,0 +1,23 @@
+[
+  {"id": "hook", "say": "What were Blockbuster's late fees worth?", "cap": "What were Blockbuster’s late fees worth?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "rent", "say": "Blockbuster stores rented out movies.", "cap": "Blockbuster stores rented out movies.", "gap": 0.35},
+  {"id": "late", "say": "If you brought one back late, you paid a late fee.", "cap": "If you brought one back late, you paid a late fee.", "gap": 0.5},
+  {"id": "total", "say": "In two thousand, late fees brought in almost eight hundred million dollars.", "cap": "In 2000, late fees brought in almost $800 million.", "gap": 0.45},
+  {"id": "without", "say": "Without that money, Blockbuster would have lost hundreds of millions more that year.", "cap": "Without that money, Blockbuster would have lost hundreds of millions more that year.", "gap": 0.55},
+  {"id": "hate", "say": "But late fees were what customers complained about most.", "cap": "But late fees were what customers complained about most.", "gap": 0.35},
+  {"id": "netflix", "say": "And Netflix mailed movies, with no late fees.", "cap": "And Netflix mailed movies, with no late fees.", "gap": 0.5},
+  {"id": "stop", "say": "So in two thousand five, Blockbuster stopped charging them at most U.S. stores.", "cap": "So in 2005, Blockbuster stopped charging them at most U.S. stores.", "gap": 0.35},
+  {"id": "gave", "say": "Late fees brought in less by then, but it still gave up over five hundred million dollars that year.", "cap": "Late fees brought in less by then, but it still gave up over $500 million that year.", "gap": 0.5},
+  {"id": "week", "say": "You got an extra week for free. After that, Blockbuster charged you for the movie, or a small fee if you returned it.", "cap": "You got an extra week for free. After that, Blockbuster charged you for the movie, or a small fee if you returned it.", "gap": 0.45},
+  {"id": "more", "say": "People did rent more movies.", "cap": "People did rent more movies.", "gap": 0.6},
+  {"id": "house", "say": "But without late fees, people kept movies longer, so nobody else could rent them.", "cap": "But without late fees, people kept movies longer, so nobody else could rent them.", "gap": 0.45},
+  {"id": "buy", "say": "So Blockbuster had to buy more movies, with less money coming in.", "cap": "So Blockbuster had to buy more movies, with less money coming in.", "gap": 0.55},
+  {"id": "owners", "say": "Later that year, some Blockbusters run by other owners brought late fees back. They couldn't keep popular movies on the shelf.", "cap": "Later that year, some Blockbusters run by other owners brought late fees back. They couldn’t keep popular movies on the shelf.", "gap": 0.55},
+  {"id": "again", "say": "By twenty ten, Blockbuster itself charged one dollar a day for late movies.", "cap": "By 2010, Blockbuster itself charged $1 a day for late movies.", "gap": 0.6},
+  {"id": "loan", "say": "But it had an old debt. Before dropping late fees, it borrowed over nine hundred million dollars, mostly to pay its shareholders.", "cap": "But it had an old debt. Before dropping late fees, it borrowed over $900 million, mostly to pay its shareholders.", "gap": 0.45},
+  {"id": "bust", "say": "It still owed almost one billion dollars, and was losing customers to Netflix. In September twenty ten, it filed for bankruptcy.", "cap": "It still owed almost $1 billion, and was losing customers to Netflix. In September 2010, it filed for bankruptcy.", "gap": 0.7},
+  {"id": "so", "say": "So what were late fees worth? Hundreds of millions of dollars a year, and a movie on the shelf for the next person.", "cap": "So what were late fees worth? Hundreds of millions of dollars a year, and a movie on the shelf for the next person.", "gap": 0.4},
+  {"id": "end", "say": "That's why Blockbuster struggled to give them up, though customers hated them.", "cap": "That’s why Blockbuster struggled to give them up, though customers hated them.", "gap": 1.3},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]

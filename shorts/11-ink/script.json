@@ -1,0 +1,18 @@
+[
+  {"id": "hook", "say": "Why does printer ink cost so much?", "cap": "Why does printer ink cost so much?", "gap": 0.2},
+  {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
+  {"id": "small", "say": "A small cartridge of HP black ink costs about twenty-four dollars. It prints about one hundred twenty pages.", "cap": "A small cartridge of HP black ink costs about $24. It prints about 120 pages.", "gap": 0.4},
+  {"id": "bottle", "say": "A bottle of HP black ink costs about the same. It prints about six thousand pages.", "cap": "A bottle of HP black ink costs about the same. It prints about 6,000 pages.", "gap": 0.6},
+  {"id": "two", "say": "The cartridge goes in a ninety dollar printer. The bottle goes in a two hundred sixty dollar printer.", "cap": "The cartridge goes in a $90 printer. The bottle goes in a $260 printer.", "gap": 0.5},
+  {"id": "part", "say": "Why such a big gap? One reason is the cartridge. Many have a chip, and the piece that sprays the ink. A bottle just refills the ink.", "cap": "Why such a big gap? One reason is the cartridge. Many have a chip, and the piece that sprays the ink. A bottle just refills the ink.", "gap": 0.45},
+  {"id": "boss", "say": "But the bigger reason is how HP makes money. In twenty twenty-four, its boss said it loses money on printers, and makes money on supplies, like ink.", "cap": "But the bigger reason is how HP makes money. In 2024, its boss said it loses money on printers, and makes money on supplies, like ink.", "gap": 0.45},
+  {"id": "rest", "say": "So the printer can be cheap, and HP gets its money back when you buy ink.", "cap": "So the printer can be cheap, and HP gets its money back when you buy ink.", "gap": 0.55},
+  {"id": "why", "say": "Why not charge more for the printer? HP does, on the two hundred sixty dollar one. HP earns more up front, so it needs less from the ink.", "cap": "Why not charge more for the printer? HP does, on the $260 one. HP earns more up front, so it needs less from the ink.", "gap": 0.5},
+  {"id": "store", "say": "But in the store, the ninety dollar one looks cheaper, because you don't see what the ink will cost.", "cap": "But in the store, the $90 one looks cheaper, because you don’t see what the ink will cost.", "gap": 0.4},
+  {"id": "pages", "say": "It is cheaper, for about a thousand black-and-white pages. After that, the two hundred sixty dollar one costs less overall.", "cap": "It is cheaper, for about 1,000 black-and-white pages. After that, the $260 one costs less overall.", "gap": 0.6},
+  {"id": "other", "say": "Now say you buy another company's cheaper ink for the ninety dollar one. Then HP doesn't get its money back.", "cap": "Now say you buy another company’s cheaper ink for the $90 one. Then HP doesn’t get its money back.", "gap": 0.4},
+  {"id": "chip", "say": "So HP printers like this one check for an HP chip. Without it, they can refuse to print.", "cap": "So HP printers like this one check for an HP chip. Without it, they can refuse to print.", "gap": 0.45},
+  {"id": "says", "say": "HP says this protects its inventions and the print quality.", "cap": "HP says this protects its inventions and the print quality.", "gap": 0.7},
+  {"id": "end", "say": "That's why ink costs so much. You're not just buying ink. You're helping pay for the printer.", "cap": "That’s why ink costs so much. You’re not just buying ink. You’re helping pay for the printer.", "gap": 1.3},
+  {"id": "close", "say": "What should we cut open next?", "cap": "What should we cut open next?", "gap": 1.2}
+]
