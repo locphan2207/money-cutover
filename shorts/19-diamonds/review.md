@@ -1,5 +1,16 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words 2ae47adc)
+
+The story answers its own question in plain steps, and nothing false or unfair was found. Round 2's four small fixes are in.
+
+Should fix (left as is)
+- `loose`: "stopped storing extras" could be called wrong, because De Beers held about $2 billion of diamonds it couldn't sell in 2024. Suggested: "stopped buying up extras".
+- `loose`: small print could say these are prices of uncut diamonds.
+
+Not opened by this reviewer: Mining.com, Quartz, Dawn, Courthouse News, Money Crashers. Round 2's reviewer opened the sources behind the lines.
+Posting day: both prices, especially the $400 (it fell 24% in a month), and whether the De Beers sale is signed.
+
 ## Round 2, 2026-12-30: READY (words de4d882c)
 
 The story answers its own question, every spoken line holds, and both of round 1's must-fixes are gone.
