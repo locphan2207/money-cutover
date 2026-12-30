@@ -4,7 +4,7 @@
 
 **Checked by the user against the sources: not yet**
 
-**What was opened:** every number in the video now comes from a page that was opened and read in December 2026. sec.gov refuses automated readers (403), so Blockbuster's own filings were read as copies: the 2005 annual report on annualreports.com, the others on s6y.io. Two background facts that aren't in the video are excerpts only, and are marked below.
+**What was opened:** every number in the video now comes from a page that was opened and read in December 2026. sec.gov refuses automated readers (403), so Blockbuster's own filings were read as copies: the 2005 annual report on annualreports.com, the others on s6y.io. One background fact that isn't in the video is an excerpt only, and is marked below.
 
 | In the video | Source |
 |---|---|
@@ -14,7 +14,7 @@
 | Netflix mailed movies with no late fees | [NBC/AP](https://www.nbcnews.com/id/wbna39332696), [IMD](https://www.imd.org/future-readiness-indicator/home/what-netflix-real-origin-story-teaches-us/) (monthly plan from 1999) and [Wikipedia](https://en.wikipedia.org/wiki/Netflix,_Inc.). Opened |
 | In 2005 it stopped charging late fees at most of its U.S. stores | Annual report for 2005: all the Blockbuster stores it ran itself, from January 1, 2005, plus about 550 run by other owners. [NBC/AP](https://www.nbcnews.com/news/amp/wbna10478500): about 4,600 company stores, and about 1,060 run by others. So about 9 in 10 (our math). Opened |
 | By then, late fees brought in less, but it still gave up more than $500 million that year | Annual report for 2005: $722.1 million in 2003, $622.4 million in 2004 and $90.3 million in 2005. It says the program "reduced rental revenues by over $500 million". Opened |
-| An extra week for free. After that, you bought the movie, or paid a small fee to return it | Annual report for 2005: a one-week "goodwill period", then "it is purchased by the customer", minus the rental fee. Bring it back within 30 days and you got the money back, minus $1.25. Opened |
+| An extra week for free. After that, Blockbuster charged you for the movie, or a small fee if you returned it | Annual report for 2005: a one-week "goodwill period", then "it is purchased by the customer", minus the rental fee. Bring it back within 30 days and you got the money back, minus $1.25. Opened |
 | 47 states said the ads misled people, and it settled (small print) | [California attorney general](https://oag.ca.gov/news/press-releases/attorney-general-lockyer-announces-settlement-blockbuster-over-no-late-fees), March 2005: California, 46 other states and Washington, D.C. Opened |
 | People rented more movies: rentals up 10.4% | [Blockbuster, second quarter of 2005](https://s6y.io/c/1085734/8-K-20050809/dex991.htm), compared with a year earlier. The release gives one total for all rentals. Blockbuster's rentals are movies and games, in stores and online, so the small print says that. Opened |
 | Without late fees, people kept movies longer, so nobody else could rent them | [NBC/AP](https://www.nbcnews.com/news/amp/wbna10478500): Blockbuster's spokesman said "people are keeping the product out longer". One owner said a new movie kept out for two weeks is "not there for someone else to rent". Opened. Blockbuster's annual report for 2005 says its movie passes and dropping late fees "put a strain on the availability of the newest releases". Opened |
@@ -31,7 +31,7 @@
 3. **Why not just drop them?** It did, in 2005. It gave up over $500 million of money coming in that year, and movies stayed out longer, so it had to buy more.
 4. **What caused the change?** Complaints, and rivals like Netflix using "no late fees" to stand out. Both reasons are in the annual report for 2005.
 5. **Who loses, and what do they say?** Customers paid. 47 states said the "No Late Fees" ads misled people, and Blockbuster settled. Blockbuster said the program was working, and that its rentals did better than other stores'. In 2010 it said its new charge was not a late fee.
-6. **What is happening now?** One Blockbuster is still open, in Bend, Oregon, run by its own owner (excerpt only). No news in December 2026 changes the story.
+6. **What is happening now?** One Blockbuster is still open, in Bend, Oregon, run by its own owner ([Wikipedia](https://en.wikipedia.org/wiki/Blockbuster_(retailer)), opened). Part of the group that owns the name went through bankruptcy in 2026 (see "Careful with"). No news found by December 2026 changes the story.
 7. **What would a fan or a critic say?** A fan: dropping late fees did bring more rentals, and the debt from 2004 weighed the company down. A critic: late fees pushed people to Netflix, and "no late fees" wasn't really true. The script has the extra rentals, where the debt came from, Netflix, and what happened after the extra week. The states' complaint is in the small print.
 
 **Careful with:**
@@ -46,6 +46,7 @@
 - "Hated" is our word. Blockbuster's own is "most prevalent customer complaint".
 - A few articles say late fees were half its money. The filings don't support that.
 - Left out on purpose: Netflix reportedly offered itself for $50 million in 2000. Blockbuster's former boss disputes that serious talks happened (excerpt only), and the story works without it.
+- 2026 news: Dish DBS, part of the group that owns the Blockbuster name, filed for bankruptcy on June 30, 2026 ([Wikipedia](https://en.wikipedia.org/wiki/Dish_Network), opened). It came out on October 1 ([The Desk](https://thedesk.net/2026/10/dish-dbs-echostar-chapter-11-bankruptcy-emergence/) and [SatNews](https://satnews.com/2026/10/06/echostars-dish-dbs-exits-chapter-11-reorganization-following-4-35-billion-debt-reduction/), opened). This is not Blockbuster's own 2010 bankruptcy. Nothing found says the Blockbuster name or the store in Bend changed, and no line depends on it.
 - On posting day, check that the store in Bend and the brand have no big news. No line depends on either.
 
 ## Small print

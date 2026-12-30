@@ -1,5 +1,22 @@
 # Review
 
+## Round 4, 2026-12-30: READY (words 03243fd4)
+
+A check of the one line changed after round 3: `week` now says Blockbuster charged people for the movie. It is true, and the lines around it still follow.
+
+Posting day: news on Dish, which owns the Blockbuster name. Don't post it back to back with 13, Enron.
+
+## Round 3, 2026-12-30: READY (words 556d78b2)
+
+Easy to follow, and every number holds on opened pages. Round 2's must-fix (where the debt came from) is done.
+
+Should fix
+- `week`: Blockbuster charged people for the movie automatically. "You bought the movie" sounds like their choice. (Being made before the video, then checked again.)
+- `loan`: it borrowed when it split from its parent company. That is only in the small print. (Left as is.)
+- Length: about 98 seconds. No filler found.
+
+Posting day: news on Dish, which owns the Blockbuster name. Don't post it back to back with 13, Enron.
+
 ## Round 2, 2026-12-30: FIX FIRST (words deec1193)
 
 Clear, and every number checks out on opened pages. Round 1's must-fix is done.

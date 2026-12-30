@@ -9,7 +9,7 @@
   {"id": "netflix", "say": "And Netflix mailed movies, with no late fees.", "cap": "And Netflix mailed movies, with no late fees.", "gap": 0.5},
   {"id": "stop", "say": "So in two thousand five, Blockbuster stopped charging them at most U.S. stores.", "cap": "So in 2005, Blockbuster stopped charging them at most U.S. stores.", "gap": 0.35},
   {"id": "gave", "say": "Late fees brought in less by then, but it still gave up over five hundred million dollars that year.", "cap": "Late fees brought in less by then, but it still gave up over $500 million that year.", "gap": 0.5},
-  {"id": "week", "say": "You got an extra week for free. After that, you bought the movie, or paid a small fee to return it.", "cap": "You got an extra week for free. After that, you bought the movie, or paid a small fee to return it.", "gap": 0.45},
+  {"id": "week", "say": "You got an extra week for free. After that, Blockbuster charged you for the movie, or a small fee if you returned it.", "cap": "You got an extra week for free. After that, Blockbuster charged you for the movie, or a small fee if you returned it.", "gap": 0.45},
   {"id": "more", "say": "People did rent more movies.", "cap": "People did rent more movies.", "gap": 0.6},
   {"id": "house", "say": "But without late fees, people kept movies longer, so nobody else could rent them.", "cap": "But without late fees, people kept movies longer, so nobody else could rent them.", "gap": 0.45},
   {"id": "buy", "say": "So Blockbuster had to buy more movies, with less money coming in.", "cap": "So Blockbuster had to buy more movies, with less money coming in.", "gap": 0.55},
