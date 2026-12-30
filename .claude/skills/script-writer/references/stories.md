@@ -24,12 +24,12 @@ The first five were remade in December 2026 with new scripts and the shared pape
 
 ## Next
 
-These are written and researched, but not finished. Read `review.md` in the short's folder first.
+These are written and researched, but not finished. Read `review.md` in the short's folder first. A folder that isn't on `main` yet is on the branch `loc/wizardly-bardeen-idxq9l`.
 
 | # | Question | Where it stands |
 |---|---|---|
-| 09 | Why is Costco's hot dog still $1.50? | Three reviews without a READY. Waiting for the user to decide |
-| 10 | Why are TVs so cheap now? | Three reviews without a READY. Waiting for the user to decide |
+| 09 | Why is Costco's hot dog still $1.50? | Three reviews without a READY. Being fixed for a fourth |
+| 10 | Why are TVs so cheap now? | Three reviews without a READY. Being fixed for a fourth |
 
 After these, the queue is empty: pick from "Need work first" or find new ones.
 
