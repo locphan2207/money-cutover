@@ -1,5 +1,17 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words 78a6ec0c)
+
+Clear to a first-time viewer, every fact holds on opened pages, and round 2's must-fix (the 2001 date) is done.
+
+Should fix (left as is)
+- `turns`: link thin lines to more turns. Suggested: "Yes, but thinner lines need more turns."
+- `china` small print: the Dutch government says export licenses are its own decision.
+- `years`: "that" sounds like only the laser and tin. The 18 years run from the first test machine to phones on sale.
+- Length: 282 words. `now` is the easiest cut.
+
+Posting day: the new U.S. export law (early January 2027) could make "ASML can still sell China some older machines" false. ASML's 2026 results (January 27), news on China's machine and Huawei's chips.
+
 ## Round 2, 2026-12-30: FIX FIRST (words 01886cc3)
 
 The spoken script is clear and its facts hold. Both of round 1's must-fixes are done.
