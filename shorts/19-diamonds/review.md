@@ -1,5 +1,16 @@
 # Review
 
+## Round 2, 2026-12-30: READY (words de4d882c)
+
+The story answers its own question, every spoken line holds, and both of round 1's must-fixes are gone.
+
+Should fix (sent back for these before the video, so the new words need a new check)
+- `loose`: say that other companies' mines used to sell through De Beers, then some big ones left.
+- `race`: "So many companies did that the price fell" sounds wrong out loud.
+- Small print on `down`: the China sentence belongs to the line before. Small print on `price`: "many grades", not "all grades".
+
+Posting day: both prices, especially the $400, and whether the De Beers sale is signed.
+
 ## Round 1, 2026-12-30: FIX FIRST (words 6f74190c)
 
 Two price lines would leave a viewer believing something false. The rest holds.
