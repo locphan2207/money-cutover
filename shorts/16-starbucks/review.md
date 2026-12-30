@@ -1,5 +1,16 @@
 # Review
 
+## Round 3, 2026-12-30: READY (words c49c6a4b)
+
+Trimmed from 323 to 285 words. A first-time viewer can follow it to the end, and nothing false or unfair was found.
+
+Should fix (left as is)
+- `ten`: say who gets the fee. Suggested: "Each time, Starbucks can pay your bank a fee of about 22 cents."
+- `back`: "it" is unclear. Suggested: "And money left in the app gives you a reason to come back."
+
+Not opened: Starbucks's 2026 annual report. Two other pages agree on the $1.7 billion and $222 million.
+Posting day: the bonus points and $1 reward, rulings on the debit fee cap, new results (late January 2027).
+
 ## Round 2, 2026-12-30: READY (words 0ce946e1)
 
 A first-time viewer can follow it from start to finish, every number holds, and round 1's must-fixes are done.
