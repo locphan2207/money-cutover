@@ -1,7 +1,7 @@
 [
   {"id": "hook", "say": "How did traders owe more GameStop shares than there were to buy?", "cap": "How did traders owe more GameStop shares than there were to buy?", "gap": 0.2},
   {"id": "cut", "say": "Let's cut it open.", "cap": "Let’s cut it open.", "gap": 1.0},
-  {"id": "share", "say": "A share is a piece of a company.", "cap": "A share is a piece of a company.", "gap": 0.35},
+  {"id": "share", "say": "A share is a piece of a company.", "cap": "A share is a piece of a company.", "gap": 0.7},
   {"id": "num", "say": "In January twenty twenty-one, traders owed about one hundred and twenty-three GameStop shares for every hundred you could buy.", "cap": "In January 2021, traders owed about 123 GameStop shares for every 100 you could buy.", "gap": 0.5},
   {"id": "coat", "say": "Say Max borrows your coat for a fee.", "cap": "Say Max borrows your coat for a fee.", "gap": 0.35},
   {"id": "sell", "say": "He sells it to Ben for one hundred dollars, but still owes you one.", "cap": "He sells it to Ben for $100, but still owes you one.", "gap": 0.4},
