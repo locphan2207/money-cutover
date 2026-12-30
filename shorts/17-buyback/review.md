@@ -1,5 +1,16 @@
 # Review
 
+## Round 2, 2026-12-30: READY (words 5834b6e9)
+
+A first-time viewer can answer the question, and every number holds on opened pages. Round 1's must-fix is done: the reason now comes before the truck.
+
+Should fix (left as is)
+- `now`: a viewer may ask what Apple keeps the cash for. Suggested: "It says that gives it more freedom to invest in the business."
+- `sellers`: Apple itself pays a 1% tax, which is only in the small print. Suggested: "only the owners who sell can owe tax."
+- Length: 299 words.
+
+Posting day: the share count (55), new Apple results and buyback news (late January 2027), the 1% tax. Don't post it next to 14, stock splits.
+
 ## Round 1, 2026-12-30: FIX FIRST (words 2c445d3e)
 
 Every fact holds on opened pages, but the script asks "Why?" and doesn't say why Apple does this until near the end.
