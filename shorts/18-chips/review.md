@@ -1,5 +1,19 @@
 # Review
 
+## Round 2, 2026-12-30: FIX FIRST (words 01886cc3)
+
+The spoken script is clear and its facts hold. Both of round 1's must-fixes are done.
+
+Must fix
+1. Small print for `years`: ASML didn't have a first working model in 2001. It began building its first test machine then, and had one in 2006.
+
+Should fix
+1. `china`: say how the U.S. could stop a Dutch company, and its own reason, security.
+2. Length: 284 words. "China is still working on its own machine" is the easiest cut.
+3. `sources.md`: cite Wikipedia, not Apple's page, for the 19 billion parts.
+
+Posting day: the new U.S. export law (early January 2027), ASML's 2026 results (January 27), news on China's machine and Huawei's chips.
+
 ## Round 1, 2026-12-30: FIX FIRST (words 1970bbb6)
 
 The numbers hold on opened pages, but two reasons are missing.
