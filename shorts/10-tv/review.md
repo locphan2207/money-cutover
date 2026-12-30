@@ -1,5 +1,16 @@
 # Review
 
+## Round 4, 2026-12-30: READY (words 68b4397c)
+
+Every spoken line holds up, and round 3's must-fix (turning tracking off) is done, checked in the study itself.
+
+Should fix (left as is)
+- `off`: "suspected tracking data" is the hardest phrase in the script. Suggested: "But one Vizio TV kept sending just as much data that looked like tracking."
+- Length: about 98 seconds at the usual pace. No filler found.
+
+Not opened: Circana's page behind the $232 average and the BLS table behind the 3.8% rise (round 3's reviewer got the second one from the BLS data service).
+Posting day: December TV prices (due in January 2027), a newer average than $232, and news on the tracking study.
+
 ## Round 3, 2026-12-30: FIX FIRST (words 9bf0eabf)
 
 One spoken fact is wrong. Everything else holds, including the new glass lines. Third round without a READY, so this waits for the owner.
