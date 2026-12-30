@@ -1,5 +1,17 @@
 # Review
 
+## Round 3, 2026-12-30: FIX FIRST (words bf7a7c52)
+
+The spoken story is clear and every number holds. Third round without a READY, so this waits for the owner.
+
+Must fix
+1. `know`, its small print, the caption and `sources.md` say the link between the hot dog and membership is only our idea. Two Costco finance chiefs have said something very close: the hot dog signals low prices. The $75 against $130 comparison is still ours.
+
+Should fix
+- `so`: "the risk of losing a few members".
+- `no`: "co-founder". Costco had two.
+- Length: 270 words. No filler found.
+
 ## Round 2, 2026-12-29: FIX FIRST (words 5d40a92b)
 
 Every spoken number holds, and round 1's fixes are done.

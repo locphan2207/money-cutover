@@ -1,5 +1,18 @@
 # Review
 
+## Round 2, 2026-12-30: FIX FIRST (words b1a68501)
+
+The numbers hold up, but one example doesn't explain the price drop the video opens with.
+
+Must fix
+1. The glass lines (3 screens, then 8): those factories started in 2018, and most of the price drop came before that. They also made 65-inch screens, and the TV in the opening is 55. Use the change around 2007 instead: 3 screens per sheet, then 6.
+
+Should fix
+- `twenty` small print: $364.9 million is what was left after direct costs, not all the money that came in.
+- Tracking small print: turning it off worked on most of the 12 TVs tested.
+
+Not opened: the BLS table behind the 3.8% (search excerpt only).
+
 ## Round 1, 2026-12-29: FIX FIRST (words 23aacc72)
 
 The numbers match opened sources.
