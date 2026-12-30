@@ -121,8 +121,8 @@ function worth(t){const q=P(t,SF,.45),[sx,sy]=slot(4),[x,y]=arc(q,[540,1240],[75
 const taker=t=>{const q=out(P(t,NX-.25,.6)),k=1-io(P(t,F16-.25,.25));return q<=0||k<=0?'':G(guy(C.gd,0,'happy'),lp(1230,860,q),GY+66-hop(t,q<.97),.98*k)+tag('next person',800,GY+30,back(P(t,NX+.3,.3))*k,0,40,C.pl,C.wh)};
 // 17. a tug of war over the late fee
 function tug(t){const u=W('end',.62),x=-60*io(P(t,W('end',.12),.9))+120*io(P(t,u,.9))+Math.sin(t*11)*7,hand=(X,k)=>M('hand'+k,()=>{S(160+k);return blob(0,0,25,SK[k])}).replace(/^/,`<g transform="translate(${(X+x*.45).toFixed(1)} 1062)">`)+'</g>';
- return G(clerk(t>u?'o':'sad'),282+x*.45,GY,1.2,-10+Math.sin(t*11)*2)+[1,0].map(i=>G(guy([C.p2,C.gd][i],i+1,'sad'),742+i*92+x*.45,GY,1.1,9+Math.sin(t*11+i)*2)).join('')+`<path d="M${225+x*.45} 1062L${880+x*.45} 1062" stroke="#c98d5e" stroke-width="20" stroke-linecap="round" filter="url(#s2)"/>`+hand(262,0)+hand(330,0)+hand(728,1)+hand(792,1)+hand(858,2)
- +G(lateTag(),518+x*.8,1062,.76,Math.sin(t*11)*3)+tag('Blockbuster',318,670,on(t,F16+.35),0,62,C.mt,C.pl)+tag('customers',770,670,on(t,u-.1),0,62,C.tm,C.wh)}
+ return G(clerk(t>u?'o':'sad'),282+x*.45,GY,1.2,-10+Math.sin(t*11)*2)+[1,0].map(i=>G(guy([C.p2,C.gd][i],i+1,'sad'),742+i*92+x*.45,GY,1.1,9+Math.sin(t*11+i)*2)).join('')+G(M('rope',()=>{S(159);return cr(-330,-11,660,22,'#c98d5e',4,'s2')}),552+x*.45,1062)+hand(262,0)+hand(330,0)+hand(728,1)+hand(792,1)+hand(858,2)
+ +G(lateTag(),518+x*.8,1062,.84,Math.sin(t*11)*3)+tag('Blockbuster',318,670,on(t,F16+.35),0,62,C.mt,C.pl)+tag('customers',770,670,on(t,u-.1),0,62,C.tm,C.wh)}
 const SC=[[F0,F1,rent],[F1,F2,hundred],[F2,F3,()=>[238,842].map((x,k)=>G(shelf(i=>(i*2+k+1)%5),x,GY,.58)).join('')],[F3,F4,hate],[F4,F5,mail],[F5,F6,ten],[F6,F7,less],[F7,F8,week],[F8,F9,more],[F9,F10,house],[F10,F11,buy],[F11,F12,owner],[F12,F13,daily],[F13,F14,loan],[F14,F15,bust],[F15,F16,worth],[F16,1e4,tug]];
 const V=[[F0,F1,renter],[F2,F3,pit],[F3,F4,angry],[F8,F9,renters],[F9,F10,nextOne],[F11,F12,takers],[F13,F14,debt1],[F14,F15,leavers],[F15,F16,taker]];
 film({sign:'VIDEOS',signW:600,front,cut:[C.pl,C.gd,C.wh],room:()=>roomBox(C.pl,C.p2),hook:hookBig,hookY:1262,

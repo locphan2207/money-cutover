@@ -47,7 +47,7 @@ function sell(t){// 105 tickets for 100 seats. 5 holders don't come, and the 5 e
  b+=tag(n,374,1112,on(t,F1+.45,W('full',.24))*(1+.12*Math.sin(P(t,DR(2)+.2,.3)*Math.PI)),380,70,C.wh,C.tm);
  for(let j=0;j<5;j++){const a=P(t,DR(j),.26);if(a<=0)continue;const y0=570+j*104,h=P(t,HOP(j),.3),[x1,y1]=XY(EM[j]),hop=Math.sin(P(t,W('extra',.66)+j*.07,.25)*Math.PI)*16,f=FULL+.1+j*.04;
   if(h<1)b+=G(ticket('$200','',C.tm,C.wh),lp(778,x1,h),lp(lp(420,y0,a*a)-hop,y1,h)-Math.sin(h*Math.PI)*80,lp(.5,.1,h),(j%2?2:-2)+h*20);else b+=G(t<f+.18?mini(C.tm):rider(C.tm,j),x1,y1,flip(t,f),0,1)}
- b+=[0,1,2,3,4].map(j=>fly(t,W('extra',.66)+j*.07,2,.09,.4,[830,570+j*104],[800,1130],30,26)).join('')+tag('+$1,000',778,1130,on(t,W('extra',.74),MOR-.05),320,84,C.pl,C.gd);
+ b+=[0,1,2,3,4].map(j=>fly(t,W('extra',.66)+j*.07,2,.09,.4,[830,570+j*104],[800,1130],30,26)).join('')+tag('+$1,000',778,1130,on(t,W('extra',.74),MOR-.05),300,74,C.pl,C.gd);
  b+=tag('5 don’t come',374,1112,on(t,W('full',.24)+.25,MOR),400,66,C.tm,C.wh)+tag('all 100 full',540,615,on(t,FULL+.2),400,70,C.mt,C.pl);return clip(b)}
 const T1=W('twice',.2),LOCK=W('twice',.52),B1=W('twice',.64),T2=W('twice',.76);
 const lock=()=>M('lock',()=>{S(47);return`<path d="M-30 -20V-52a30 30 0 0 1 60 0V-20" stroke="${C.wh}" stroke-width="16" fill="none"/>`+cr(-48,-26,96,78,C.tm,4,'s2')+blob(0,10,12,C.pl,'')});
@@ -102,7 +102,7 @@ function oneIn(t){const q=io(P(t,Z0+.35,Z1-Z0-.35)),k=Math.exp(lp(Math.log(4),Ma
  const eyes=k>.7?[-2,-1,0,1,2].flatMap(a=>[-2,-1,0,1,2].map(b=>a||b?G(`<circle cx="-7" cy="-20" r="3" fill="${C.pl}"/><circle cx="7" cy="-20" r="3" fill="${C.pl}"/>`+mouth('happy',-13,.45),rx+a*80*k,ry+b*100*k,k):'')).join(''):'';
  return M('sheet36',()=>{S(66);return cr(34,146,1012,1120,C.wh,6)})+`<clipPath id="mb"><rect x="50" y="160" width="980" height="1092"/></clipPath><g clip-path="url(#mb)">${G(mob(),ox,oy,k)}${eyes}${q>.6?G(`<circle r="66" fill="${C.wh}" stroke="${C.tm}" stroke-width="9"/>`,rx,ry,back(P(q,.6,.4))):''}${G((S(64),cr(-27,4,54,42,C.tm,3,''))+`<circle cy="-20" r="21" fill="${SK[2]}"/><circle cx="-7" cy="-20" r="3" fill="${C.pl}"/><circle cx="7" cy="-20" r="3" fill="${C.pl}"/>`+mouth('sad',-13,.45),rx,ry+(q>.6?2:0),q>.6?Math.max(z,.17+.95*back(P(q,.6,.4))):z)}</g>`+tag('1',rx,ry-124,on(t,Z1-.3),90,84,C.tm,C.wh)+tag('in about 36,000',540,1120,on(t,Z1-.1),560,84,C.pl,C.gd)}
 const SW=W('rare',.22);
-const rare=t=>clip(G(jet(C.tm,8),lp(540,-600,P(t,SW,.55)**2),850,1.02,-1)+G(jet(C.mt,4),lp(1400,540,out(P(t,SW+.3,.6))),900,1))+tag('smaller plane',540,610,on(t,SW+.85),430,66,C.wh,C.tm);
+const rare=t=>clip(G(jet(C.tm,8),lp(540,1700,P(t,SW,.55)**2),850,1.02,-1)+G(jet(C.mt,4),lp(-400,540,out(P(t,SW+.3,.6))),900,1))+tag('smaller plane',540,610,on(t,SW+.85),430,66,C.wh,C.tm);
 const rareOver=t=>[0,1,2,3,4,5].map(i=>{const k=on(t,F9+.2+i*.04,F10-.25);return k>0?G(person([C.p2,C.gd,C.mt,C.tm,C.b2,C.wh][i],i,t>SW+.6?'sad':'happy'),180+i*144,1350+(i%2)*14,1.75*k,Math.sin(t*3+i)*2):''}).join('');
 const mark=(k,b)=>G(b,0,0,k),row=(id,y,k,l,ink=C.wh)=>k<=0?'':G(M('row'+id,()=>{S(120+id);return cr(-250,-98,500,196,C.pl,6)})+T(l.length>13?82:66,18,l.length>13?43:50,l,ink),672,y,k);
 function delta(t){const a=W('now',.06),b1=W('now',.23),c=W('now',.355);
