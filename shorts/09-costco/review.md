@@ -1,5 +1,15 @@
 # Review
 
+## Round 4, 2026-12-30: READY (words 3bb0c697)
+
+Answers its own question, and every number, quote and sum holds on opened pages. Round 3's must-fix is done: Costco's finance chief's own answer is in, and "we think" covers only our part. The writer didn't use the other quote round 3 suggested, because it looks like the reporter's words (see `sources.md`).
+
+Should fix (left as is)
+- `stayed` and `quit`: it can sound as if almost 1 in 10 left because of the higher fee. Renewals barely moved: 92.9% before, 92.4% now. Suggested: "still renewed, about the same as before" and "just 2 more of those 100".
+- Length: 95 to 100 seconds at the usual pace. No filler found.
+
+Posting day: the $1.50 and $65 prices, and a newer hot dog count from the January shareholder meeting.
+
 ## Round 3, 2026-12-30: FIX FIRST (words bf7a7c52)
 
 The spoken story is clear and every number holds. Third round without a READY, so this waits for the owner.
