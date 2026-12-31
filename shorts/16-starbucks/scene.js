@@ -111,7 +111,7 @@ function once(t){let b=M('mid',()=>`<path d="M540 520V1240" stroke="${LP}" strok
  return b}
 
 // 6. Money first, coffee later
-const E1=W('early',.05),E2=W('early',.26),E3=W('early',.41),E4=W('early',.485),E5=W('early',.77),DAY=[[0,'1'],[E2,'2'],[E2+.3,'3'],[E2+.6,'4']];
+const E1=W('early',.05),E2=W('early',.2),E3=W('early',.325),E4=W('early',.485),E5=W('early',.77),DAY=[[0,'1'],[E2,'2'],[E2+.27,'3'],[E2+.54,'4']];
 function early(t){let b=G(shop(400,500),735,GY);const d=at3(t,DAY),nx=DAY.filter(x=>x[0]>0&&t>=x[0]-.18).pop(),lo=t>E4;
  b+=you(t<E3?'happy':t<E3+.7?'happy':t>E5+.3?'happy':'flat',220,1.08,bob(t))+tag('you',220,800,on(t,F6,E3),150,62,C.wh,C.pl);
  b+=ten((i,dx,dy)=>{const q=P(t,E1+i*.045,.5),[x,y]=arc(q,[392+dx*.7,960+dy],[688+dx*.88,1055+dy*1.2],120);return[x,y,on(t,F6+.15)*lp(.85,.95,q)]});

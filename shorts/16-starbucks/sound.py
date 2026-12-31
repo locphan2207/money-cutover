@@ -2,7 +2,7 @@
 F1=e('banks')+.27;F2=e('bank')+.2;F3=e('load')+.24;F4=e('points')+.22;F5=e('ten')+.2;F6=e('once')+.23;F7=e('early')+.2;F8=e('back')+.23;F9=e('never')+.2;F10=e('lose')+.35
 HP=W('held',.47);HL=W('held',.8);BK=s('banks')-.15;B1=W('bank',.24);B2=W('bank',.5);B3=W('bank',.74);L1=W('load',.16);L2=W('load',.47);L3=W('load',.76)
 P1=W('points',.22);P3=W('points',.62);P4=W('points',.8);T1=W('ten',.17);T2=W('ten',.36);T3=W('ten',.6);T4=W('ten',.875);O1=W('once',.13);O2=W('once',.4);O3=W('once',.555);O4=W('once',.735)
-E1=W('early',.05);E2=W('early',.26);E3=W('early',.41);E4=W('early',.485);E5=W('early',.77);RB=W('back',.42);N1=W('never',.12);N2=W('never',.3);N3=W('never',.42);N4=W('never',.63);N5=W('never',.72)
+E1=W('early',.05);E2=W('early',.2);E3=W('early',.325);E4=W('early',.485);E5=W('early',.77);RB=W('back',.42);N1=W('never',.12);N2=W('never',.3);N3=W('never',.42);N4=W('never',.63);N5=W('never',.72)
 V1=W('lose',.36);V2=W('lose',.66);V3=W('lose',.76);A1=W('end',.29);A2=W('end',.505);A3=W('end',.6);A4=W('end',.79)
 def stops(): return [(e('cut')-.1,s(2)-.1),(W('banks',.5),W('banks',.7)),(B2-.05,B3-.05),(L3+.2,e('load')+.1),(W('ten',.8),T4+.2),(O2-.15,O2+.35),(N3,N4-.1),(V2+.1,e('lose')+.1),(A1+.1,A2-.2)]
 def sfx():
@@ -34,7 +34,7 @@ def sfx():
     for i in range(5): add(x,O3+i*.08,pap(),.35)
     add(x,O4,wh(.5),.35);land(O4+.35,.6);add(x,O4+.4,pop(660),.35)
     scenes(F6);coins(E1+.45,10,.045,.25)
-    for i in range(3): add(x,E2-.15+i*.3,wh(.3),.25);add(x,E2+i*.3,pap(),.45)
+    for i in range(3): add(x,E2-.15+i*.27,wh(.3),.25);add(x,E2+i*.27,pap(),.45)
     add(x,E3,wh(.45),.3);land(E3+.48,.45);land(E4+.2,.55);add(x,E4+.15,pap(),.4)
     for i in range(4): add(x,E5+.52+i*.1,pop(700+i*60),.3)
     scenes(F7);steps(F7+.2,.8,.1);add(x,RB,wh(.35),.45);add(x,RB,pop(260),.4);steps(RB+.1,.9,.14);land(W('back',.86)+.05,.4)
