@@ -1,6 +1,6 @@
 # Timed to the script by line id: s('raise'), e('cut'), W('raise',.45). stops(): where the music drops out.
 lp=lambda a,b,q:a+(b-a)*q
-WA=W('three',.68);N1=W('six',.17);RT=W('race',.86);Z0=W('zero',.3);Z1=W('zero',.42);SO=W('why',.36);SH=W('vizio',.78);OA=W('off',.19);OB=W('off',.57);CK=W('off',.45);F0=W('off',.72);F1=W('off',.94);ND=W('now',.55);SC=W('so',.55)
+WA=W('three',.68);N1=W('six',.17);RT=W('race',.86);Z0=W('zero',.3);Z1=W('zero',.42);SO=W('why',.36);SH=W('vizio',.78);OA=W('off',.19);OB=W('off',.6);CK=W('off',.42);F0=W('off',.72);F1=W('off',.94);ND=W('now',.55);SC=W('so',.55)
 def stops(): return [(e('cut')-.1,s(2)-.1),(W('today',.5),W('today',.72)),(WA-.3,WA+.6),(RT-.15,RT+.5),(Z1-.05,e('zero')+.1),(SH-.25,SH+.7),(CK-.2,CK+.2),(W('off',.9),e('off')+.2),(ND-.25,ND+.45)]
 def sfx():
     add(x,.62,pap(),.5);add(x,.8,thud,.55);add(x,.8,pop(620),.35)
@@ -8,7 +8,7 @@ def sfx():
     for i in range(20): add(x,W('then',.54)+i*(W('then',.88)-W('then',.54))/20,pop(320+i*20),.24);add(x,W('then',.54)+i*(W('then',.88)-W('then',.54))/20,pap(),.12)
     land(W('then',.72)+.1,.55);add(x,s('today')-.2,wh(.5),.3);land(s('today')+.35,.55);coins(W('today',.5),2,.12,.32);land(W('today',.57)+.1,.65)
     add(x,s('glass')-.3,wh(.6),.4);land(s('glass')+.3,.55);land(s('glass')+.2,.25)
-    for i in range(5): add(x,s('glass')+.5+i*.37,snip(),.34)
+    for i in range(5): add(x,s('glass')+.5+i*.37,snip(),.2)
     land(e('glass')-.05,.45);land(s('three')+.1,.35)
     for i in range(2): land(W('three',.3+.06*i)+.12,.45);add(x,W('three',.3+.06*i)+.12,pop(520+i*90),.35)
     add(x,WA,rip(.35),.4);add(x,WA+.02,thud,.65);add(x,WA+.12,pop(170),.45)
@@ -34,8 +34,8 @@ def sfx():
     for i in range(40): add(x,lp(W('vizio',.2),W('vizio',.78),i/40),pop(380+i*9),.15)
     land(W('vizio',.5)+.1,.45);add(x,SH,thud,.6);add(x,SH,pop(180),.5);add(x,SH+.35,pop(160),.4)
     scenes(s('twenty')-.17);steps(W('twenty',.14),.5,.1)
-    for i in range(2): t=W('twenty',.4)+i*.28+.4;add(x,t,pop(560+i*140),.6);add(x,t,thud,.45)
-    land(W('twenty',.47)+.25,.4);add(x,W('twenty',.64)-.1,wh(.35),.25);add(x,W('twenty',.64),pap(),.45)
+    for i in range(2): t=W('twenty',.34)+i*.28+.4;add(x,t,pop(560+i*140),.6);add(x,t,thud,.45)
+    land(W('twenty',.42)+.25,.4);add(x,W('twenty',.64)-.1,wh(.35),.25);add(x,W('twenty',.64),pap(),.45)
     for i in range(2): land(W('twenty',.81)+i*.12+.1,.45)
     land(W('twenty',.81)+.5,.45)
     scenes(s('back')-.22);land(s('back')+.2,.35)
@@ -47,7 +47,7 @@ def sfx():
     scenes(OA)
     for i in range(8): add(x,OA+.2+i*.05,pap(),.3);add(x,W('off',.33)+i*.03+.12,pop(300),.25)
     for i in range(4): add(x,CK+i*.12+.2,pop(560+i*90),.42)
-    add(x,CK+.72,thud,.6);add(x,CK+.72,pop(170),.45)
+    add(x,CK+.52,thud,.6);add(x,CK+.52,pop(170),.45)
     scenes(OB);add(x,W('off',.66)+.12,pop(330),.5)
     for i in range(8): t=lp(F0,F1,i/8);add(x,t,wh(.4),.16);add(x,t+.5,pap(),.45);add(x,t+.5,pop(300+i*25),.25)
     add(x,W('off',.94)+.3,thud,.65)

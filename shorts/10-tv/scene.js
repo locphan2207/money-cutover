@@ -78,7 +78,7 @@ const house=()=>M('house',()=>{S(70);return cr(-270,-440,540,440,PK,5)+poly([[-3
 const sofa=(c=C.p2)=>M('sofa'+c,()=>{S(71);return cr(-84,-150,168,130,c,6,'s2')+cr(-104,-104,36,94,C.pl,5,'s2')+cr(68,-104,36,94,C.pl,5,'s2')+cr(-72,-70,144,56,'#6d3a8c',4,'')});
 function why(t){const a=W('why',.36),q=io(P(t,a,.6)),m=W('why',.66);let b=G(house(),640,GY,.96*on(t,F4+.05));
  b+=G(sofa(),800,GY-26,on(t,F4+.2))+G(person(C.mt,1),800,GY-92,on(t,F4+.25)*1.15);
- b+=me(t>m?'happy':'sad',208)+tag('$0',208,GY-548,on(t,F4+.25,m-.1),160,84,C.tm,C.wh);
+ b+=me(t>m?'happy':'sad',208)+tag('$0',214,GY-548,on(t,F4+.25,m-.1),160,84,C.tm,C.wh);
  b+=G(tv(290,t>a+.7?'show':'off'),lp(330,545,q),lp(GY-60,GY-26,q)-Math.sin(q*Math.PI)*330,on(t,F4+.15)*lp(.6,1,q),Math.sin(q*Math.PI)*8)+tag('sold',545,GY-270,on(t,a+.6),150,56,C.mt,C.pl);
  return b+fly(t,m,14,.12,.8,[470,1010],[215,1080],210,34)}
 // 6. ads, and a list of what you watch
@@ -87,7 +87,7 @@ const list=()=>M('list',()=>{S(94);return cr(-150,-190,300,380,C.wh,5)+cr(-150,-
 function ads(t){const a=s('ads')+.12,tr=W('ads',.32),py=W('ads',.68),r=['soccer','cooking','news'];
  let b=G(tvUp(t>a?'ad':'show'),395,HY,flip(t,a-.18),0,1)+eye(io(P(t,tr+.1,.25)),395,556,on(t,tr-.1),Math.sin(t*3.2));
  const pu=(c,d)=>1+.1*Math.abs(Math.sin(cl((t-c)/d)*Math.PI*2));
- b+=G(list()+r.map((w,i)=>G(T(-118,0,52,w,C.pl,'start')+`<path d="M86 -14l10 12l20 -26" stroke="${C.tm}" stroke-width="9" fill="none" stroke-linecap="round"/>`,0,-34+i*80,on(t,W('ads',.4)+i*.27),0)).join(''),795,726,on(t,W('ads',.36))*(t>py+.7?pu(py+.7,.7):1),2);
+ b+=G(list()+r.map((w,i)=>G(T(-118,0,52,w,C.pl,'start')+`<path d="M86 -14l10 12l20 -26" stroke="${C.tm}" stroke-width="9" fill="none" stroke-linecap="round"/>`,0,-34+i*80,on(t,W('ads',.4)+i*.27),0)).join(''),782,730,on(t,W('ads',.36))*(t>py+.7?pu(py+.7,.7):1),2);
  b+=me(t>py?'happy':'flat',205,.82)+G(office('companies',C.b3,270,170),800,GY,on(t,W('ads',.6)));
  return b+fly(t,py+.15,18,.1,.8,[800,1050],[215,1120],150,32)}
 const watchers=(t,a,z,xs,y=1306)=>xs.map((x,i)=>G(person([C.mt,C.gd,C.p2,C.wh,C.b2,C.tm][i%6],i,'happy'),x,y+(i%2)*22-Math.abs(Math.sin(t*2.2+i))*5,1.3*on(t,a+i*.08,z))).join('');
@@ -100,11 +100,11 @@ function vizio(t){const f0=W('vizio',.2),f1=W('vizio',.78),sh=W('vizio',.78),bl=
   if(last&&t>sh-.05)b+=`<clipPath id="vz"><rect x="${VX(i)-22}" y="${VY(i)+9}" width="44" height="16"/></clipPath><g clip-path="url(#vz)">${G(coin(i,17),VX(i),VY(i))}</g>`+(on(t,sh)>0?`<circle cx="${VX(i)}" cy="${VY(i)}" r="${32*on(t,sh)}" fill="none" stroke="${C.tm}" stroke-width="9"/>`:'')}
  return b+tag('what they cost',722,524,on(t,F6+.45),340,46,C.wh,C.pl)+fly(t,f0-.3,16,.2,.6,[722,1210],[722,900],0,24)+tag(t>sh+.05?'slightly less':'buyers paid',722,1046,on(t,f0-.1)*flip(t,sh-.13),340,56,t>sh+.05?C.tm:C.mt,t>sh+.05?C.wh:C.pl)}
 // 8. two coins a year from each TV, before anyone is paid
-function twenty(t){const c0=W('twenty',.4),ad=W('twenty',.64),st=W('twenty',.81);
+function twenty(t){const c0=W('twenty',.34),ad=W('twenty',.64),st=W('twenty',.81);
  let b=G(tvUp(t>ad?'ad':'vizio'),395,HY-26,flip(t,ad-.18),0,1);
  b+=G(M('tw',()=>{S(77);return cr(-150,-76,300,152,C.pl,5)+[-64,64].map(x=>`<circle cx="${x}" cy="0" r="50" fill="${C.p2}"/>`).join('')}),395,950,on(t,F7+.3));
  for(let i=0;i<2;i++){const q=P(t,c0+i*.28,.4);if(q>0)b+=G(coin(i,54),395+(i?64:-64),lp(800,950,q*q),Math.min(1,q*4))}
- b+=price('$20',395,1086,on(t,W('twenty',.47)),100);
+ b+=price('$20',395,1086,on(t,W('twenty',.42)),100);
  b+=tag('2023',796,668,on(t,F7+.2),230,88,C.pl,C.gd);
  b+=[735,872].map((x,i)=>G(guy([C.p2,C.mt][i],i+1,'flat','',1),x,GY,.92*on(t,st+i*.12))).join('')+tag('staff',804,872,on(t,st+.15),190,56,C.wh,C.pl)+tag('not paid yet',800,794,on(t,st+.4),280,46,C.tm,C.wh);
  return b}
@@ -120,12 +120,12 @@ function backS(t){const Y=[W('back',.3),W('back',.43),W('back',.74)],yr=t>Y[2]?3
  if(pd)b+=G(coin(0,40),760,1165,back(P(t,Y[2]+.7,.2)))+G(coin(1,40),885,1165,back(P(t,Y[2]+.86,.2)));
  return b}
 // 10. the switch, the eight TVs, and one that kept sending
-const OA=W('off',.19),OB=W('off',.57),slip=()=>M('slip',()=>{S(80);return cr(-46,-17,92,34,PK,2,'s2')+cr(-46,-17,30,34,C.tm,2,'')+T(-31,11,28,'?',C.wh)+cr(-8,-9,44,6,C.b3,.6,'')+cr(-8,4,32,6,C.b3,.6,'')});
+const OA=W('off',.19),OB=W('off',.6),slip=()=>M('slip',()=>{S(80);return cr(-46,-17,92,34,PK,2,'s2')+cr(-46,-17,30,34,C.tm,2,'')+T(-31,11,28,'?',C.wh)+cr(-8,-9,44,6,C.b3,.6,'')+cr(-8,4,32,6,C.b3,.6,'')});
 function offA(t){const q=io(P(t,W('off',.1),.3));return G(bench(0,760,150),540,GY)+G(tv(620,'off'),540,GY-150)+G(M('mn',()=>{S(81);return cr(-240,-130,480,260,C.wh,4,'s2')+T(0,-46,76,'tracking',C.pl)}),540,GY-150+mid(620),on(t,F9+.3))+G(toggle(q),470,GY-150+mid(620)+52,1.25*on(t,F9+.35))+G(T(0,0,76,q>.5?'off':'on',q>.5?C.b3:C.tm),660,GY-150+mid(620)+78,on(t,F9+.35))+eye(1-io(P(t,W('off',.12),.3)),540,GY-150-46-393-40,on(t,F9+.3)*1.15,Math.sin(t*3))}
-function offB(t){const sw=W('off',.33),ck=W('off',.45);let b='';
+function offB(t){const sw=W('off',.33),ck=W('off',.42);let b='';
  for(let i=0;i<8;i++){const r=i>>2,c=i%4,x=540+(c-1.5)*200,y=790+r*272,k=on(t,OA+.1+i*.05),a=ck+c*.12,ok=r==0,q=io(P(t,sw+i*.03,.2));
   b+=G(G(tv(166,'show'),0,0)+G(toggle(q),0,58,.62)+eye(ok?1-io(P(t,a,.2)):1,0,-145,.8,Math.sin(t*3+i)),x,y,k)+(ok?tick(on(t,a+.1),x+74,y-108):'')}
- return b+tag('fully worked',540,560,on(t,ck),380,62,C.mt,C.pl)+tag('didn’t fully work',540,1204,on(t,ck+.6),420,52,C.tm,C.wh)}
+ return b+tag('fully worked',540,560,on(t,ck),380,62,C.mt,C.pl)+tag('didn’t fully work',540,1204,on(t,ck+.4),420,52,C.tm,C.wh)}
 const ST=8;
 function offC(t){const f0=W('off',.72),f1=W('off',.94),z=s('says')-.2,k=1-io(P(t,z,.3)),q=io(P(t,W('off',.66),.25)),kn=on(t,OB+.3);let b='';
  if(k>.01)b+=G(G(tv(400,'vizio',0,0),0,0)+eye(1,0,-292,1,.8),345,860,k)+G(M('tr1',()=>{S(82);return cr(-200,-66,400,132,C.wh,4,'s2')}),345,975,k*on(t,OB+.25))+G(T(-170,20,52,'tracking',C.pl,'start'),345,975,k*on(t,OB+.25))+G(toggle(q),465,975,.8*k*on(t,OB+.25));
@@ -148,7 +148,7 @@ function now(t){const d=W('now',.55),q=P(t,d,.35),yy=GY-26*14,sq=io(P(t,F10+.35,
 function so(t){const m=W('so',.55),q=io(P(t,m,.45)),y=GY-44+mid(330);
  return G(oldSet(t,20,1,1),312,GY)+G(newSet(t,1,2,1-io(P(t,m-.1,.25)),1-io(P(t,m-.1,.25)),t>m?'hole':'show'),745,GY)+(t>m?G(screen(338,'price'),745,lp(y,790,q),1+.08*q,-4*q)+tag('cheap screen',745,600,on(t,m+.25),330,56,C.mt,C.pl):'')}
 // 13. coins come out while people watch
-function later(t){const a=W('later',.12);return G(bench(0,480,250),400,GY)+G(tv(440,t>a+.1?'ad':'show'),400,GY-250)+G(office('brand',C.p2,250,400),805,GY,on(t,F12+.1))+fly(t,W('later',.22),30,.15,.9,[420,740],[805,850],170,38)}
+function later(t){const a=W('later',.12);return G(bench(0,480,250),400,GY)+G(tv(440,t>a+.1?'ad':'show'),400,GY-250)+G(office('brand',C.p2,232,400),795,GY,on(t,F12+.1))+fly(t,W('later',.22),30,.15,.9,[420,740],[805,850],170,38)}
 const front=d=>{S(40);let b=poly(flat(d,zig()),C.td);S(41);
  b+=d<0?cr(88,520,344,330,C.pl,5)+cr(106,538,308,294,C.b2,4,''):cr(648,520,344,330,C.pl,5)+cr(666,538,308,294,C.b2,4,'');
  b+=G(tv(250,d<0?'show':'ad'),d<0?260:820,800);
