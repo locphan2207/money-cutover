@@ -16,22 +16,22 @@ The first five were remade in December 2026 with new scripts and the shared pape
 | 06 | What were Blockbuster's late fees worth? | 96 s |
 | 07 | Is Delta an airline or a credit card? | 98 s |
 | 08 | How did traders owe more GameStop shares than there were to buy? | 90 s |
+| 09 | Why is Costco's hot dog still $1.50? | 89 s |
+| 10 | Why are TVs so cheap now? | 95 s |
 | 11 | Why does printer ink cost so much? | 92 s |
 | 12 | How can a gym cost only $15 a month? | 93 s |
 | 13 | How did Enron look rich when it was going broke? | 97 s |
 | 14 | Why do companies split their stock? | 93 s |
 | 15 | Why do airlines sell more tickets than seats? | 98 s |
+| 16 | Is Starbucks a bank? | 94 s |
+| 17 | Where did almost half of Apple's shares go? | 97 s |
+| 18 | Why does every new iPhone depend on one Dutch company? | 96 s |
+| 19 | Why are diamonds so expensive? | 98 s |
+| 20 | How did MoviePass sell unlimited movies for $10 a month? | 103 s |
 
 ## Next
 
-These are written and researched, but not finished. Read `review.md` in the short's folder first. A folder that isn't on `main` yet is on the branch `loc/wizardly-bardeen-idxq9l`.
-
-| # | Question | Where it stands |
-|---|---|---|
-| 09 | Why is Costco's hot dog still $1.50? | Three reviews without a READY. Being fixed for a fourth |
-| 10 | Why are TVs so cheap now? | Three reviews without a READY. Being fixed for a fourth |
-
-After these, the queue is empty: pick from "Need work first" or find new ones.
+The queue is empty: pick from "Need work first" or find new ones.
 
 **Careful with**
 - Popcorn: the study covers one cinema chain in Spain. Say so in the small print.
@@ -40,6 +40,9 @@ After these, the queue is empty: pick from "Need work first" or find new ones.
 - McDonald's: it isn't the landlord everywhere (some owners only pay fees), so say "often". Losing the restaurant is possible, not common.
 - Blockbuster: its former CEO disputes that serious Netflix talks happened. Its big debt came before it dropped late fees, so don't blame one for the other.
 - Delta: the $8.2B is money coming in, not profit. Never say the card earns more than the airline.
+- Costco: only one finance chief clearly linked the hot dog to low prices (September 2024). Don't say two did.
+- Chips: "every advanced chip needs ASML's newest machine" isn't true, because Huawei's are made without it. Keep it to the iPhone.
+- Diamonds: lab ones never cost more than mined ones, and De Beers's storing didn't always keep prices high.
 - GameStop: a history lesson about how short selling works, never a trade idea.
 
 ## Dropped
@@ -51,9 +54,6 @@ None yet. The team lead writes the question and the reason here.
 | Question | Number | Problem |
 |---|---|---|
 | How does Costco make money? | $5.9B in fees, about half its operating profit | Heavily covered, needs a fresh angle. 09 only covers the hot dog |
-| Is Starbucks a bank? | About $1.75B in unused cards and rewards | Heavily covered |
-| Where did Apple's shares go? | Down over 44% since 2012 | Needs a better picture than shrinking pizza |
-| What does every advanced chip depend on? | 48 ASML machines shipped in 2025 | Few people know ASML: open with the phone |
 
 ## Where new stories come from
 

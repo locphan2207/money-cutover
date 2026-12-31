@@ -288,3 +288,174 @@ Careful: the main reason for Berkshire's 2010 split was buying a railroad partly
 Reviewed as READY, with sources in `shorts/15-overbooking/sources.md`.
 
 Careful: the 100-seat plane is a made-up example. Check whether American has forced anyone since its promise, whether the $2,150 limit has changed, and whether the full 2026 numbers are out. The Transportation Department and Government Accountability Office reports wouldn't open.
+
+## Costco: not yet approved
+
+> Why is Costco's hot dog still $1.50?
+> It has cost $1.50, with a drink, since the 1980s.
+> A Costco boss once said the hot dog lost money, and asked to raise the price.
+> Costco's co-founder told him no, figure it out.
+> Costco now makes its own hot dogs to save money.
+> But the boss said people would still buy it at $1.75.
+> So why not take the extra quarter?
+> He said when you think of Costco, you think of the $1.50 hot dog.
+> That matters, because people pay a yearly fee to shop there. It's at least $65.
+> After paying its bills, Costco makes about as much from those fees as from everything it sells.
+> So it needs members to trust its prices and keep paying.
+> In 2024, it raised the fee. Asked if members would quit, its finance chief pointed to prices like the $1.50 hot dog, as a sign it keeps prices low.
+> We think if the hot dog went up, people might wonder what else did.
+> Costco sells about 3 hot dogs a year for each membership. So an extra quarter on each hot dog is just $75 from 100 members.
+> Most wouldn't quit over a quarter. More than 9 in 10 still renewed after the fee went up.
+> But if just 2 of those 100 quit, Costco loses $130.
+> So the hot dog stays at $1.50. The extra quarters aren't worth the risk of losing a few members.
+
+Reviewed as READY, with sources in `shorts/09-costco/sources.md`.
+
+Careful: the renewal line can sound as if almost 1 in 10 members left over the higher fee, but renewals only went from 92.9% to 92.4%. Check that the hot dog is still $1.50 and the membership $65, and look for a newer hot dog count from the January shareholder meeting.
+
+## TVs: not yet approved
+
+> Why are TVs so cheap now?
+> In 2007, a 50-inch TV cost about $2,000.
+> Today, a bigger one is about $230.
+> TV screens are cut from giant sheets of glass.
+> Older factories got 3 screens this size per sheet, wasting a lot of glass.
+> Newer ones used bigger sheets, wasted less and got 6, so each screen cost less.
+> Later, factories often made more screens than brands needed, so screens got even cheaper.
+> Say you sell TVs. Each costs you $230, and you want to charge $270.
+> But every brand can buy cheap screens, so the TV next to yours is $230.
+> So you charge $230, and make nothing.
+> Why bother? Your TV can make money after it's sold.
+> It shows ads, and can track what people watch. Companies pay you for both.
+> In 2023, the brand Vizio sold TVs and speakers for slightly less than they cost.
+> But each Vizio TV in use made it about $20 that year, mostly from ads, before paying staff.
+> At $20 a year, two years covers the $40 you gave up. Then it helps pay staff.
+> Viewers can turn tracking off. But in tests on 8 TVs, that fully worked on 4. On a Vizio TV, suspected tracking data didn't drop at all.
+> Vizio says that data isn't tracking.
+> In late 2026, TVs cost slightly more than a year before.
+> But TVs are still cheap, because screens got cheap.
+> And some brands make money later, while you watch.
+
+Reviewed as READY, with sources in `shorts/10-tv/sources.md`.
+
+Careful: the prices in the shop example are made up, and the $40 too. Check the December TV prices (out in January 2027), a newer average than $232, and any news on the tracking study.
+
+## Starbucks: not yet approved
+
+> Is Starbucks a bank?
+> People load money onto Starbucks gift cards, and into its app, before they buy anything. In late 2026, almost $1.7 billion was unspent, counting reward points.
+> More than 8 out of 10 U.S. banks hold less than that for their customers.
+> Say you put $50 in a bank. When you want it back, the bank has to pay you.
+> Now say you load $50 into the Starbucks app. You can spend it at Starbucks, but usually, you can't get it back as cash.
+> So why load it? One reason is bonus points. $50 gets you enough for $1 off an extra, like a shot of espresso.
+> Why does Starbucks want you to? Say you buy ten $5 coffees with a debit card. Starbucks can pay a fee of about 22 cents each time. That's over $2.
+> But if you load $50 first, Starbucks pays one fee, not ten. That saves it about $2.
+> Starbucks also gets your money before it makes your coffee. That's like you lending Starbucks money, and getting a few points in return.
+> And it gives you a reason to come back to Starbucks.
+> Most of the money on cards and in the app gets spent, and it doesn't expire. But Starbucks expects some will never be used. In one year, it counted about $222 million of that as sales.
+> So who loses? People who load money, and forget about it.
+> So Starbucks holds a lot of money, but it isn't a bank. A bank owes you your money back. Starbucks owes you coffee.
+
+Reviewed as READY, with sources in `shorts/16-starbucks/sources.md`.
+
+Careful: Starbucks's 2026 annual report wouldn't open. The $1.7 billion and $222 million come from two other pages that agree. Check that $50 still earns 25 bonus points and that 25 points is $1 off, any ruling on the debit fee cap, and the new results in late January 2027.
+
+## Apple's shares: not yet approved
+
+> Where did almost half of Apple's shares go?
+> A share is a small piece of a company.
+> For every 100 Apple shares in 2012, only about 55 are left.
+> Apple bought the rest from their owners, and canceled them.
+> Why? Apple makes more money than it needs, and buying shares is one way to give owners the extra.
+> Say 5 friends own a food truck, with 1 share each.
+> It makes $100 of profit a day. Each share's part is $20.
+> Ana wants to sell. So the truck buys her share with its extra cash, and tears it up.
+> It's the same truck, but now each share's part of the profit is $25.
+> But the truck has less cash. If it paid Ana too much, the others lose money.
+> In 2021, Warren Buffett's company bought no Apple shares. But its piece of Apple grew, because Apple canceled others.
+> Why not just pay every owner cash? Apple does some of that. But cash can be taxed right away.
+> When Apple buys shares, only people who sell can owe tax.
+> Apple also gives its workers new shares, which shrinks everyone else's piece. Canceling shares makes up for that.
+> In 2026, Apple spent about $86 billion on its own shares.
+> Critics want more of that spent on workers and new inventions. Apple says it pays for the business first.
+> Apple also dropped its goal of using up all its extra cash, so it can keep more.
+> But it approved up to $100 billion more for buying shares.
+> So almost half of Apple's shares are gone because Apple bought and canceled them. That makes each one left a bigger piece of Apple.
+
+Reviewed as READY, with sources in `shorts/17-buyback/sources.md`.
+
+Careful: the food truck is made up. Check the share count after Apple's results in late January 2027, and the 1% tax. Don't post it right next to the stock splits video.
+
+## Chip machine: not yet approved
+
+> Why does every new iPhone depend on one Dutch company?
+> Apple pays TSMC, in Taiwan, to make the iPhone's main chip.
+> It has billions of tiny parts, drawn with light.
+> Say you have to draw a whole city on your fingernail.
+> With a thick pen, the wet lines run together. You need a thinner one.
+> For chips, light is the pen. Only ASML, in the Netherlands, sells a machine with the thinnest one.
+> Chip makers like TSMC pay over $200 million for it, on average.
+> Couldn't they use an older, thicker pen, over several turns?
+> Draw a few lines far apart, let them dry, then fill the gaps.
+> Yes, but each turn costs money, and must line up perfectly.
+> 3 turns with the old pen cost about as much as 1 with ASML's. At 4 or more, ASML's is cheaper.
+> Why doesn't anyone else sell one?
+> To make that light, ASML's machine fires a laser at melted tin, about 50,000 times a second.
+> It took ASML almost 20 years to get that working.
+> Chip makers now want more than ASML can build, with nobody else to buy from.
+> The U.S. called sales of the machine to China a security risk, and got the Netherlands to block them.
+> The U.S. also stopped TSMC from making chips for the Chinese phone maker Huawei.
+> So Huawei's chips are now made in China, in many turns, with the old pen.
+> One research firm puts Huawei's newest about 3 years behind Apple's.
+> So every new iPhone depends on ASML because nobody else sells a machine that draws lines that thin in so few turns.
+
+Reviewed as READY, with sources in `shorts/18-chips/sources.md`.
+
+Careful: the 3-turn comparison is one expert's rule of thumb, and the 3-year gap is one firm's estimate. The Dutch government says export licenses are its own decision. Check the new U.S. export law (expected in early January 2027), ASML's 2026 results (January 27, 2027), and news on China's machine and Huawei's chips.
+
+## Diamonds: not yet approved
+
+> Why are diamonds so expensive?
+> Here are two diamonds that look the same. They're the same size.
+> Online, one costs about $400. The other costs about $3,700.
+> The cheap one was grown in a lab. The other was dug out of the ground.
+> To get one like it, miners dig up about 250 tons of rock. That costs far more than growing one.
+> Another reason: for most of the 1900s, one company, De Beers, sold most of the world's diamonds, even for other mines.
+> When too many were for sale, it bought and stored the extras, to stop prices from dropping.
+> Its ads also said a diamond means love, so more people wanted one.
+> Both helped keep prices high.
+> Then big mines sold their own, and De Beers couldn't control prices alone. In the 2000s, it stopped storing extras, and prices jumped around more.
+> In 2018, a lab diamond this size cost almost $4,000, and a mined one cost even more.
+> But anyone with the machines can make lab ones. So many companies grew them that prices fell to about $400.
+> Now more than half of new diamond engagement rings in America have a lab diamond. That helped make mined ones cheaper too.
+> It hurt De Beers, and Botswana, which depends on its diamond mines.
+> So why do people pay more for a mined one? Some want one that nature made. Nobody can make more of those.
+> So a diamond isn't expensive just because it's beautiful. The cheap one is beautiful too.
+> It's expensive when lots of people want one, and it's hard to get more.
+
+Reviewed as READY, with sources in `shorts/19-diamonds/sources.md`.
+
+Careful: check both prices on posting day. The $400 fell 24% in one month. De Beers still held about $2 billion of diamonds it couldn't sell in 2024, which is different from buying up extras. Check whether its sale is signed.
+
+## MoviePass: not yet approved
+
+> How did MoviePass sell unlimited movies for $10 a month?
+> In 2017, the MoviePass app let you see a movie every day for $10 a month.
+> Before that, it cost up to $50, and few people joined.
+> Each time you went, MoviePass bought your ticket, usually at full price.
+> Say a ticket is $9. If you see one movie a month, MoviePass keeps $1. If you see two, it loses $8.
+> MoviePass said theaters would help cover that, by sharing ticket and popcorn money.
+> But AMC, the biggest theater chain, said no. It already got full price, and said $10 couldn't last.
+> Still, 3 million people joined. For every $10 MoviePass took in, it spent about $27, mostly on tickets.
+> Who paid the rest? Investors. MoviePass's owner kept selling them shares, small pieces of the company.
+> To spend less, MoviePass locked out the 75,000 members who went the most, the government said.
+> In 2018, MoviePass ran out of cash. Soon, members only got 3 movies a month.
+> In 2019, it shut down, and its owner's shares became almost worthless.
+> Prosecutors said two bosses knew the plan couldn't last, but told investors it could. Both pleaded guilty.
+> Today, AMC sells its own plan: 4 movies a week, for up to $30 a month. AMC runs the theaters, so it only pays the movie studio's part of each ticket, and it sells popcorn.
+> MoviePass is back too, but not unlimited.
+> So MoviePass sold unlimited movies for $10 because investors paid for the tickets. When their money ran out, so did the movies.
+
+Reviewed as READY, with sources in `shorts/20-moviepass/sources.md`.
+
+Careful: the $9 ticket example is made up. MoviePass also hoped to earn from ads, which is only in the small print. Check whether MoviePass has been sold, AMC's price, and the court case (next hearing April 9, 2027).
