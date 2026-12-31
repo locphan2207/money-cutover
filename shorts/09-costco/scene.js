@@ -64,7 +64,7 @@ function own(t){const g=back(P(t,L1+.05,.45)),go=W('less',.36),sv=W('less',.62);
  const cg=t>go?(t*70)%46:0;b+=M('belt',()=>{S(54);return cr(470,1080,330,34,C.pl,4)+[510,630,750].map(a=>cr(a-10,1110,20,148,C.p2,3,'s2')).join('')});for(let i=0;i<7;i++){const X=480+i*46+cg;if(X<790)b+=cr(X,1090,16,12,C.p2,0,'')}
  for(let i=0;i<9;i++){const u=t-go-i*.34;if(u<=0)continue;const X=480+u*230,o=X>800?P(X,800,110):0;if(o<1)b+=G(dog(),X,1084+o*o*130-Math.sin(o*Math.PI)*40,.24*Math.min(1,u*5),o*30)}
  for(let i=0;i<4;i++){const u=(t*.55+i/4)%1;b+=g>.9?G(M('pf'+i,()=>{S(150+i);return blob(0,0,40,C.b2,'')}),218+u*60,655-u*130,.4+u*.8*(1-u*.4)):''}
- b+=G(plant(),338,GY,1.08,0,1.08*g)+tag('costs less',722,700,on(t,sv+.02),380,84,C.mt,C.pl)+G(crate(),872,GY,1);return b}
+ b+=G(plant(),338,GY,1.08,0,1.08*g)+tag('costs less',704,700,on(t,sv+.02),380,84,C.mt,C.pl)+G(crate(),872,GY,1);return b}
 const piggy=t=>{const sv=W('less',.6);return t>sv-.2&&t<S1?G(pig(),640,1352,1.15*on(t,sv-.1,S1-.25),Math.sin(P(t,sv+.4,1.4)*18)*2)+fly(t,sv+.02,9,.1,.55,[330,980],[628,1160],190,34):''};
 // 4. the price goes up a quarter and the line keeps moving
 function stall(t){const w=s('why'),p=t>UP+.18?'$1.75':'$1.50';let b=G(G(price(p),0,0,1,0,flip(t,UP)),620,625,1.5,-2+Math.sin(t*2)*.8);
@@ -83,7 +83,7 @@ function gate(t){const c=W('card',.2),pay=W('card',.36),op=io(P(t,W('card',.44),
  b+=G(cart(),775,GY,.98*back(P(t,C1+.15,.4)));
  b+=G(M('arm',()=>{S(58);let b=cr(-8,-15,250,30,C.wh,3,'s2');for(let i=0;i<4;i++)b+=cr(14+i*60,-14,28,28,C.tm,2,'');return b}),392,1090,1,-op*80)+G(M('gpost',()=>{S(57);return cr(-30,-210,60,210,C.pl,4)+cr(-20,-196,40,30,C.gd,2,'')}),380,GY);
  b+=G(you(op>0?'happy':'flat'),lp(235,505,wk),GY-(wk>0&&wk<1?Math.abs(Math.sin(t*13))*16:0),1.08,Math.sin(t*3)*1.5);
- b+=fly(t,pay,5,.09,.45,[250,1010],[380,1060],110,28);
+ b+=fly(t,pay,5,.09,.45,[318,1080],[380,1050],46,28);
  const q=t>big+.1;const kk=back(P(t,c,.35));b+=G(G(card(q?'$65':'yearly fee',q?'a year':'to shop here'),0,0,flip(t,big-.08),0,1),540,658,kk*lp(1.32,1.5,u),-2+Math.sin(t*2)*1.2);return b}
 // 7. bills paid, then two nearly equal piles: 59 and 58 coins of $100 million
 const pbill=(l)=>M('bl'+l,()=>{S(80+l.length);return cr(-120,-150,240,300,C.wh,5)+cr(-120,-150,240,84,C.p2,4,'')+T(0,-90,54,l,C.wh)+[0,1,2,3].map(i=>`<rect x="-88" y="${-34+i*42}" width="${[176,130,160,96][i]}" height="15" fill="${C.b2}"/>`).join('')});
