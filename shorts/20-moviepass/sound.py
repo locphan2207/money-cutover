@@ -49,7 +49,7 @@ def sfx():
     scenes(st('guilty'));land(W('guilty',.12)+.1,.3);land(W('guilty',.24)+.12,.35);add(x,W('guilty',.38),rip(.3),.35);land(W('guilty',.38)+.25,.4)
     land(TL2+.12,.45);add(x,TL2+.2,pop(680),.35)
     for i in range(2): land(W('guilty',.88)+.18+i*.12,.95)
-    scenes(st('own'));land(W('own',.08)+.12,.45);land(W('own',.15)+.12,.4)
+    scenes(st('own'));land(W('own',.045)+.12,.45);land(W('own',.13)+.12,.4)
     for i in range(4): add(x,FM+.1+i*.13,pop(460+i*70),.42)
     add(x,TH,wh(.36),.35);land(TH+.28,.6);add(x,B0-.05,wh(.4),.3);land(B0+.4,.5);land(W('own',.5)+.25,.3);land(W('own',.66)+.2,.5)
     tear(TR-.05);land(TR+.75,.45);land(PC+.28,.8);coins(PC+.65,8,.07,.28)

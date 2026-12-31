@@ -108,7 +108,7 @@ const LK=W('lock',.27),MX=[215,415,625,835],MN=[2,13,3,16];
 function locked(t){let b='';MX.forEach((X,i)=>{const hot=i%2,on1=hot&&t>LK+.3;b+=G(guy([C.b2,C.p2,C.b3,C.tm][i],i,on1?'sad':'happy'),X-32,GY,.76,on1?Math.sin(t*20)*1.5*(1-P(t,LK+.3,.8)):Math.sin(t*3+i)*1.5);
   for(let j=0;j<MN[i];j++)b+=G(mini(),X+58+(rnd(j+i*9)-.5)*8,GY-20-j*24,1.25*back(P(t,st('lock')+.3+j*.035,.2)),(rnd(j+i*5)-.5)*8);
   b+=G(phone('app'),X-32,GY-28,.2)});
- b+=G(phone('app'),540,752,.45*on(t,st('lock')+.1,W('lock',.4)),Math.sin(t*20)*(t>LK-.3&&t<LK?3:0));
+ b+=G(phone('app'),540,800,.54*on(t,st('lock')+.1,W('lock',.4)),Math.sin(t*20)*(t>LK-.3&&t<LK?3:0));
  [1,3].forEach((i,n)=>{const q=P(t,LK+n*.08,.3);if(q>0)b+=G(lock(),lp(540,MX[i]-32,q),lp(640,1186,q*q),lp(.6,.84,q)*(1+.2*Math.sin(P(t,LK+.3+n*.08,.2)*Math.PI)))});
  b+=tag('75,000 members',540,600,on(t,W('lock',.41),W('lock',.84)),620,78,C.tm,C.wh)+tag('locked out',540,712,on(t,W('lock',.5),W('lock',.84)),360,56,C.wh,C.tm);
  const g=W('lock',.85);return b+G(M('gov',()=>{S(57);let u=cr(-190,-150,380,150,C.wh,4)+cr(-206,-16,412,26,C.pl,3,'s2');for(let i=0;i<5;i++)u+=cr(-168+i*76,-140,32,126,C.b2,3,'s2');return u+poly([[-220,-146],[0,-262],[220,-146]],C.pl)+T(0,-160,42,'government',C.wh)}),540,820,1.12*back(P(t,g,.35)))}
@@ -118,7 +118,7 @@ function outc(t){let b=G(month('2018',i=>{if(KEEP.includes(i))return[0,0,1+(t>FA
  const tip=back(P(t,CO,.4)),n=12;let c='';for(let i=0;i<n;i++){const a=s('out')+.15+(n-1-i)*((CO-s('out')-.5)/n);if(t<a)c+=G(coin(i,28),-78+(i%4)*52,-172-Math.floor(i/4)*34)}
  const box=c+M('box',()=>{S(58);return cr(-125,-160,250,160,C.p2,5)+cr(-138,-178,276,36,C.pl,4,'s2')+T(0,-54,80,'cash',C.wh)});
  for(let i=0;i<n;i++){const q=P(t,s('out')+.15+(n-1-i)*((CO-s('out')-.5)/n),.5);if(q>0&&q<1)b+=G(coin(i,28),lp(462+(i%4)*52,300+i*42,io(q)),lp(1060,800,io(q)),Math.min(1,(1-q)*5))}
- b+=G(mp(t>CO-.3?'sad':'o'),255,GY,.86,Math.sin(t*3)*1.6)+G(box,540,GY-(tip>0&&tip<1?30*Math.sin(tip*3):0),1,-9*tip+(t>CO+.3&&t<CO+1?Math.sin(t*26)*3:0))+tag('empty',540,1035,on(t,CO+.2),200,58,C.tm,C.wh);
+ b+=G(mp(t>CO-.3?'sad':'o'),255,GY,.86,Math.sin(t*3)*1.6)+G(box,540,GY-(tip>0&&tip<1?30*Math.sin(tip*3):0),1,-9*tip+(t>CO+.3&&t<CO+1?Math.sin(t*26)*3:0))+tag('empty',540,1012,on(t,CO+.2),200,58,C.tm,C.wh);
  return b+G(you(t>FA+.2?'sad':'happy'),815,GY,.86,Math.sin(t*2.6)*1.6)+tag('only 3',815,836,on(t,W('out',.74)),200,64,C.wh,C.tm)}
 // 11. closed. The shares crumple
 const SD=W('shut',.27),WO=W('shut',.72);
@@ -132,7 +132,7 @@ const TL2=W('guilty',.51),GU=W('guilty',.83);
 function guilty(t){const kn=W('guilty',.24),b0=[236,434];let b=b0.map((X,i)=>G(mp(t>GU?'sad':t>TL2?'happy':'flat',i),X,GY,1,Math.sin(t*2.6+i)*1.4)).join('')+tag('two bosses',335,842,on(t,W('guilty',.12)),280,54,C.mt,C.pl);
  const k=on(t,kn);if(k>0)b+=G(bub(380,236,10,185)+G(broken(back(P(t,W('guilty',.38),.35))),0,96,.34),322,634,k);
  b+=[0,1].map(i=>G(inv(i,t>GU?'sad':t>TL2+.5?'happy':'flat'),[722,872][i],GY,.95*back(P(t,st('guilty')+.15+i*.1,.35)),Math.sin(t*3+i)*1.4)).join('')+tag('investors',795,842,on(t,st('guilty')+.3),220,52,C.wh,C.pl);
- const m=on(t,TL2,GU-.15);if(m>0)b+=G(bub(330,236,-150,175,C.p2)+G(M('okph',()=>phone('icon')+blob(150,-60,95,C.tm)+`<path d="M104 -62l34 38l62 -78" stroke="${C.wh}" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),0,96,.34,Math.sin(t*5)*3),768,634,m);
+ const m=on(t,TL2,GU-.15);if(m>0)b+=G(bub(330,236,-150,175,C.p2)+G(M('okph',()=>phone('icon')+blob(178,-478,92,C.tm)+`<path d="M132 -480l34 38l62 -78" stroke="${C.wh}" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),0,96,.34,Math.sin(t*5)*3),768,634,m);
  b0.forEach((X,i)=>{const q=P(t,W('guilty',.88)+i*.12,.18);if(q>0)b+=G(M('gu',()=>{S(62);return cr(-82,-40,164,80,C.tm,4,'s2')+T(0,18,52,'guilty',C.wh)}),X,1115,lp(2,1,q*q),i?5:-6)});return b}
 // 13. AMC's own plan
 const FM=W('own',.22),TH=W('own',.36),B0=W('own',.475),TR=W('own',.75),PC=W('own',.905);
@@ -141,8 +141,8 @@ const part=h=>M('part'+h,()=>{const z=tearZ();S(78);return h?poly([...z,[318,117
 const amcCard=l=>M('ac'+l,()=>{S(63);return cr(-205,-130,410,260,C.p2,6)+cr(-205,-130,410,72,C.tm,4,'')+T(0,-74,54,'AMC plan',C.wh)+(l?T(0,-14,40,'up to',C.wh)+T(0,66,92,'$30',C.gd)+T(0,110,38,'a month',C.wh):tkP&&G(tick('',150,90),0,34,1,-8))});
 function own(t){let b='';const bump=1+.05*Math.sin(P(t,W('own',.5),.5)*Math.PI);
  b+=G(cinema('AMC'),754,GY,.91*bump*back(P(t,st('own')+.05,.4)));
- const a=1-io(P(t,B0-.05,.3));if(a>0)b+=G(turn(t,TH,amcCard(''),amcCard('$30')),342,650,1.02*back(P(t,W('own',.08),.35))*a,-2+Math.sin(t*2)*1.3)
-  +G(M('wk',()=>{S(64);let u=cr(-205,-125,410,250,C.pl,6)+T(0,-58,58,'1 week',C.wh);for(let i=0;i<7;i++){S(440+i);u+=cr(-191+i*55.3,-32,49,124,C.p2,2,'')}return u})+[0,2,4,5].map((d,i)=>G(mini(),-166+d*55.3,30,1.15*back(P(t,FM+i*.13,.25)),-90)).join(''),342,980,back(P(t,W('own',.15),.35))*a);
+ const a=1-io(P(t,B0-.05,.3));if(a>0)b+=G(turn(t,TH,amcCard(''),amcCard('$30')),342,650,1.02*back(P(t,W('own',.045),.35))*a,-2+Math.sin(t*2)*1.3)
+  +G(M('wk',()=>{S(64);let u=cr(-205,-125,410,250,C.pl,6)+T(0,-58,58,'1 week',C.wh);for(let i=0;i<7;i++){S(440+i);u+=cr(-191+i*55.3,-32,49,124,C.p2,2,'')}return u})+[0,2,4,5].map((d,i)=>G(mini(),-166+d*55.3,30,1.15*back(P(t,FM+i*.13,.25)),-90)).join(''),342,980,back(P(t,W('own',.13),.35))*a);
  const u=on(t,B0+.2),q=P(t,TR,.25),g=io(P(t,TR+.2,.55));
  b+=G(office('movie studio',C.td,300,330),300,GY,back(P(t,W('own',.66),.4)));
  if(u>0){const n=Math.sin(P(t,TR-.4,.4)*Math.PI*4)*2;
@@ -160,8 +160,8 @@ function endS(t){const gone=i=>F0+.05+i*((RO-F0-.45)/NC),dk=t>SO,ph=io(P(t,SO,.4
  b+=dk?G(M('dark',()=>{S(68);return cr(-250,-135,500,270,'#4a2a5c',2,'')+T(0,24,74,'The End',C.wh)}),540,649):G(movie(t),540,649);
  b+=[0,1].map(i=>G(inv(i,t>RO-.1?'sad':'happy'),[184,284][i],GY,.76*back(P(t,W('end',.3)+i*.1,.35)),Math.sin(t*3+i)*1.5)).join('')+tag('investors',245,900,on(t,W('end',.33)),220,50,C.wh,C.pl);
  for(let i=0;i<NC;i++){const a=gone(NC-1-i),q=P(t,a,.42),k=back(P(t,W('end',.32)+i*.015,.2));if(q<=0)b+=G(M('sl'+i%5,()=>{S(340+i%5);return cr(-38,-9,76,20,i%2?C.gd:C.g2,2,'s2')}),398+(rnd(i)-.5)*6,GY-12-i*18,k);else if(q<1)b+=G(coin(i,30),lp(392,545,io(q)),lp(GY-12-i*18,1090,io(q))-Math.sin(q*Math.PI)*90,1)}
+ for(let i=0;i<13;i++){const a=gone(i*NC/13)+.35,q=P(t,a,.45);if(q>0)b+=G(mini(),lp(610,722,io(q)),lp(1130,GY-20-i*22,io(q))-Math.sin(q*Math.PI)*100,1.2,(rnd(i)-.5)*9)}
  b+=G(phone('full')+(dk?`<rect x="-150" y="-530" width="300" height="474" fill="${C.pl}" opacity=".62"/>`:''),564,GY,.66,Math.sin(t*2)*(dk?0:1)+ph*-7);
- let n=0;for(let i=0;i<13;i++){const a=gone(i*NC/13)+.35,q=P(t,a,.45);if(q>0)b+=G(mini(),lp(570,722,io(q)),lp(1080,GY-20-i*22,io(q))-Math.sin(q*Math.PI)*100,1.2,(rnd(i)-.5)*9)}
  return b+G(you(dk?'sad':'happy'),846,GY-(t>F0+.4&&t<RO?Math.abs(Math.sin(t*7))*10:0),.88,Math.sin(t*2.7)*1.5)+tag('you',846,885,on(t,st('end')+.3),130,54,C.wh,C.pl)}
 // the hook is too long for the shared caption, which would print it on one line. Same look, three lines
 const capAll=caption;caption=t=>{if(t>=s('cut')-.07)return capAll(t);const l=L[0],z=76,ws=l.cap.split(' '),wt=ws.map(w=>w.length+2.2+(/\d/.test(w)?5:0)),tot=wt.reduce((a,b)=>a+b);let a=0;const sw=wt.map(w=>{const v=l.s+a/tot*(l.e-l.s);a+=w;return v});mx.font=`${z}px "Bagel Fat One"`;
