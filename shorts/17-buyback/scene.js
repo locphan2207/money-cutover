@@ -62,7 +62,7 @@ const holders=t=>{let b='';for(let i=0;i<5;i++){const X=250+i*150,[x,j,r,q]=walk
 
 // ---- the food truck. It never changes size. Cards on its side are the shares, and $100 of profit is dealt out to them
 const A0=s('ana'),A1=W('ana',.3),A2=W('ana',.5),AT=W('ana',.86),Q0=s('four'),WD=W('four',.27),Z0=s('catch'),Z1=W('catch',.45),Z2=W('catch',.74);
-const DL=[[s('five')-.05,W('five',.55),.05,5,A0-.15,W('five',.86)],[W('four',.2),W('four',.5),.05,4,Z0-.12,W('four',.88)]]; // [board down, deal starts, gap, cards, cleared, price tags]
+const DL=[[s('five')-.05,W('five',.55),.05,5,A0-.02,W('five',.82)],[W('four',.2),W('four',.5),.05,4,Z0+.12,W('four',.8)]]; // [board down, deal starts, gap, cards, cleared, price tags]
 const KX=480,slot=(t,i)=>KX+lp((i-2)*130,(i-1.5)*162.5,io(P(t,WD,.6))),cardW=t=>lp(122,152,io(P(t,WD,.6))),FY=1346,CY=GY-300;
 const card=w=>{S(70);return cr(-w/2,-100,w,200,C.mt,3,'s2')+cr(-w/2+6,-94,w-12,46,C.pl,2,'')+T(0,-60,lp(29,37,(w-122)/30),'1 share',C.wh)};
 const body17=()=>M('ftr',()=>{S(16);let b=cr(258,-430,128,340,C.p2,4)+poly([[282,-400],[352,-400],[384,-270],[282,-270]],C.mt,'')+cr(-392,-645,662,560,C.p2,5)+cr(-398,-112,790,34,C.pl,3,'s2')+cr(372,-190,24,40,C.gd,2,'')+cr(-402,-190,18,40,C.tm,2,'');
@@ -76,7 +76,7 @@ function truckScene(t){
  const hop=t>Q0&&t<Q0+.6?Math.abs(Math.sin((t-Q0)*10.5))*16:0,rock=Math.sin(t*5)*1.5;
  let u=body17()+G(guy(C.mt,1,t>Z2?'sad':'happy',C.wh,1),-275,-372,.52,Math.sin(t*3)*1.5)+M('cnt',()=>{S(20);return cr(-382,-432,372,26,C.wh,3,'s2')+cr(-392,-406,400,320,C.p2,3,'')+cr(-398,-112,790,34,C.pl,3,'')});
  // the cash box
- const low=t>Z0&&t<W('catch',.36)?1+.05*Math.sin((t-Z0)*14):1;
+ const low=t>Z0+.2&&t<W('catch',.36)?1+.05*Math.sin((t-Z0)*14):1;
  u+=G(M('cbx',()=>{S(21);return cr(-122,-606,244,196,C.wh,4,'s2')+cr(-104,-560,208,136,C.pl,3,'')+T(0,-570,34,'extra cash',C.pl)}),116,-508,low,0)+'';
  let b=G(u.replace('translate(116.0 -508.0)',`translate(${116} ${-508*(1-low)})`),540,GY-hop,1,rock*.12)+G(wheels(),540,GY-hop*.3);
  for(let i=0;i<6;i++)if(inBox(t,i))b+=G(strip(i),BX,stripY(i)-hop);else if(t>Z0-.05)b+=G(`<rect x="-86" y="-8" width="172" height="16" fill="none" stroke="${C.b2}" stroke-width="3" stroke-dasharray="9 7"/>`,BX,stripY(i));
@@ -152,7 +152,7 @@ function spend(t){const m=mvB(t),kb=lp(1,.92,m),bx=lp(400,372,m),by=838;let b=''
  for(let i=0;i<86;i++){const a=BC+i*.0175,c=i%10,r=Math.floor(i/10),x=(c-4.5)*49,y=(r-4)*51,q=P(t,a,.3);if(q<=0)continue;let k=1,z=85-i;
   if(z<24){const o=z<12?0:1,u=io(P(t,(o?CI:CW)+(z%12)*.03,.45));if(u>0){if(u<1)b+=`<!--f-->`;k=0;FL.push([i,bx+x*kb,by+y*kb,o,u])}}
   if(k)g+=G(coin(i,20),x,y-(1-q)*(1-q)*300,Math.min(1,q*4))}
- b+=G(g,bx,by,kb)+tag('2026',400,556,on(t,F8+.2),0,64,C.wh,C.pl)+tag('$86 billion',400,1158,on(t,W('big',.6)),480,88,C.tm,C.wh)+tag('1 coin = $1 billion',400,1233,on(t,BC+.1),0,34,C.wh,C.pl);
+ b+=G(g,bx,by,kb)+tag('2026',400,556,on(t,F8+.2),0,64,C.wh,C.pl)+tag('$86 billion',400,1148,on(t,W('big',.6)),480,88,C.tm,C.wh)+tag('1 coin = $1 billion',400,1228,on(t,BC+.1),0,34,C.wh,C.pl);
  for(let i=0;i<3;i++){const a=W('big',.34)+i*.4,q=P(t,e('big')-.45+i*.12,.6);if(q<1&&t<s('critics')+.4)b+=G(torn('m'+i,MID,190,140,q),815,650+i*185,on(t,a),(i%2?3:-3))}
  b+=G(want('workers',G(guy(C.tm,0,t>CW+.4?'happy':'flat','',1),-0,66,.47)+''),800,640,on(t,s('critics')+.25))+G(want('inventions',G(bulb(),0,0,.95)),800,945,on(t,s('critics')+.4));
  b+=FL.map(([i,x,y,o,u])=>{const n=(85-i)%12,X=800+(n%2?1:-1)*(98-(n>7?0:0)),Y=(o?945:640)+30-Math.floor(n/2)*26;return G(coin(i,20),lp(x,X,u),lp(y,Y,u)-Math.sin(u*Math.PI)*90,.92)}).join('');FL.length=0;
@@ -171,15 +171,15 @@ function goal(t){const n0=36;let b=G(heap(10,i=>i<n0?Math.max(on(t,F10+.05,US+(n
  for(let i=0;i<55;i++){const[x,y]=heapAt(i,10),a=KP-.25+i*.018,q=P(t,a,.26);if(q>0&&q<1)b+=G(coin(i,25),540+x+(1-q)*60,GY-222+y-(1-q)*380,1)}
  return b+G(tray(600,200,'extra cash',80),540,GY)}
 const goalSign=t=>{const k=back(P(t,F10+.05,.35)),q=P(t,GO2,.7);if(k<=0||q>=1||t>F11)return'';const d=t-GO1,a=d<0?0:13+9*Math.exp(-3*d)*Math.cos(d*11)*-1*Math.min(1,d*8+.2)*1,L=540-285,sg=M('gsg',()=>{S(300);return cr(0,-95,640,190,C.tm,6)+T(320,-22,58,'goal',C.gd)+T(320,58,82,'use it all up',C.wh)});
- return (d<0?`<path d="M790 484V${lp(400,540,k)}" stroke="${C.p2}" stroke-width="8"/>`:`<path d="M790 484V515" stroke="${C.p2}" stroke-width="8"/>`)+`<path d="M290 484V${q>0?515:lp(400,540,k)}" stroke="${C.p2}" stroke-width="8"/>`+G(sg,220+q*30,lp(330,620,k)+q*q*1500,1,(d<0?0:a)+q*30)};
+ return (d<0?`<path d="M790 484V540" stroke="${C.p2}" stroke-width="8"/>`:`<path d="M790 484V515" stroke="${C.p2}" stroke-width="8"/>`)+`<path d="M290 484V${q>0?515:540}" stroke="${C.p2}" stroke-width="8"/>`+G(sg,220+q*30,lp(560,620,k)+q*q*1500,1,(d<0?0:a)+q*30,k)};
 
 // ---- up to 100 billion more: 100 empty rings, because it is allowed and not spent
 function approve(t){let b=G(M('apd',()=>{S(310);let g=cr(-340,-355,680,690,C.wh,6)+cr(-318,-334,636,104,C.pl,3,'')+T(-190,-256,76,'Apple',C.wh);return g}),540,870,back(P(t,F11+.08,.35)));
- b+=G(T(0,0,64,'for buying its shares',C.pl),540,712,on(t,F11+.25));const k=on(t,W('more',.27));if(k>0){b+=G(M('rgb',()=>{S(311);return cr(-306,-92,612,184,C.p2,4,'s2')}),540,842,k);for(let i=0;i<100;i++){const q=back(P(t,W('more',.3)+i*.009,.2));if(q>0)b+=`<circle cx="${540+(i%20-9.5)*29.5}" cy="${842+(Math.floor(i/20)-2)*32}" r="${(11*q).toFixed(1)}" fill="none" stroke="${C.gd}" stroke-width="4.5"/>`}}
+ b+=G(T(0,0,64,'for buying its shares',C.pl),540,724,on(t,F11+.25));const k=on(t,W('more',.27));if(k>0){b+=G(M('rgb',()=>{S(311);return cr(-306,-92,612,184,C.p2,4,'s2')}),540,842,k);for(let i=0;i<100;i++){const q=back(P(t,W('more',.3)+i*.009,.2));if(q>0)b+=`<circle cx="${540+(i%20-9.5)*29.5}" cy="${842+(Math.floor(i/20)-2)*32}" r="${(11*q).toFixed(1)}" fill="none" stroke="${C.gd}" stroke-width="4.5"/>`}}
  b+=tag('1 coin = $1 billion',540,966,k,0,32,C.b2,C.pl)+G(T(0,0,54,'up to',C.pl),540,1040,on(t,W('more',.23)))+G(T(0,0,104,'$100 billion',C.tm),540,1136,on(t,W('more',.3)));
- return b+stamp('approved',t>W('more',.2)?(1.7-.7*out(P(t,W('more',.2),.16)))*.9:0,700,590,8,400,84,C.mt)}
+ return b+stamp('approved',t>W('more',.2)?(1.7-.7*out(P(t,W('more',.2),.16)))*.9:0,700,582,8,400,84,C.mt)}
 
-const D2=W('so',.1),ST=W('so',.42),GR=W('so',.66);
+const D2=W('so',.1),ST=W('so',.5),GR=W('so',.66);
 function answer(t){const[w,f]=wall(t,D2,.022,GR,false);let b=G(w,540,GY)+(f?G(f,540,GY):'');const h=W('so',.24),g=io(P(t,GR+rnd(PI)*.35,.75)),[hx,hy]=home(PI),[X,Y]=NEW[PI];
  b+=G(t<h+.18?tag('100 shares',0,0,on(t,F12+.3),0,74,C.pl,C.gd):tag('55 shares',0,0,1,0,74,C.tm,C.wh),540,556,flip(t,h),0,1);
  b+=stamp('canceled',t>ST&&t<GR?1.7-.7*out(P(t,ST,.16)):t>=GR?1-io(P(t,GR,.25)):0,540,985,-7,560,112);
