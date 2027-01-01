@@ -71,7 +71,9 @@ If something really happened that proves the point, use it. A made-up example ex
 
 ## The post caption
 
-Two short lines with the surprise, then "What should we cut open next?", then the source, what the number leaves out, and "Educational only, not financial advice."
+One or two short lines that make people curious, then "What should we cut open next?", then the source in one short line, and "Educational only, not financial advice." If the caption uses a number that could mislead, say what it leaves out.
+
+Never give away the answer: the user said that spoils the video. Check the caption against the script's last line. "Movie theater popcorn is cheap to make. So why is it so expensive to buy?" works. "It's why the ticket isn't $15" doesn't. The captions of videos 01 to 20 were rewritten this way in `captions.txt` in Drive, so use those, not the older ones in `sources.md`.
 
 ## Check it before the reviewer sees it
 
