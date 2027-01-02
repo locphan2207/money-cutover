@@ -167,7 +167,7 @@ Careful: the $8.2 billion is money coming in, not profit. Delta reports its 2026
 
 Reviewed as READY, with sources in `shorts/08-gamestop/sources.md`.
 
-Careful: nobody could open the SEC staff report behind the 123, so open it before posting. Check that the lending rules haven't changed. A history lesson, never a trade idea.
+Careful: the 123 was confirmed in the SEC staff report itself on 2 January 2027. Check that the lending rules haven't changed. A history lesson, never a trade idea.
 
 ## Printer ink: not yet approved
 

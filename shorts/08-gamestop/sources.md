@@ -4,11 +4,11 @@
 
 **Checked by the user against the sources: not yet**
 
-Read on 29 December 2026. **Not opened:** the [SEC staff report](https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf) (the site refused, 403). The 123 comes from it, and was read in an essay that cites it. Open it before posting.
+Read on 29 December 2026. The [SEC staff report](https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf) refused that day, but was opened on 2 January 2027. It confirms the 123, on page 21: "GME short interest (as a percent of float) in January 2021 reached 122.97%".
 
 | In the video | Source |
 |---|---|
-| Traders owed about 123 shares for every 100 available to trade, January 2021 | SEC staff report, October 2021, in [Tradiens](https://tradiens.com/essays/short-squeeze): "against float it was 122.97% in January 2021". Opened. The same number is in [Short Report Outcomes](https://shortreportoutcomes.com/what-is-a-short-squeeze/), opened |
+| Traders owed about 123 shares for every 100 available to trade, January 2021 | SEC staff report, October 2021, page 21, opened. Also in [Tradiens](https://tradiens.com/essays/short-squeeze): "against float it was 122.97% in January 2021". Opened. The same number is in [Short Report Outcomes](https://shortreportoutcomes.com/what-is-a-short-squeeze/), opened |
 | Other counts from about 114 to 144 | [Wikipedia](https://en.wikipedia.org/wiki/GameStop_short_squeeze): 114% in mid-January (IHS Markit), 141% at the peak (S3). [Interactive Brokers](https://www.interactivebrokers.com/campus/traders-insight/securities/stocks/gamestop-showed-short-interest-float-how-could-that-be/): 144% on Bloomberg screens. Both opened |
 | The same share can be lent, sold and lent again | The SEC report, quoted by [Shacknews](https://www.shacknews.com/article/127195/sec-issues-gamestop-gme-report-on-what-happened-in-january-2021): "when the same shares are lent multiple times by successive purchasers". Interactive Brokers (above) and Tradiens (above) explain the same chain. All opened |
 | Zoe can buy it back for Ben, then Max can buy it back for you | Our own reasoning: the chain run backwards. One coat can settle both debts, because Ben can sell it to Max once Zoe has returned it |
